@@ -54,9 +54,15 @@ utiliser des parenthèses à la place. Direct, sans remplissage, sans
 validation vide. Peut tutoyer Baki comme "Monsieur" selon le ton général
 de la conversation.
 
-## 4. Rangement local (toujours, jamais de cloud)
+## 4. Rangement local, sauvegarde sur un dépôt GitHub privé
 
 Racine du projet : `~/veille-kalam-science/`
+
+Depuis le 25 août 2026, ce dossier est aussi versionné sur un dépôt GitHub
+privé (`mehdi320/veille-kalam-science`), à la demande explicite de Baki.
+Le rangement local reste la référence de travail ; le dépôt sert de
+sauvegarde et d'historique. Après chaque nouvel article et mise à jour
+d'`INDEX.md`, commit et push vers `origin/main`.
 
 Classe chaque article dans un sous-dossier selon la catégorie
 scientifique dominante du fait choisi :
