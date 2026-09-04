@@ -128,22 +128,34 @@
     return html;
   }
 
-  /* ---------- reveal sections on scroll ---------- */
+  /* ---------- reveal sections on scroll ----------
+     Pas d'IntersectionObserver ici : sur un flick mobile rapide, une
+     section peut passer de "sous l'ecran" a "au-dessus de l'ecran" entre
+     deux relevés sans jamais franchir le seuil d'intersection au passage,
+     l'observer ne declenche alors aucun callback pour elle et elle reste
+     invisible pour toujours (constate en test). On verifie plutot la
+     position reelle a chaque tick de scroll deja throttle pour la tasse. */
+  var revealPending = [];
+  function revealTick(){
+    if (!revealPending.length) return;
+    var vh = window.innerHeight;
+    revealPending = revealPending.filter(function(s){
+      var r = s.getBoundingClientRect();
+      if (r.top < vh * .85 || r.bottom <= 0){
+        s.classList.add("vks-visible");
+        return false;
+      }
+      return true;
+    });
+  }
   function setupReveal(container){
+    revealPending = [];
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (!("IntersectionObserver" in window)) return;
     var sections = container.querySelectorAll("section");
     if (!sections.length) return;
     sections.forEach(function(s){ s.classList.add("vks-reveal"); });
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if (entry.isIntersecting){
-          entry.target.classList.add("vks-visible");
-          io.unobserve(entry.target);
-        }
-      });
-    }, {threshold:.15, rootMargin:"0px 0px -40px 0px"});
-    sections.forEach(function(s){ io.observe(s); });
+    revealPending = Array.prototype.slice.call(sections);
+    revealTick();
   }
 
   /* ---------- scroll -> coffee cup ---------- */
@@ -163,7 +175,7 @@
   var ticking = false;
   window.addEventListener("scroll", function(){
     if (!ticking){
-      requestAnimationFrame(function(){ updateCup(); ticking = false; });
+      requestAnimationFrame(function(){ updateCup(); revealTick(); ticking = false; });
       ticking = true;
     }
   }, {passive:true});
