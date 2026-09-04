@@ -89,11 +89,14 @@
 
   /* ---------- INDEX VIEW ---------- */
   .hero{
+    position:relative; overflow:hidden;
     background:var(--surface);
     border-bottom:1px solid var(--rule);
     padding:56px 20px 44px;
     text-align:center;
   }
+  .hero > *:not(.starfield){ position:relative; z-index:1; }
+  .hero > .starfield{ inset:0; width:100%; height:100%; }
   .hero .eyebrow{ margin:0 auto 12px; }
   .hero h1{
     font-family:"Fraunces",serif; font-optical-sizing:auto; font-weight:560;
@@ -117,6 +120,7 @@
     padding:6px 12px; border-radius:999px; cursor:pointer;
   }
   .chip[aria-pressed="true"]{ background:var(--accent); color:var(--bg); border-color:var(--accent); }
+  .chip-random{ margin-left:auto; border-style:dashed; color:var(--accent-2); }
 
   .group-label{
     font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; font-weight:500;
@@ -128,7 +132,10 @@
     background:var(--surface); border:1px solid var(--rule); border-radius:6px;
     padding:16px 18px; margin-bottom:10px;
     transition:border-color .15s, transform .15s;
+    opacity:0; animation:vks-card-in .45s ease forwards;
+    animation-delay:calc(var(--i, 0) * 45ms);
   }
+  @keyframes vks-card-in{ to{ opacity:1; } }
   .card:hover{ border-color:var(--accent); transform:translateY(-1px); }
   .card .meta{
     font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; color:var(--ink-faint);
@@ -210,6 +217,31 @@
   }
   .sources p{ margin:0; overflow-wrap:break-word; }
 
+  .article-nav{
+    display:grid; grid-template-columns:1fr 1fr; gap:14px;
+    margin-top:2.4rem;
+  }
+  .article-nav a{
+    display:flex; flex-direction:column; gap:5px;
+    text-decoration:none; color:var(--ink);
+    border:1px solid var(--rule); border-radius:6px;
+    padding:12px 14px;
+    transition:border-color .15s;
+  }
+  .article-nav a:hover{ border-color:var(--accent); }
+  .article-nav a.next{ text-align:right; grid-column:2; }
+  .article-nav .label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10.5px;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .article-nav a span:last-child{
+    font-family:"Fraunces",serif; font-size:14.5px; line-height:1.3;
+  }
+  @media (max-width:560px){
+    .article-nav{ grid-template-columns:1fr; }
+    .article-nav a.next{ grid-column:1; text-align:left; }
+  }
+
   .article h1, .article h2, .card h3, .hero h1{ overflow-wrap:break-word; }
 
   /* ---------- COFFEE CUP ---------- */
@@ -231,6 +263,7 @@
   @media (prefers-reduced-motion: reduce){
     .starfield circle{ animation:none; opacity:.3; }
     .article section.vks-reveal{ opacity:1; transform:none; transition:none; }
+    .card{ opacity:1; animation:none; }
   }
 </style>
 </head>

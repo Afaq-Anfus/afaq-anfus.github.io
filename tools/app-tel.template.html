@@ -89,11 +89,14 @@
 
   /* ---------- INDEX VIEW ---------- */
   .hero{
+    position:relative; overflow:hidden;
     background:var(--surface);
     border-bottom:1px solid var(--rule);
     padding:56px 20px 44px;
     text-align:center;
   }
+  .hero > *:not(.starfield){ position:relative; z-index:1; }
+  .hero > .starfield{ inset:0; width:100%; height:100%; }
   .hero .eyebrow{ margin:0 auto 12px; }
   .hero h1{
     font-family:"Fraunces",serif; font-optical-sizing:auto; font-weight:560;
@@ -117,6 +120,7 @@
     padding:6px 12px; border-radius:999px; cursor:pointer;
   }
   .chip[aria-pressed="true"]{ background:var(--accent); color:var(--bg); border-color:var(--accent); }
+  .chip-random{ margin-left:auto; border-style:dashed; color:var(--accent-2); }
 
   .group-label{
     font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; font-weight:500;
@@ -128,8 +132,11 @@
     background:var(--surface); border:1px solid var(--rule); border-radius:6px;
     padding:16px 18px; margin-bottom:10px;
     transition:border-color .15s, transform .15s;
+    opacity:0; animation:vks-card-in .45s ease forwards;
+    animation-delay:calc(var(--i, 0) * 45ms);
   }
   .card:hover{ border-color:var(--accent); transform:translateY(-1px); }
+  @keyframes vks-card-in{ to{ opacity:1; } }
   .card .meta{
     font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; color:var(--ink-faint);
     display:flex; align-items:center; gap:8px; margin-bottom:6px;
@@ -210,6 +217,31 @@
   }
   .sources p{ margin:0; overflow-wrap:break-word; }
 
+  .article-nav{
+    display:grid; grid-template-columns:1fr 1fr; gap:14px;
+    margin-top:2.4rem;
+  }
+  .article-nav a{
+    display:flex; flex-direction:column; gap:5px;
+    text-decoration:none; color:var(--ink);
+    border:1px solid var(--rule); border-radius:6px;
+    padding:12px 14px;
+    transition:border-color .15s;
+  }
+  .article-nav a:hover{ border-color:var(--accent); }
+  .article-nav a.next{ text-align:right; grid-column:2; }
+  .article-nav .label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10.5px;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .article-nav a span:last-child{
+    font-family:"Fraunces",serif; font-size:14.5px; line-height:1.3;
+  }
+  @media (max-width:560px){
+    .article-nav{ grid-template-columns:1fr; }
+    .article-nav a.next{ grid-column:1; text-align:left; }
+  }
+
   .article h1, .article h2, .card h3, .hero h1{ overflow-wrap:break-word; }
 
   /* ---------- COFFEE CUP ---------- */
@@ -231,6 +263,7 @@
   @media (prefers-reduced-motion: reduce){
     .starfield circle{ animation:none; opacity:.3; }
     .article section.vks-reveal{ opacity:1; transform:none; transition:none; }
+    .card{ opacity:1; animation:none; }
   }
 </style>
 </head>
@@ -318,12 +351,14 @@
   }
 
   /* ---------- article .md -> HTML ---------- */
-  function renderArticle(md, category){
+  function renderArticle(md, meta){
+    meta = meta || {};
     var blocks = md.replace(/\r\n/g,"\n").split(/\n\s*\n/).map(function(b){ return b.trim(); }).filter(Boolean);
     var editionLine = "";
     var sections = [];
     var current = null;
     var sourcesRaw = null;
+    var wordCount = 0;
 
     blocks.forEach(function(b){
       if (b.indexOf("## ") === 0){
@@ -346,14 +381,20 @@
         sourcesRaw = b.slice(1,-1);
         return;
       }
-      if (current) current.blocks.push(b);
+      if (current){
+        current.blocks.push(b);
+        wordCount += b.split(/\s+/).filter(Boolean).length;
+      }
     });
+
+    var readMin = Math.max(1, Math.round(wordCount / 200));
 
     var emIdx = editionLine.lastIndexOf("—");
     var dateLabel = emIdx >= 0 ? editionLine.slice(emIdx+1).trim() : editionLine.trim();
     var metaParts = [];
     if (dateLabel) metaParts.push(dateLabel);
-    if (category) metaParts.push(category);
+    if (meta.category) metaParts.push(meta.category);
+    metaParts.push(readMin + " min de lecture");
 
     var html = "";
     html += '<div class="article-hero">' + starfieldSvg() + '<span class="eyebrow">Veille Kalam &amp; Science</span>';
@@ -378,6 +419,17 @@
     if (sourcesRaw !== null){
       html += '<hr class="rule">';
       html += '<div class="sources"><span class="label">Sources citées</span><p>' + inlineFmt(sourcesRaw) + "</p></div>";
+    }
+
+    if (meta.prev || meta.next){
+      html += '<nav class="article-nav">';
+      html += meta.prev
+        ? '<a href="#/read/' + encodeURIComponent(meta.prev.path) + '"><span class="label">&larr; Précédent</span><span>' + escapeHtml(meta.prev.title) + "</span></a>"
+        : "<span></span>";
+      html += meta.next
+        ? '<a href="#/read/' + encodeURIComponent(meta.next.path) + '" class="next"><span class="label">Suivant &rarr;</span><span>' + escapeHtml(meta.next.title) + "</span></a>"
+        : "<span></span>";
+      html += "</nav>";
     }
 
     return html;
@@ -439,7 +491,7 @@
   function viewIndex(){
     cupwrap.hidden = true;
     app.innerHTML =
-      '<div class="hero"><span class="eyebrow">Lecture du matin · hors ligne</span>' +
+      '<div class="hero">' + starfieldSvg() + '<span class="eyebrow">Lecture du matin · hors ligne</span>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p></div>" +
       '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>';
@@ -456,7 +508,8 @@
 
     var activeCat = null;
     filters.innerHTML = '<button class="chip" data-cat="" aria-pressed="true">Tout</button>' +
-      cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="false">'+escapeHtml(c)+"</button>"; }).join("");
+      cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="false">'+escapeHtml(c)+"</button>"; }).join("") +
+      '<button class="chip chip-random" id="randomBtn" type="button">Au hasard</button>';
 
     function draw(){
       var byCat = {};
@@ -465,21 +518,29 @@
         (byCat[r.categoryLabel] = byCat[r.categoryLabel] || []).push(r);
       });
       var out = "";
+      var i = 0;
       Object.keys(byCat).forEach(function(cat){
         out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
         byCat[cat].forEach(function(r){
-          out += '<a class="card" href="#/read/' + encodeURIComponent(r.path) + '">' +
+          out += '<a class="card" style="--i:' + i + '" href="#/read/' + encodeURIComponent(r.path) + '">' +
             '<div class="meta"><span>' + r.date + '</span><span class="dot">·</span><span>' + escapeHtml(r.categoryLabel) + "</span></div>" +
             "<h3>" + escapeHtml(r.title) + "</h3></a>";
+          i++;
         });
       });
       list.innerHTML = out || '<div class="empty">Rien dans cette catégorie.</div>';
     }
     draw();
     filters.addEventListener("click", function(e){
+      var randomBtn = e.target.closest("#randomBtn");
+      if (randomBtn){
+        var pick = rows[Math.floor(Math.random() * rows.length)];
+        location.hash = "#/read/" + encodeURIComponent(pick.path);
+        return;
+      }
       var btn = e.target.closest(".chip");
       if (!btn) return;
-      [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed","false"); });
+      [].forEach.call(filters.querySelectorAll(".chip:not(.chip-random)"), function(c){ c.setAttribute("aria-pressed","false"); });
       btn.setAttribute("aria-pressed","true");
       activeCat = btn.getAttribute("data-cat") || null;
       draw();
@@ -495,9 +556,14 @@
       cupwrap.hidden = true;
       return;
     }
-    var hit = INDEX_ROWS.filter(function(r){ return r.path === path; })[0];
+    var i = -1;
+    for (var k = 0; k < INDEX_ROWS.length; k++){
+      if (INDEX_ROWS[k].path === path){ i = k; break; }
+    }
+    var hit = i >= 0 ? INDEX_ROWS[i] : null;
+    var meta = { category: hit ? hit.categoryLabel : null, prev: i >= 0 ? (INDEX_ROWS[i+1] || null) : null, next: i > 0 ? INDEX_ROWS[i-1] : null };
     var articleEl = document.getElementById("article");
-    articleEl.innerHTML = renderArticle(md, hit ? hit.categoryLabel : null);
+    articleEl.innerHTML = renderArticle(md, meta);
     setupReveal(articleEl);
     updateCup();
   }

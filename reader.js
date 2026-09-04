@@ -63,12 +63,14 @@
   }
 
   /* ---------- article .md -> HTML ---------- */
-  function renderArticle(md, category){
+  function renderArticle(md, meta){
+    meta = meta || {};
     var blocks = md.replace(/\r\n/g,"\n").split(/\n\s*\n/).map(function(b){ return b.trim(); }).filter(Boolean);
     var editionLine = "";
     var sections = [];
     var current = null;
     var sourcesRaw = null;
+    var wordCount = 0;
 
     blocks.forEach(function(b){
       if (b.indexOf("## ") === 0){
@@ -91,14 +93,20 @@
         sourcesRaw = b.slice(1,-1);
         return;
       }
-      if (current) current.blocks.push(b);
+      if (current){
+        current.blocks.push(b);
+        wordCount += b.split(/\s+/).filter(Boolean).length;
+      }
     });
+
+    var readMin = Math.max(1, Math.round(wordCount / 200));
 
     var emIdx = editionLine.lastIndexOf("—");
     var dateLabel = emIdx >= 0 ? editionLine.slice(emIdx+1).trim() : editionLine.trim();
     var metaParts = [];
     if (dateLabel) metaParts.push(dateLabel);
-    if (category) metaParts.push(category);
+    if (meta.category) metaParts.push(meta.category);
+    metaParts.push(readMin + " min de lecture");
 
     var html = "";
     html += '<div class="article-hero">' + starfieldSvg() + '<span class="eyebrow">Veille Kalam &amp; Science</span>';
@@ -123,6 +131,17 @@
     if (sourcesRaw !== null){
       html += '<hr class="rule">';
       html += '<div class="sources"><span class="label">Sources citées</span><p>' + inlineFmt(sourcesRaw) + "</p></div>";
+    }
+
+    if (meta.prev || meta.next){
+      html += '<nav class="article-nav">';
+      html += meta.prev
+        ? '<a href="#/read/' + encodeURIComponent(meta.prev.path) + '"><span class="label">&larr; Précédent</span><span>' + escapeHtml(meta.prev.title) + "</span></a>"
+        : "<span></span>";
+      html += meta.next
+        ? '<a href="#/read/' + encodeURIComponent(meta.next.path) + '" class="next"><span class="label">Suivant &rarr;</span><span>' + escapeHtml(meta.next.title) + "</span></a>"
+        : "<span></span>";
+      html += "</nav>";
     }
 
     return html;
@@ -184,7 +203,7 @@
   function viewIndex(){
     cupwrap.hidden = true;
     app.innerHTML =
-      '<div class="hero"><span class="eyebrow">Lecture du matin</span>' +
+      '<div class="hero">' + starfieldSvg() + '<span class="eyebrow">Lecture du matin</span>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p></div>" +
       '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>';
@@ -201,7 +220,8 @@
 
       var activeCat = null;
       filters.innerHTML = '<button class="chip" data-cat="" aria-pressed="true">Tout</button>' +
-        cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="false">'+escapeHtml(c)+"</button>"; }).join("");
+        cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="false">'+escapeHtml(c)+"</button>"; }).join("") +
+        '<button class="chip chip-random" id="randomBtn" type="button">Au hasard</button>';
 
       function draw(){
         var byCat = {};
@@ -210,21 +230,29 @@
           (byCat[r.categoryLabel] = byCat[r.categoryLabel] || []).push(r);
         });
         var out = "";
+        var i = 0;
         Object.keys(byCat).forEach(function(cat){
           out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
           byCat[cat].forEach(function(r){
-            out += '<a class="card" href="#/read/' + encodeURIComponent(r.path) + '">' +
+            out += '<a class="card" style="--i:' + i + '" href="#/read/' + encodeURIComponent(r.path) + '">' +
               '<div class="meta"><span>' + r.date + '</span><span class="dot">·</span><span>' + escapeHtml(r.categoryLabel) + "</span></div>" +
               "<h3>" + escapeHtml(r.title) + "</h3></a>";
+            i++;
           });
         });
         list.innerHTML = out || '<div class="empty">Rien dans cette catégorie.</div>';
       }
       draw();
       filters.addEventListener("click", function(e){
+        var randomBtn = e.target.closest("#randomBtn");
+        if (randomBtn){
+          var pick = rows[Math.floor(Math.random() * rows.length)];
+          location.hash = "#/read/" + encodeURIComponent(pick.path);
+          return;
+        }
         var btn = e.target.closest(".chip");
         if (!btn) return;
-        [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed","false"); });
+        [].forEach.call(filters.querySelectorAll(".chip:not(.chip-random)"), function(c){ c.setAttribute("aria-pressed","false"); });
         btn.setAttribute("aria-pressed","true");
         activeCat = btn.getAttribute("data-cat") || null;
         draw();
@@ -240,18 +268,25 @@
     /* Seuls les chemins listés dans INDEX.md sont charges : la route ne sert
        pas de proxy fetch() generique pilote par l'URL. */
     ensureIndexRows(function(rows){
-      var hit = rows.filter(function(r){ return r.path === requestedPath; })[0];
+      var i = -1;
+      var hit = null;
+      for (var k = 0; k < rows.length; k++){
+        if (rows[k].path === requestedPath){ hit = rows[k]; i = k; break; }
+      }
       if (!hit){
         document.getElementById("article").innerHTML = '<p class="empty">Article introuvable.</p>';
         cupwrap.hidden = true;
         return;
       }
+      /* rows va du plus recent au plus ancien : "precedent" (chronologiquement
+         plus ancien) est l'index suivant, "suivant" (plus recent) l'index avant. */
+      var meta = { category: hit.categoryLabel, prev: rows[i+1] || null, next: i > 0 ? rows[i-1] : null };
       fetch(hit.path).then(function(r){
         if (!r.ok) throw new Error("not found");
         return r.text();
       }).then(function(md){
         var articleEl = document.getElementById("article");
-        articleEl.innerHTML = renderArticle(md, hit.categoryLabel);
+        articleEl.innerHTML = renderArticle(md, meta);
         setupReveal(articleEl);
         updateCup();
       }).catch(function(){
