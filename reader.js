@@ -47,6 +47,21 @@
     }).catch(function(){ cb([]); });
   }
 
+  /* ---------- hero starfield ---------- */
+  var STARS = [
+    {x:24,y:18,r:1.1,d:"0s"},   {x:80,y:52,r:.8,d:".6s"},  {x:140,y:14,r:1.3,d:"1.4s"},
+    {x:190,y:70,r:.9,d:".2s"},  {x:250,y:30,r:1.1,d:"1.8s"},{x:310,y:60,r:.8,d:".9s"},
+    {x:360,y:20,r:1.2,d:"2.4s"},{x:410,y:75,r:.9,d:".4s"}, {x:460,y:40,r:1.0,d:"1.1s"},
+    {x:510,y:65,r:.8,d:"2.0s"}, {x:555,y:22,r:1.2,d:".7s"},{x:590,y:55,r:.9,d:"1.6s"},
+    {x:60,y:85,r:.7,d:"2.2s"},  {x:230,y:90,r:.8,d:"1.3s"}
+  ];
+  function starfieldSvg(){
+    var circles = STARS.map(function(s){
+      return '<circle cx="' + s.x + '" cy="' + s.y + '" r="' + s.r + '" style="animation-delay:' + s.d + '"></circle>';
+    }).join("");
+    return '<svg class="starfield" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">' + circles + "</svg>";
+  }
+
   /* ---------- article .md -> HTML ---------- */
   function renderArticle(md, category){
     var blocks = md.replace(/\r\n/g,"\n").split(/\n\s*\n/).map(function(b){ return b.trim(); }).filter(Boolean);
@@ -86,7 +101,7 @@
     if (category) metaParts.push(category);
 
     var html = "";
-    html += '<div class="article-hero"><span class="eyebrow">Veille Kalam &amp; Science</span>';
+    html += '<div class="article-hero">' + starfieldSvg() + '<span class="eyebrow">Veille Kalam &amp; Science</span>';
     html += "<h1>" + inlineFmt(sections[0] ? sections[0].title : editionLine) + "</h1>";
     if (metaParts.length){
       html += '<div class="hero-meta">' + metaParts.map(function(p, i){
@@ -111,6 +126,24 @@
     }
 
     return html;
+  }
+
+  /* ---------- reveal sections on scroll ---------- */
+  function setupReveal(container){
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+    var sections = container.querySelectorAll("section");
+    if (!sections.length) return;
+    sections.forEach(function(s){ s.classList.add("vks-reveal"); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          entry.target.classList.add("vks-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.15, rootMargin:"0px 0px -40px 0px"});
+    sections.forEach(function(s){ io.observe(s); });
   }
 
   /* ---------- scroll -> coffee cup ---------- */
@@ -205,7 +238,9 @@
         if (!r.ok) throw new Error("not found");
         return r.text();
       }).then(function(md){
-        document.getElementById("article").innerHTML = renderArticle(md, hit.categoryLabel);
+        var articleEl = document.getElementById("article");
+        articleEl.innerHTML = renderArticle(md, hit.categoryLabel);
+        setupReveal(articleEl);
         updateCup();
       }).catch(function(){
         document.getElementById("article").innerHTML = '<p class="empty">Article introuvable.</p>';

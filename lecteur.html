@@ -153,7 +153,17 @@
   }
   .backlink:hover{ color:var(--accent); }
 
-  .article-hero{ margin-bottom:2.75rem; }
+  .article-hero{ position:relative; overflow:hidden; margin-bottom:2.75rem; }
+  .article-hero > .eyebrow, .article-hero > h1, .article-hero > .hero-meta{ position:relative; z-index:1; }
+  .starfield{
+    position:absolute; inset:-14px -6px auto -6px; width:calc(100% + 12px); height:92px;
+    z-index:0; pointer-events:none; overflow:visible;
+  }
+  .starfield circle{ fill:var(--accent-ink); opacity:.15; animation:vks-twinkle 3.6s ease-in-out infinite; }
+  @keyframes vks-twinkle{
+    0%,100%{ opacity:.12; }
+    50%{ opacity:.75; }
+  }
   .article-hero h1{
     font-family:"Fraunces",serif; font-optical-sizing:auto; font-weight:560;
     font-size:clamp(26px,4.6vw,36px); line-height:1.12; letter-spacing:-.01em;
@@ -167,6 +177,11 @@
 
   .article section{ margin-bottom:2.6rem; }
   .article section .eyebrow{ margin-bottom:.5rem; }
+  .article section.vks-reveal{
+    opacity:0; transform:translateY(14px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .article section.vks-reveal.vks-visible{ opacity:1; transform:translateY(0); }
   .article section.fait{ border-left:2px solid var(--accent); padding-left:1.4rem; }
   .article section.kalam{ border-left:2px solid var(--accent-2); padding-left:1.4rem; }
   .article section.synthese{
@@ -211,6 +226,11 @@
     .article p{ font-size:15.5px; }
     .article-hero h1{ font-size:24px; }
     .article section.fait, .article section.kalam{ padding-left:1rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .starfield circle{ animation:none; opacity:.3; }
+    .article section.vks-reveal{ opacity:1; transform:none; transition:none; }
   }
 </style>
 </head>
