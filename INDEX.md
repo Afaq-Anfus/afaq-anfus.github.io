@@ -4,6 +4,12 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-09-08 | Biologie | Le tube minuscule par lequel la vie complexe a peut-être commencé | [lien](biologie/2026-09-08-archee-asgard-vie-complexe.md) |
+| 2026-09-08 | Biologie | La vie avait le choix entre huit lettres et n'en a retenu que quatre | [lien](biologie/2026-09-08-alphabet-genetique-huit-lettres.md) |
+| 2026-09-08 | Médecine | Quatre gestes ordinaires, un gain que rien d'entre eux n'explique seul | [lien](medecine/2026-09-08-latam-fingers-cognition.md) |
+| 2026-09-08 | Médecine | Ce qu'une souris redevient en changeant une seule molécule | [lien](medecine/2026-09-08-plasmalogenes-vieillissement-reversible.md) |
+| 2026-09-08 | Physique | Le sang n'a pas le droit d'être un peu plus épais | [lien](physique/2026-09-08-reglage-fin-viscosite-vivant.md) |
+| 2026-09-08 | Physique | Un courant qui n'avait pas besoin d'angle droit | [lien](physique/2026-09-08-effet-hall-inattendu.md) |
 | 2026-09-08 | Astronomie | Un bourdonnement cosmique dont personne ne connaît la source | [lien](astronomie/2026-09-08-bourdonnement-cosmique-source-inconnue.md) |
 | 2026-09-08 | Astronomie | Un sursaut qui met dix mois à se faire entendre | [lien](astronomie/2026-09-08-ngc1275-delai-jets-radio.md) |
 | 2026-08-25 | Astronomie | Une étoile qui trahit la rotation d'un trou noir invisible | [lien](astronomie/2026-08-25-etoile-s301-spin-trou-noir.md) |
