@@ -83,6 +83,12 @@
     0%,100%{ box-shadow:0 0 0 0 color-mix(in srgb, var(--accent) 45%, transparent); }
     50%{ box-shadow:0 0 0 5px color-mix(in srgb, var(--accent) 0%, transparent); }
   }
+  .chrome-right{ display:flex; align-items:center; gap:14px; }
+  .aboutlink{
+    font-size:12.5px; font-weight:600; color:var(--ink-dim);
+    text-decoration:none; transition:color .15s ease;
+  }
+  .aboutlink:hover{ color:var(--accent); }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -138,8 +144,22 @@
   .hero p{
     max-width:46ch; margin:0 auto; opacity:.9; font-size:15px; position:relative;
   }
+  .hero-link{
+    display:inline-block; margin-top:14px; position:relative;
+    font-family:"Manrope",sans-serif; font-size:12.5px; font-weight:700;
+    color:#f3f6fb; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.4);
+    padding-bottom:2px; transition:border-color .15s ease, opacity .15s ease;
+  }
+  .hero-link:hover{ border-color:#fff; opacity:.85; }
 
   .wrap{ max-width:760px; margin:0 auto; padding:0 20px 80px; }
+
+  .about-body{ max-width:640px; margin:38px auto 0; }
+  .about-body p{
+    font-family:"Literata",serif; font-size:16.5px; line-height:1.7;
+    color:var(--ink); margin:0 0 18px; overflow-wrap:break-word;
+  }
+  .about-body .backlink{ margin-top:8px; }
 
   .filters{
     display:flex; gap:8px; flex-wrap:wrap;
@@ -321,7 +341,10 @@
 
 <div class="chrome">
   <a class="brand" href="#/"><span class="dot"></span>Veille Kalam &amp; Science</a>
-  <button class="themebtn" id="themeToggle" title="Changer le theme" aria-label="Changer le theme">◐</button>
+  <div class="chrome-right">
+    <a class="aboutlink" href="#/apropos">À propos</a>
+    <button class="themebtn" id="themeToggle" title="Changer le theme" aria-label="Changer le theme">◐</button>
+  </div>
 </div>
 
 <div class="progressbar" id="progressbar" hidden></div>
@@ -485,13 +508,14 @@
   }
 
   /* ---------- views ---------- */
-  function viewIndex(){
+  function viewIndex(initialCat){
     cupwrap.hidden = true;
     progressbar.hidden = true;
     app.innerHTML =
       '<div class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
-      "<p>Un fait scientifique par numero, relu a la lumiere du kalam ash'arite. A lire avec le premier cafe.</p></div></div>" +
+      "<p>Un fait scientifique par numero, relu a la lumiere du kalam ash'arite. A lire avec le premier cafe.</p>" +
+      '<a class="hero-link" href="#/apropos">Pourquoi ce site &rarr;</a></div></div>' +
       '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>';
 
     fetch("INDEX.md", {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(md){
@@ -505,9 +529,9 @@
       var cats = [];
       rows.forEach(function(r){ if (cats.indexOf(r.categoryLabel) === -1) cats.push(r.categoryLabel); });
 
-      var activeCat = null;
-      filters.innerHTML = '<button class="chip" data-cat="" aria-pressed="true">Tout</button>' +
-        cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="false">'+escapeHtml(c)+"</button>"; }).join("");
+      var activeCat = (initialCat && cats.indexOf(initialCat) !== -1) ? initialCat : null;
+      filters.innerHTML = '<button class="chip" data-cat="" aria-pressed="' + (activeCat ? "false" : "true") + '">Tout</button>' +
+        cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="'+(c === activeCat ? "true" : "false")+'">'+escapeHtml(c)+"</button>"; }).join("");
 
       function draw(){
         var byCat = {};
@@ -546,6 +570,28 @@
     });
   }
 
+  function viewAbout(){
+    cupwrap.hidden = true;
+    progressbar.hidden = true;
+    var cats = ["Astronomie", "Physique", "Medecine", "Biologie"];
+    var chipsHtml = cats.map(function(c){
+      return '<a class="chip" href="#/cat/' + encodeURIComponent(c) + '">' + escapeHtml(c) + "</a>";
+    }).join("");
+    app.innerHTML =
+      '<div class="hero"><div class="inner"><div class="eyebrow">Pourquoi ce site</div>' +
+      "<h1>Kalam &amp; Science, chaque mardi</h1>" +
+      "<p>Un fait scientifique, une doctrine ash'arite classique, et le pont — direct ou indirect — entre les deux.</p></div></div>" +
+      '<div class="wrap"><div class="filters">' + chipsHtml + '</div>' +
+      '<div class="about-body">' +
+      "<p>Chaque semaine, ce site retient un seul fait scientifique récent (en physique, en médecine, en biologie ou en astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique de l'islam sunnite. Ce n'est ni un site de vulgarisation scientifique ni un site de prédication : c'est un exercice de lecture, qui prend au sérieux à la fois l'exigence de la science et celle de la théologie, sans réduire l'une à l'autre.</p>" +
+      "<p>Chaque numéro suit le même format en quatre temps. D'abord le fait lui-même, sourcé avec précision (institution, date, revue, DOI quand il existe), choisi de préférence dans des sources primaires (communiqués d'universités, revues à comité de lecture) plutôt que dans la presse généraliste. Ensuite une doctrine ash'arite classique, exposée pour elle-même, sans être encore pliée au fait scientifique (l'école est large : Ghazali et Razi bien sûr, mais aussi Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Baghdadi, Sanusi, Iji, Juwayni, et d'autres). Puis le pont entre les deux, qui distingue toujours un lien direct (le fait confirme concrètement la thèse) d'un lien indirect (le fait fait seulement écho à la thèse, sans la démontrer), et qui refuse d'en forcer un là où il ne tient pas. Enfin une synthèse brève.</p>" +
+      "<p>Aucun numéro ne prétend que la science prouve une doctrine théologique, ni que la théologie explique un mécanisme physique : ce sont deux registres distincts, et la confusion des deux dessert autant la science que le kalam. Ce que ce site propose, semaine après semaine, c'est de les lire ensemble sans les confondre, en tenant chacun à la hauteur qui est la sienne.</p>" +
+      "<p>Le choix du fait scientifique privilégie ce qui touche vraiment à la causalité, à la contingence, à la finalité, à l'origine ou à la conscience, plutôt que l'anecdote. Les sources salafies ou wahhabites sont exclues sans exception, y compris pour la partie kalam. Ce site est un projet personnel, pensé pour une lecture du mardi matin, café en main.</p>" +
+      '<a class="backlink" href="#/">&larr; Tous les numeros</a>' +
+      '</div></div>';
+    setupReveal(document.querySelector(".about-body"));
+  }
+
   function viewReader(path){
     var catLabel = categoryFromPath(path);
     var dm = path.match(/(\d{4}-\d{2}-\d{2})/);
@@ -576,8 +622,11 @@
 
   function route(){
     var hash = location.hash || "#/";
-    var m = hash.match(/^#\/read\/(.+)$/);
-    if (m){ viewReader(decodeURIComponent(m[1])); }
+    var mRead = hash.match(/^#\/read\/(.+)$/);
+    var mCat = hash.match(/^#\/cat\/(.+)$/);
+    if (mRead){ viewReader(decodeURIComponent(mRead[1])); }
+    else if (hash === "#/apropos"){ viewAbout(); }
+    else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }
     window.scrollTo(0,0);
   }
