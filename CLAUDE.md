@@ -19,6 +19,14 @@ conscience, ou la disproportion cause/effet).
 Sources interdites : tout site salafi ou wahhabite, sans exception, y
 compris pour la partie kalam.
 
+Varier le domaine d'un numéro à l'autre (physique, médecine, biologie,
+astronomie) : ne pas enchaîner plusieurs numéros de suite dans le même
+domaine sauf si le résultat scientifique le justifie vraiment (demande
+explicite de Baki, 8 septembre 2026, après plusieurs numéros
+d'astronomie consécutifs). En cas de choix entre deux résultats
+également pertinents pour la lecture kalamique, préférer celui du
+domaine le moins couvert récemment (voir INDEX.md).
+
 ## 2. Format de l'article (fixe, ne pas dévier — 4 parties)
 
 - Titre : "Veille Kalam & Science — [date]"
@@ -107,6 +115,23 @@ Si l'app grossit ou change de structure, revalider après coup : la tasse
 café doit rester cachée sur la vue liste (`.cupwrap[hidden]`) et n'apparaître
 qu'en lecture, et l'eyebrow de la première section doit toujours afficher
 "Le fait" (pas le titre évocateur dupliqué).
+
+Chaque article a une couverture (façon couverture de livre, carrée) :
+un fichier `.jpg` de même nom que le `.md` (même dossier, juste
+l'extension qui change, ex.
+`astronomie/2026-08-25-etoile-s301-spin-trou-noir.jpg`). Générée via
+Nano Banana (pas d'accès API image généré en interne, donc étape
+manuelle) : après avoir écrit l'article, donne à Baki le titre et un
+prompt (format carré 1:1, illustration façon couverture de livre,
+peinture éditoriale, éclairage sombre et atmosphérique, palette
+bleu nuit → violet → ambre — dans l'esprit de `#1a1330`, `#5a4a7a`,
+`#e3a25f`, `#f7ecd9` — jamais de texte/lettre/chiffre dans l'image,
+un seul sujet visuel fort qui illustre le fait précis de l'article, pas
+un symbole générique de la catégorie). Baki génère et renvoie la photo ;
+l'enregistrer telle quelle sous ce nom avant de mettre à jour
+`INDEX.md`. `lecteur.html` l'affiche via `<img src=".../slug.jpg">`
+(carré au-dessus du titre sur la liste, bannière carrée en tête
+d'article) ; `build_app_tel.py` l'embarque en base64 dans `app-tel.html`.
 
 Après chaque nouvel article (une fois `INDEX.md` mis à jour), régénérer
 aussi la version téléphone : `python tools/build_app_tel.py`. Ce script
