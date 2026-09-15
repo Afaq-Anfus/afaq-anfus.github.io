@@ -4,6 +4,7 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-09-15 | Astronomie | Un même souffle qui étouffe ici et embrase là | [lien](astronomie/2026-09-15-agn-feedback-formation-etoiles.md) |
 | 2026-09-08 | Biologie | Le tube minuscule par lequel la vie complexe a peut-être commencé | [lien](biologie/2026-09-08-archee-asgard-vie-complexe.md) |
 | 2026-09-08 | Biologie | La vie avait le choix entre huit lettres et n'en a retenu que quatre | [lien](biologie/2026-09-08-alphabet-genetique-huit-lettres.md) |
 | 2026-09-08 | Médecine | Quatre gestes ordinaires, un gain que rien d'entre eux n'explique seul | [lien](medecine/2026-09-08-latam-fingers-cognition.md) |
