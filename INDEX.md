@@ -4,6 +4,7 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-09-22 | Physique | Deux particules qui ne se disent rien | [lien](physique/2026-09-22-intrication-occasionalisme.md) |
 | 2026-09-22 | Physique | Le silence d'un détecteur sous mille quatre cents mètres de roche | [lien](physique/2026-09-22-gravite-chat-schrodinger-gran-sasso.md) |
 | 2026-09-15 | Astronomie | Un même souffle qui étouffe ici et embrase là | [lien](astronomie/2026-09-15-agn-feedback-formation-etoiles.md) |
 | 2026-09-08 | Biologie | Le tube minuscule par lequel la vie complexe a peut-être commencé | [lien](biologie/2026-09-08-archee-asgard-vie-complexe.md) |
