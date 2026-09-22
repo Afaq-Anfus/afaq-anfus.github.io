@@ -172,6 +172,7 @@
     padding:6px 12px; border-radius:999px; cursor:pointer;
     transition:background .18s ease, color .18s ease, border-color .18s ease, transform .1s ease;
   }
+  a.chip{ text-decoration:none; display:inline-block; }
   .chip:hover{ border-color:var(--accent); color:var(--accent); }
   .chip:active{ transform:scale(.95); }
   .chip[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
@@ -278,6 +279,7 @@
     color:var(--accent); font-weight:700;
   }
   .meta-row .dot-sep{ opacity:.5; font-weight:400; }
+  .article h2.solo{ margin-top:34px; }
   .section-eyebrow{
     font-family:"Manrope",sans-serif; font-size:11px; font-weight:700;
     letter-spacing:.14em; text-transform:uppercase; color:var(--accent);
@@ -328,12 +330,18 @@
     100%{ transform:translateY(-9px); opacity:0; }
   }
   @media (max-width:560px){
-    .cupwrap{ top:auto; bottom:16px; right:16px; }
+    .cupwrap{
+      top:auto; bottom:16px; right:12px; padding:6px 8px 5px; border-radius:14px;
+      background:color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter:blur(6px); border:1px solid var(--border);
+    }
+    .cupwrap svg{ width:38px; height:43px; }
   }
 
   @media (max-width:520px){
     .article p{ font-size:15.5px; }
     .article h1{ font-size:24px; }
+    .meta-row{ font-size:11px; letter-spacing:.03em; gap:6px 8px; }
   }
 </style>
 </head>
@@ -343,7 +351,7 @@
   <a class="brand" href="#/"><span class="dot"></span>Veille Kalam &amp; Science</a>
   <div class="chrome-right">
     <a class="aboutlink" href="#/apropos">À propos</a>
-    <button class="themebtn" id="themeToggle" title="Changer le theme" aria-label="Changer le theme">◐</button>
+    <button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
 </div>
 
@@ -389,8 +397,8 @@
     try{ localStorage.setItem("vks-theme", next || ""); }catch(e){}
   });
 
-  var CATS = {astronomie:"Astronomie", medecine:"Medecine", biologie:"Biologie", physique:"Physique", divers:"Divers"};
-  var MONTHS_FR = ["janvier","fevrier","mars","avril","mai","juin","juillet","aout","septembre","octobre","novembre","decembre"];
+  var CATS = {astronomie:"Astronomie", medecine:"Médecine", biologie:"Biologie", physique:"Physique", divers:"Divers"};
+  var MONTHS_FR = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
   var app = document.getElementById("app");
 
   function escapeHtml(s){
@@ -445,9 +453,14 @@
         if (h2count === 0){
           html += '<div class="section-eyebrow">Le fait</div>';
         } else {
-          var eyebrow = heading.split(/[:—-]/)[0].trim();
-          html += '<div class="section-eyebrow">' + escapeHtml(eyebrow) + "</div>";
-          html += "<h2>" + inlineFmt(heading) + "</h2>";
+          var colon = heading.indexOf(":");
+          if (colon > 0){
+            var sub = heading.slice(colon + 1).trim();
+            html += '<div class="section-eyebrow">' + escapeHtml(heading.slice(0, colon).trim()) + "</div>";
+            html += "<h2>" + inlineFmt(sub.charAt(0).toUpperCase() + sub.slice(1)) + "</h2>";
+          } else {
+            html += '<h2 class="solo">' + inlineFmt(heading) + "</h2>";
+          }
         }
         h2count++;
       } else if (b.indexOf("# ") === 0){
@@ -514,7 +527,7 @@
     app.innerHTML =
       '<div class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
-      "<p>Un fait scientifique par numero, relu a la lumiere du kalam ash'arite. A lire avec le premier cafe.</p>" +
+      "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p>" +
       '<a class="hero-link" href="#/apropos">Pourquoi ce site &rarr;</a></div></div>' +
       '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>';
 
@@ -523,7 +536,7 @@
       var list = document.getElementById("list");
       var filters = document.getElementById("filters");
       if (!rows.length){
-        list.innerHTML = '<div class="empty">Aucun numero pour le moment. Le premier arrive au prochain lundi soir.</div>';
+        list.innerHTML = '<div class="empty">Aucun numéro pour le moment. Le premier arrive au prochain lundi soir.</div>';
         return;
       }
       var cats = [];
@@ -548,20 +561,23 @@
             var delay = (idx++ * 45);
             out += '<a class="card" style="animation-delay:' + delay + 'ms" href="#/read/' + encodeURIComponent(r.path) + '">' +
               '<img class="cover" src="' + escapeHtml(coverPath(r.path)) + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' +
-              '<div class="body"><div class="meta"><span>' + r.date + "</span></div>" +
+              '<div class="body"><div class="meta"><span>' + dateFR(r.date) + "</span></div>" +
               "<h3>" + escapeHtml(r.title) + "</h3></div></a>";
           });
           out += '</div>';
         });
-        list.innerHTML = out || '<div class="empty">Rien dans cette categorie.</div>';
+        list.innerHTML = out || '<div class="empty">Rien dans cette catégorie.</div>';
       }
       draw();
+      onIndex = true;
+      restoreIndexScroll();
       filters.addEventListener("click", function(e){
         var btn = e.target.closest(".chip");
         if (!btn) return;
         [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed","false"); });
         btn.setAttribute("aria-pressed","true");
         activeCat = btn.getAttribute("data-cat") || null;
+        try{ history.replaceState(null, "", activeCat ? "#/cat/" + encodeURIComponent(activeCat) : "#/"); }catch(e){}
         draw();
       });
     }).catch(function(){
@@ -573,21 +589,21 @@
   function viewAbout(){
     cupwrap.hidden = true;
     progressbar.hidden = true;
-    var cats = ["Astronomie", "Physique", "Medecine", "Biologie"];
+    var cats = ["Astronomie", "Physique", "Médecine", "Biologie"];
     var chipsHtml = cats.map(function(c){
       return '<a class="chip" href="#/cat/' + encodeURIComponent(c) + '">' + escapeHtml(c) + "</a>";
     }).join("");
     app.innerHTML =
       '<div class="hero"><div class="inner"><div class="eyebrow">Pourquoi ce site</div>' +
       "<h1>Kalam &amp; Science, chaque mardi</h1>" +
-      "<p>Un fait scientifique, une doctrine ash'arite classique, et le pont — direct ou indirect — entre les deux.</p></div></div>" +
+      "<p>Un fait scientifique, une doctrine ash'arite classique, et le pont (direct ou indirect) entre les deux.</p></div></div>" +
       '<div class="wrap"><div class="filters">' + chipsHtml + '</div>' +
       '<div class="about-body">' +
       "<p>Chaque semaine, ce site retient un seul fait scientifique récent (en physique, en médecine, en biologie ou en astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique de l'islam sunnite. Ce n'est ni un site de vulgarisation scientifique ni un site de prédication : c'est un exercice de lecture, qui prend au sérieux à la fois l'exigence de la science et celle de la théologie, sans réduire l'une à l'autre.</p>" +
       "<p>Chaque numéro suit le même format en quatre temps. D'abord le fait lui-même, sourcé avec précision (institution, date, revue, DOI quand il existe), choisi de préférence dans des sources primaires (communiqués d'universités, revues à comité de lecture) plutôt que dans la presse généraliste. Ensuite une doctrine ash'arite classique, exposée pour elle-même, sans être encore pliée au fait scientifique (l'école est large : Ghazali et Razi bien sûr, mais aussi Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Baghdadi, Sanusi, Iji, Juwayni, et d'autres). Puis le pont entre les deux, qui distingue toujours un lien direct (le fait confirme concrètement la thèse) d'un lien indirect (le fait fait seulement écho à la thèse, sans la démontrer), et qui refuse d'en forcer un là où il ne tient pas. Enfin une synthèse brève.</p>" +
       "<p>Le kalam ash'arite n'est pas une lecture pieuse plaquée sur la science depuis l'extérieur : c'est, depuis l'origine, une théologie rationnelle, qui prétend établir l'existence et les attributs de Dieu par la seule raison (al-'aql), sans faire reposer sa preuve sur la révélation. C'est précisément ce qui rend légitime de le faire dialoguer avec la science dite mondaine, elle aussi fille de la raison : il ne s'agit pas de forcer l'un dans l'autre deux domaines étrangers, mais de faire travailler ensemble deux usages de la même raison. Chaque numéro reste honnête sur la portée exacte du lien qu'il établit (direct quand le fait confirme concrètement une thèse, indirect quand il n'en est qu'un écho), mais l'entreprise elle-même, penser la science à la lumière du kalam, n'a rien d'une confusion de genres : c'est le projet.</p>" +
       "<p>Le choix du fait scientifique privilégie ce qui touche vraiment à la causalité, à la contingence, à la finalité, à l'origine ou à la conscience, plutôt que l'anecdote. Le kalam ash'arite (et, sur certains points, maturidite) n'est pas ici une école parmi d'autres : pendant plus d'un millénaire, il a constitué l'orthodoxie sunnite dominante, du Maghreb à l'Asie du Sud-Est, bien avant les courants qui le rejettent aujourd'hui. Ce site est un projet personnel, pensé pour une lecture du mardi matin, café en main.</p>" +
-      '<a class="backlink" href="#/">&larr; Tous les numeros</a>' +
+      '<a class="backlink" href="#/">&larr; Tous les numéros</a>' +
       '</div></div>';
     setupReveal(document.querySelector(".about-body"));
   }
@@ -596,7 +612,7 @@
     var catLabel = categoryFromPath(path);
     var dm = path.match(/(\d{4}-\d{2}-\d{2})/);
     var dateLabel = dm ? dateFR(dm[1]) : "";
-    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="#/">&larr; Tous les numeros</a>' +
+    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="#/">&larr; Tous les numéros</a>' +
       '<img class="cover-hero" src="' + escapeHtml(coverPath(path)) + '" alt="" onerror="this.style.display=\'none\'">' +
       '<div class="article" id="article"><p>Chargement…</p></div></div>';
     cupwrap.hidden = false;
@@ -620,15 +636,21 @@
     });
   }
 
+  var indexScroll = 0, onIndex = false;
+  window.addEventListener("scroll", function(){ if (onIndex) indexScroll = window.scrollY; }, {passive:true});
+  function restoreIndexScroll(){ window.scrollTo({top:indexScroll, behavior:"instant"}); }
+
   function route(){
     var hash = location.hash || "#/";
+    var isIndex = hash === "#/" || /^#\/cat\//.test(hash);
+    onIndex = false;
     var mRead = hash.match(/^#\/read\/(.+)$/);
     var mCat = hash.match(/^#\/cat\/(.+)$/);
     if (mRead){ viewReader(decodeURIComponent(mRead[1])); }
     else if (hash === "#/apropos"){ viewAbout(); }
     else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }
-    window.scrollTo(0,0);
+    if (!isIndex) window.scrollTo({top:0, behavior:"instant"});
   }
   window.addEventListener("hashchange", route);
   route();
