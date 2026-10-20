@@ -4,6 +4,9 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-10-20 | Médecine | Le gène à risque qui n'a pas tenu sa promesse | [lien](medecine/2026-10-20-fibronectine-apoe4-alzheimer.md) |
+| 2026-10-20 | Physique | L'agent qui doit oublier pour mieux agir | [lien](physique/2026-10-20-agent-qui-doit-oublier.md) |
+| 2026-10-20 | Biologie | Deux cellules qui pouvaient tout devenir | [lien](biologie/2026-10-20-lignage-embryon-souris.md) |
 | 2026-09-29 | Biologie | Des vers qui vivent plus longtemps grâce à un grain d'aimant | [lien](biologie/2026-09-29-bacterie-magnetique-longevite-ajal.md) |
 | 2026-09-22 | Physique | Deux particules qui ne se disent rien | [lien](physique/2026-09-22-intrication-occasionalisme.md) |
 | 2026-09-22 | Physique | Le silence d'un détecteur sous mille quatre cents mètres de roche | [lien](physique/2026-09-22-gravite-chat-schrodinger-gran-sasso.md) |
