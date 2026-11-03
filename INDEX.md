@@ -4,6 +4,8 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-11-03 | Médecine | La peur qui revient n'est pas un objet qu'on ressort (partie 2) | [lien](medecine/2026-11-03-memoire-peur-partie-2.md) |
+| 2026-11-03 | Biologie | Un sens que le bruit d'une ville suffit à éteindre (partie 2) | [lien](biologie/2026-11-03-boussole-oiseaux-partie-2.md) |
 | 2026-11-03 | Médecine | Un cerveau qui préfère se tromper dans le bon sens | [lien](medecine/2026-11-03-hippocampe-danger-securite-ptsd.md) |
 | 2026-11-03 | Biologie | La torsion d'une seule molécule dans la boussole du vivant | [lien](biologie/2026-11-03-cryptochrome-boussole-chiralite.md) |
 | 2026-11-03 | Astronomie | Une comète venue d'ailleurs qui porte la marque d'un froid extrême | [lien](astronomie/2026-11-03-3i-atlas-methane-deuterium.md) |
