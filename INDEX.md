@@ -4,6 +4,10 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-11-03 | Médecine | Un cerveau qui préfère se tromper dans le bon sens | [lien](medecine/2026-11-03-hippocampe-danger-securite-ptsd.md) |
+| 2026-11-03 | Biologie | La torsion d'une seule molécule dans la boussole du vivant | [lien](biologie/2026-11-03-cryptochrome-boussole-chiralite.md) |
+| 2026-11-03 | Astronomie | Une comète venue d'ailleurs qui porte la marque d'un froid extrême | [lien](astronomie/2026-11-03-3i-atlas-methane-deuterium.md) |
+| 2026-11-03 | Astronomie | Deux anneaux autour d'un soleil éteint | [lien](astronomie/2026-11-03-naine-blanche-double-anneau.md) |
 | 2026-10-20 | Médecine | Le gène à risque qui n'a pas tenu sa promesse | [lien](medecine/2026-10-20-fibronectine-apoe4-alzheimer.md) |
 | 2026-10-20 | Physique | L'agent qui doit oublier pour mieux agir | [lien](physique/2026-10-20-agent-qui-doit-oublier.md) |
 | 2026-10-20 | Biologie | Deux cellules qui pouvaient tout devenir | [lien](biologie/2026-10-20-lignage-embryon-souris.md) |
