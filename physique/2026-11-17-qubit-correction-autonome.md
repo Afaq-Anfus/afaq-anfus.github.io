@@ -1,0 +1,25 @@
+# Veille Kalam & Science — 17 novembre 2026
+
+## Un état quantique qui ne dure que si on l'entretient
+
+Une équipe de l'Université des sciences et technologies de Chine et de l'Université du Zhejiang, dont Yi Li est l'un des premiers auteurs, publie dans Nature Physics une démonstration de correction d'erreurs quantiques autonome qui prolonge la vie d'un qubit au-delà de ce que permet le meilleur qubit physique non protégé (« Beating the break-even point with autonomous quantum error correction », Nature Physics, 2026, DOI 10.1038/s41567-026-03486-y ; version préliminaire arXiv 2504.16746 ; présentation sur Phys.org le 17 novembre 2026). Un qubit est fragile par nature : l'information qu'il porte se dégrade d'elle-même sous l'effet des perturbations de l'environnement (ici, les fluctuations du champ magnétique), et toute l'informatique quantique se heurte à cette dissipation spontanée.
+
+L'équipe a encodé un qubit logique dans quatre niveaux d'énergie internes d'un seul ion de calcium piégé. Le mouvement commun de deux ions sert à absorber le désordre introduit par les erreurs, puis un second ion, dit « refroidisseur », évacue ce désordre par refroidissement laser, ce qui remet le système en état. Le tout se fait sans mesure intermédiaire, sans vérification répétée et sans rétroaction en temps réel. Dans les conditions ordinaires du laboratoire, le qubit protégé a vécu 42,7 millisecondes contre 29,4 pour le meilleur qubit physique ; sous un bruit magnétique ajouté, il a duré presque douze fois plus longtemps que le meilleur qubit non protégé. Les auteurs parlent d'un dépassement du seuil de rentabilité. Il reste à passer à plusieurs qubits logiques et à des opérations entre eux, et un autre groupe (MIT et Caltech) a atteint un seuil comparable par une voie différente.
+
+## Lecture kalamique : le besoin ne cesse pas avec le commencement
+
+Une question discutée par les théologiens tardifs porte sur la raison pour laquelle le monde a besoin d'un agent ('illat al-haja). Certains anciens répondaient : parce qu'il a commencé (al-huduth). Fakhr al-Din al-Razi, dans Muhassal Afkar al-Mutaqaddimin wa-l-Muta'akhkhirin (section sur ce qui rend nécessaire l'agent), soutient au contraire que la raison du besoin est la contingence (al-imkan) : une chose qui n'a pas en elle-même de quoi exister n'a pas davantage en elle-même de quoi continuer d'exister. Si le besoin tenait seulement au commencement, une chose une fois produite pourrait subsister seule ; mais sa contingence ne disparaît pas avec son apparition, elle l'accompagne à chaque instant.
+
+Sa'd al-Din al-Taftazani reprend la discussion dans Sharh al-Maqasid (chapitre sur les preuves de l'existence du Créateur) et en tire la conséquence que les Ash'arites partagent par ailleurs avec leur doctrine de l'accident qui ne dure pas : le monde n'est pas une horloge remontée une fois puis laissée à elle-même. Sa persistance est un don renouvelé autant que son origine, et la durée d'une chose n'est pas un acquis mais un entretien.
+
+## Kalam & Science
+
+Le lien est direct sur un plan précis. Un état quantique est l'exemple parfait d'une chose qui ne persiste pas d'elle-même : laissé seul, il se dégrade, et cette dégradation n'a pas besoin d'une cause particulière pour se produire, elle est la pente ordinaire du système. L'expérience chinoise ne le rend pas plus solide ; elle l'entretient sans relâche, en évacuant à chaque instant le désordre qui l'envahit. Ce qui dure, ici, ne dure que parce qu'on le soutient. La physique donne une image saisissante de la thèse de Razi : le besoin d'un soutien ne s'arrête pas une fois l'état préparé.
+
+Le lien est indirect sur la nature de ce soutien. Le refroidissement laser est un mécanisme physique, une cause seconde qui prend sa place dans l'ordre institué, et nul ne prétend que l'ion refroidisseur joue le rôle que le kalam attribue à Dieu. L'argument de Razi porte sur la contingence de toute chose, y compris des objets qui paraissent stables comme une montagne, et non sur la fragilité de quelques objets particuliers. Mais l'expérience a le mérite de rendre visible, sur un cas extrême, ce que la stabilité de la montagne dissimule : persister est un fait qui réclame une raison, au même titre que commencer.
+
+## Synthèse
+
+Un qubit laissé à lui-même s'efface, et l'on n'allonge sa vie qu'en l'entretenant à chaque instant. La physique quantique en fait une prouesse technique. Razi en avait fait une thèse sur le monde entier : ce qui n'a pas en soi de quoi exister n'a pas non plus de quoi durer.
+
+*Sources citées : Li, Y. et al. (Université des sciences et technologies de Chine, Université du Zhejiang), « Beating the break-even point with autonomous quantum error correction », Nature Physics, 2026, DOI 10.1038/s41567-026-03486-y (arXiv 2504.16746) ; présentation sur Phys.org, 17 novembre 2026. Pour le kalam : Muhassal Afkar al-Mutaqaddimin wa-l-Muta'akhkhirin de Fakhr al-Din al-Razi (section sur la raison du besoin d'un agent, contingence ou commencement) ; Sharh al-Maqasid de Sa'd al-Din al-Taftazani (chapitre sur les preuves de l'existence du Créateur).*
