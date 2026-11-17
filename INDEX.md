@@ -4,6 +4,9 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-11-17 | Biologie | Les corneilles qui lisent dans le regard des hommes | [lien](biologie/2026-11-17-corneilles-regard-humain.md) |
+| 2026-11-17 | Médecine | Le goût que l'on apprend par l'estomac | [lien](medecine/2026-11-17-gout-appris-par-l-estomac.md) |
+| 2026-11-17 | Médecine | Pourquoi l'on a plus froid en vieillissant | [lien](medecine/2026-11-17-froid-vieillissement-graisse-brune.md) |
 | 2026-11-17 | Biologie | Le gène s'allume quand même, mais pas à son heure | [lien](biologie/2026-11-17-arn-horloge-genes.md) |
 | 2026-11-17 | Physique | Un état quantique qui ne dure que si on l'entretient | [lien](physique/2026-11-17-qubit-correction-autonome.md) |
 | 2026-11-17 | Astronomie | Des mondes qui se font par mille chocs lents | [lien](astronomie/2026-11-17-beta-pictoris-glace-collisions.md) |

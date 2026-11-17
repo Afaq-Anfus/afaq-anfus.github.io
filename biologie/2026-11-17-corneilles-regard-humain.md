@@ -1,0 +1,25 @@
+# Veille Kalam & Science — 17 novembre 2026
+
+## Les corneilles qui lisent dans le regard des hommes
+
+Dave J. Colucci et Anne Clark (Université de Binghamton) publient dans Behavioral Ecology une étude de terrain sur les corneilles d'Amérique des villes et des campagnes (« Experience affects novel object aversion and the use of human cues in rural and urban American crows », Behavioral Ecology, 2026, DOI 10.1093/beheco/arag135 ; présentation sur Phys.org le 16 novembre 2026). L'équipe a suivi dix familles de corneilles urbaines à Ithaca et dix familles rurales dans le village voisin de Dryden, dans l'État de New York. Elle leur a offert des cacahuètes posées à côté d'objets familiers ou inconnus (un caillou, un épi de maïs, une boîte de plats à emporter, un pied de lampe en bois), puis a observé leur réaction à l'approche d'un humain qui les regardait ou détournait les yeux.
+
+Les objets familiers ne suscitaient guère d'hésitation, mais ce qui était familier différait selon le milieu : l'épi de maïs pour les corneilles rurales, la boîte de plats à emporter pour les urbaines, chacune se méfiant de l'objet que l'autre ignorait. Contre toute attente, les corneilles des villes se montraient globalement plus méfiantes face à la nouveauté. Face aux humains, les corneilles rurales s'enfuyaient de loin, que la personne les regarde ou non, tandis que les urbaines restaient plus volontiers en place lorsque la personne approchait sans les regarder. L'échantillon est réduit (dix familles par groupe) et l'article ne donne pas de distances chiffrées ; l'idée que les corneilles rurales craignent davantage l'homme parce qu'on les y chasse est présentée comme une explication plausible, non comme un résultat.
+
+## Lecture kalamique : connaître l'intention par les indices
+
+Imam al-Haramayn al-Juwayni, dans al-Burhan fi Usul al-Fiqh (livre sur les nouvelles), traite d'une question que les théologiens jugeaient décisive : comment savons-nous ce qui se passe dans l'âme d'autrui ? Il répond que nous le savons souvent avec certitude par les indices des circonstances (qara'in al-ahwal). La rougeur du visage fait connaître la honte, la pâleur la peur, le regard posé ou détourné l'intention de celui qui approche. Ce savoir n'est ni une démonstration ni une simple conjecture : Dieu le crée en nous, par habitude, à la vue de ces signes, et il peut atteindre la nécessité.
+
+Abu Hamid al-Ghazali reprend et précise cette doctrine dans al-Mustasfa min 'Ilm al-Usul (partie sur la nouvelle transmise par un grand nombre et les indices). Il ajoute que la valeur des indices dépend de l'expérience de celui qui les lit : un même signe livre une certitude à l'homme rompu aux circonstances et laisse l'inexpérimenté dans le doute. Les indices ne parlent pas d'eux-mêmes ; ils parlent à celui en qui l'habitude a fixé leur sens.
+
+## Kalam & Science
+
+Le lien est direct sur la forme de ce savoir. Les corneilles urbaines lisent l'intention d'un humain à un indice (la direction de son regard) et règlent leur fuite en conséquence ; les rurales, qui n'ont pas la même expérience des hommes, ne font pas cette distinction et fuient de toute façon. L'indice est le même, sa lecture diffère selon l'expérience. C'est exactement ce que Ghazali disait de la valeur des qara'in : elles ne livrent leur sens qu'à celui chez qui l'habitude l'a établi. L'étude montre la même chose pour les objets : le maïs et la boîte en carton ne portent pas en eux le caractère de familier ou d'inquiétant, ils le reçoivent de l'histoire de celui qui les voit.
+
+Le lien est indirect sur le reste. Juwayni et Ghazali parlaient du savoir humain, et leur enjeu était la certitude qu'un juriste peut tirer d'un témoignage ou d'une situation ; la corneille n'est ni témoin ni juge. Les éthologues décrivent par ailleurs un apprentissage par association, sans prétendre que l'oiseau « sait » au sens où le kalam l'entend. La résonance tient au mécanisme commun : un signe extérieur, une habitude acquise, une conduite réglée sur une intention que l'on ne voit pas. Le kalam en faisait une voie du savoir, l'éthologie en fait une compétence animale, et les deux s'accordent pour dire que l'indice ne contient pas son sens.
+
+## Synthèse
+
+Une corneille de ville sait qu'un homme qui ne la regarde pas ne vient pas pour elle ; une corneille des champs ne fait pas la différence. Le même regard ne dit pas la même chose à deux oiseaux d'expérience différente. Juwayni et Ghazali avaient décrit ce savoir par indices, créé par l'habitude et proportionné à l'expérience de celui qui lit.
+
+*Sources citées : Colucci, D. J., Clark, A. et al., « Experience affects novel object aversion and the use of human cues in rural and urban American crows », Behavioral Ecology, 2026, DOI 10.1093/beheco/arag135 ; communiqué de l'Université de Binghamton relayé par Phys.org, 16 novembre 2026. Pour le kalam : al-Burhan fi Usul al-Fiqh d'Imam al-Haramayn al-Juwayni (livre sur les nouvelles, savoir par les indices des circonstances) ; al-Mustasfa min 'Ilm al-Usul d'Abu Hamid al-Ghazali (partie sur la nouvelle transmise par un grand nombre et les indices).*
