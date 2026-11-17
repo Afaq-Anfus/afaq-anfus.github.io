@@ -1,0 +1,25 @@
+# Veille Kalam & Science — 17 novembre 2026
+
+## Le trou noir qu'il fallait voir deux fois
+
+Une équipe de quatre chercheurs du CSIRO (l'agence scientifique nationale australienne), conduite par Samuel Lai sous la direction de projet de Nithyanandan Thyagarajan, publie dans Nature une nouvelle analyse des données qui avaient produit en 2019 la première image d'un trou noir, celui de la galaxie M87 (« Independent interferometric observable confirms black hole shadow in M87* », Nature, 2026, DOI 10.1038/s41586-026-11241-9 ; communiqué du CSIRO relayé par Phys.org le 11 novembre 2026). L'image de 2019, un anneau lumineux autour d'une ombre, avait été obtenue par l'Event Horizon Telescope, un réseau de radiotélescopes répartis sur la Terre dont on combine les signaux. Sa reconstruction exigeait de nombreux choix de calibration et de traitement, et une partie de la communauté s'était demandé si l'anneau n'était pas en partie un produit de ces choix.
+
+L'équipe australienne a repris les mêmes données avec une autre méthode. Au lieu de combiner les mesures par paires de télescopes, elle les combine par triplets, ce qui fait disparaître une bonne part des erreurs de calibration propres à chaque station, et elle s'aide d'un modèle d'apprentissage automatique qui n'a jamais été entraîné sur des images de trous noirs. Le résultat retrouve un anneau presque identique en taille et en forme à celui de 2019, et cela sur plusieurs années d'observation. Le communiqué ne donne ni incertitudes chiffrées ni dimensions, et il faut noter une limite que la presse a moins soulignée : il s'agit d'une analyse indépendante des mêmes observations, et non de nouvelles observations faites par d'autres instruments.
+
+## Lecture kalamique : le savoir qui naît de la convergence
+
+'Abd al-Qahir al-Baghdadi consacre le premier des quinze fondements d'Usul al-Din à la nature du savoir et à ses sources. Il y range parmi les savoirs nécessaires (al-'ulum al-daruriyya), à côté de ce que livrent les sens, celui que produit la nouvelle transmise par un grand nombre (al-khabar al-mutawatir) : nous savons qu'il existe une ville nommée La Mecque sans l'avoir vue, et ce savoir ne nous laisse pas le choix de douter. Abu Bakr al-Baqillani, au chapitre d'ouverture de Kitab al-Tamhid consacré au savoir, en précise les conditions. La nouvelle doit reposer en dernière instance sur une perception sensible et non sur un raisonnement, et ceux qui la rapportent doivent être assez nombreux et assez indépendants pour que leur entente sur une erreur ou un mensonge (al-tawatu' 'ala al-kadhib) soit exclue.
+
+Le point décisif de cette doctrine est que la certitude ne tient pas à la qualité d'un témoin pris à part. Chacun, isolé, ne donnerait qu'une présomption (zann). C'est la convergence de voies indépendantes, dont aucune ne peut avoir réglé son récit sur celui des autres, qui produit un savoir d'un autre ordre. Baqillani insiste sur le fait que le nombre seul ne suffit pas : mille témoins qui répètent la même source n'en font qu'un.
+
+## Kalam & Science
+
+Le lien est direct sur la logique de la confirmation. Ce qui fait la valeur du résultat australien n'est pas que la nouvelle méthode soit meilleure que l'ancienne, c'est qu'elle passe par une autre voie (des triplets au lieu de paires, un modèle sans a priori sur l'objet) et arrive au même anneau. C'est exactement ce que Baqillani exigeait du tawatur : l'exclusion d'une entente préalable. Une méthode entraînée sur des images de trous noirs aurait pu « voir » un anneau parce qu'on lui avait appris à en voir ; celle-ci n'en avait jamais vu.
+
+Le lien reste indirect, et il faut le marquer avec la rigueur même de Baqillani. Deux analyses d'un même jeu de données ne font pas deux témoins indépendants au plein sens du terme : elles partagent la même source, les mêmes télescopes, les mêmes nuits d'observation. En termes de kalam, on a ici deux transmetteurs qui remontent à un seul témoin oculaire, et le principe de Baqillani rappelle que cela ne produit pas encore le savoir nécessaire. La convergence renforce fortement la confiance, elle ne remplace pas l'observation par d'autres instruments que l'astronomie elle-même attend. L'épistémologie du kalam et celle de l'interférométrie se rejoignent ici jusque dans leur prudence.
+
+## Synthèse
+
+Une image célèbre a été refaite par une autre route, et elle est revenue la même. Le kalam savait déjà que la certitude naît de voies indépendantes qui convergent, et il savait aussi compter les sources plutôt que les voix. La confirmation de M87 est solide pour la première raison, et encore incomplète pour la seconde.
+
+*Sources citées : Lai, S., Thyagarajan, N. et al., « Independent interferometric observable confirms black hole shadow in M87* », Nature, 2026, DOI 10.1038/s41586-026-11241-9 ; communiqué du CSIRO relayé par Phys.org, 11 novembre 2026. Pour le kalam : Usul al-Din d'Abd al-Qahir al-Baghdadi (premier fondement, sur les réalités et les savoirs) ; Kitab al-Tamhid d'Abu Bakr al-Baqillani (chapitre d'ouverture sur le savoir, conditions de la nouvelle transmise par un grand nombre).*

@@ -1,0 +1,25 @@
+# Veille Kalam & Science — 17 novembre 2026
+
+## Ce que les gènes sauteurs écrivent dans le cerveau
+
+Une équipe du département de biologie de l'Université d'Oxford, menée par Christoph Treiber avec Malak Choucri pour première autrice, publie dans eLife une étude sur la place des transposons dans le cerveau de la drosophile (« Transposons contribute to splice-isoform diversity in the Drosophila brain », eLife, 2026, DOI 10.7554/eLife.110625 ; communiqué d'Oxford relayé par Phys.org le 17 novembre 2026). Les transposons, ou « gènes sauteurs », sont des séquences d'ADN capables de se copier et de s'insérer ailleurs dans le génome. Longtemps traités comme de l'ADN parasite, voire égoïste, ils occupent une part considérable des génomes animaux, et leur insertion se fait pour l'essentiel au hasard des copies.
+
+L'équipe a mis au point un outil de calcul (TEChim) pour repérer, dans les ARN messagers du cerveau, les fragments issus de transposons fusionnés aux séquences des gènes, puis a validé une partie des résultats en laboratoire sur 264 paires transposon-gène. En moyenne, 17,8 % des molécules d'ARN messager de ces gènes contenaient une séquence dérivée d'un transposon (presque une sur cinq), et pour certains gènes c'était le cas de presque tous les transcrits. Ces insertions multiplient les variantes d'un même message et pourraient ainsi contribuer à la diversité moléculaire des neurones. Les auteurs précisent ce qui reste inconnu : l'effet de ces variantes sur la production de protéines et sur le fonctionnement du cerveau, les différences entre types de cellules, et la portée du résultat au-delà de la mouche.
+
+## Lecture kalamique : rien n'arrive hors de la volonté
+
+Le credo de Najm al-Din al-Nasafi affirme que Dieu veut tout ce qui advient, et Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (passage sur la volonté universelle), en développe la portée : il n'est aucun événement dans le monde, du plus grand au plus infime, qui survienne sans être voulu de Lui, car un événement qui échapperait à Sa volonté supposerait en Lui une impuissance ou une inattention. Sur ce point, Ash'arites et Maturidites parlent d'une même voix. Abu 'Abd Allah al-Sanusi, dans sa grande profession de foi ('Aqidat Ahl al-Tawhid al-Kubra) et son commentaire, le formule en règle : tout ce qui entre dans l'existence est voulu (kullu ma waqa'a fi al-wujud fa-huwa murad), qu'il nous paraisse ordonné ou désordonné, utile ou vain.
+
+Il en découle une thèse sur ce que l'on nomme le hasard (al-ittifaq). Les théologiens ne nient pas qu'il y ait des événements dont nous ne voyons ni la raison ni la régularité. Ils nient que ce défaut de régularité visible soit une propriété des choses. Le hasard décrit l'état de notre savoir devant un événement, pas un trou dans la volonté qui l'a spécifié. Ce qui nous semble tiré au sort est, pour le kalam, aussi particularisé que ce qui nous semble planifié.
+
+## Kalam & Science
+
+Le lien est direct sur un renversement que la biologie elle-même opère. Les transposons étaient le modèle du désordre génomique : des copies qui s'insèrent un peu n'importe où, au bénéfice apparent de leur seule multiplication. L'étude d'Oxford trouve leur trace dans près d'un message sur cinq de certains gènes du cerveau, où ils pourraient participer à la diversité des neurones. Ce que l'on rangeait du côté du bruit apparaît ainsi intégré à l'ouvrage. C'est l'illustration exacte de la thèse de Sanusi : l'apparence de désordre ne dit rien du statut de l'événement, et ce que nous appelions parasite pourrait bien appartenir à l'ordre.
+
+Le lien est indirect sur deux points qu'il faut garder fermes. D'abord, la biologie emploie le mot « hasard » au sens statistique (l'insertion n'est pas dirigée vers une fonction) et non au sens métaphysique d'un événement sans cause, de sorte qu'elle ne contredit pas le kalam même quand elle parle de hasard. Ensuite, la fonction de ces insertions reste à démontrer, et l'argument théologique ne doit pas en dépendre. Taftazani n'affirmait pas que tout événement est utile, il affirmait que tout événement est voulu. Le résultat d'Oxford est un rappel salutaire de la prudence avec laquelle on qualifie de vain ce que l'on ne comprend pas encore.
+
+## Synthèse
+
+Des gènes réputés parasites se retrouvent dans une part notable des messages du cerveau de la mouche. La biologie révise son jugement sur ce qu'elle tenait pour du bruit. Le kalam n'avait jamais accordé au bruit le statut d'une exception à la volonté, et il n'attendait pas d'y trouver une fonction pour le dire voulu.
+
+*Sources citées : Choucri, M., Treiber, C. et al., « Transposons contribute to splice-isoform diversity in the Drosophila brain », eLife, 2026, DOI 10.7554/eLife.110625 ; communiqué de l'Université d'Oxford relayé par Phys.org, 17 novembre 2026. Pour le kalam : Sharh al-'Aqa'id al-Nasafiyya de Sa'd al-Din al-Taftazani (passage sur la volonté universelle) ; 'Aqidat Ahl al-Tawhid al-Kubra d'Abu 'Abd Allah al-Sanusi et son commentaire (chapitre sur la volonté).*

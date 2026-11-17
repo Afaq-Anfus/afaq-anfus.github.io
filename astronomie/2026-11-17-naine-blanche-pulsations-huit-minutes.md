@@ -1,0 +1,25 @@
+# Veille Kalam & Science — 17 novembre 2026
+
+## Une étoile morte qui bat toutes les huit minutes
+
+Une équipe conduite par Samuel J. McSweeney (Université Curtin, nœud de l'ICRAR, et observatoire SKA), avec Natasha Hurley-Walker, publie dans Nature Astronomy la découverte d'un nouvel émetteur radio à longue période (« A long-period transient with a Sun-like companion », Nature Astronomy, 2026, DOI 10.1038/s41550-026-03016-z ; communiqué de l'ICRAR relayé par Phys.org le 12 novembre 2026, article de Natasha Hurley-Walker dans The Conversation republié le 14 novembre). Repéré par le radiotélescope Murchison Widefield Array lors d'un relevé de la Voie lactée, localisé par MeerKAT puis étudié par spectroscopie au télescope Keck, l'objet émet une impulsion radio environ toutes les 7,9 minutes, à plus de 5 000 années-lumière de la Terre. Il fait partie d'une douzaine de sources de ce type connues aujourd'hui.
+
+L'objet pulsant est, selon toute vraisemblance, une naine blanche d'environ deux tiers de la masse du Soleil (trop légère pour être une étoile à neutrons), en orbite autour d'une étoile presque jumelle du Soleil, de même masse et de même température. L'orbite dure environ 32 heures : les impulsions sont visibles pendant une fenêtre d'environ six heures, puis disparaissent pendant vingt-six heures. C'est la régularité même des impulsions qui a permis de reconstituer l'orbite : leur arrivée se décale de jusqu'à quatre secondes selon la position de l'astre, et ces décalages ont livré la masse. L'équipe a traité plus de cent heures de données. Les auteurs parlent de la première naine blanche pulsar connue avec un compagnon de type solaire, tout en gardant prudente l'attribution exacte de la source et le scénario de formation.
+
+## Lecture kalamique : l'habitude comme fondement du savoir
+
+Abu Bakr al-Baqillani, dans al-Bayan 'an al-Farq bayna al-Mu'jizat wa-l-Karamat wa-l-Hiyal wa-l-Kahana wa-l-Sihr wa-l-Nirinjat, doit définir l'habitude ('ada) pour pouvoir définir ce qui la rompt, le miracle. L'habitude, explique-t-il, est la répétition d'une chose selon une seule manière, de sorte que l'on sait par nécessité que, si rien ne vient la rompre, elle se poursuivra ainsi. Ce savoir n'est pas tiré de la nature des choses, qui ne l'exige pas ; il est créé en nous par la constance même que Dieu donne à Ses actes, et il est assez fort pour que le miracle soit reconnaissable comme tel.
+
+Abu Bakr Ibn Furak, rapportant la doctrine de son maître dans Mujarrad Maqalat al-Ash'ari (section sur les savoirs nécessaires), range ce savoir parmi ceux que l'on ne peut écarter : nous savons que les montagnes ne sont pas devenues de l'or pendant notre absence, alors que rien dans la raison seule ne l'interdit. La conséquence est double. D'un côté, l'habitude est le sol de toute connaissance ordinaire du monde ; de l'autre, elle n'est pas une nécessité, et son statut reste celui d'une constance accordée.
+
+## Kalam & Science
+
+Le lien est direct sur la manière dont la découverte a été faite. Toute l'information sur ce système invisible (sa période orbitale, la masse de la naine blanche, sa nature) a été tirée d'une seule hypothèse : que l'impulsion revient avec une régularité parfaite, de sorte que chaque écart de quelques secondes signifie quelque chose. Les astronomes ne voient pas l'orbite, ils lisent les écarts à une habitude supposée constante. C'est exactement la fonction que Baqillani donnait à la 'ada : un savoir de la constance, assez sûr pour que l'on tire de ses moindres écarts des conclusions sur ce que l'on ne voit pas.
+
+Le lien est indirect sur ce qu'il faut ne pas lui faire dire. Le silence de vingt-six heures à chaque orbite n'est pas une rupture de l'habitude au sens du miracle ; c'est une régularité d'un niveau supérieur (l'astre tourne et cesse d'être visible), elle-même parfaitement prévisible. L'astronomie n'apporte d'ailleurs aucune preuve du statut de cette constance : elle la présuppose, comme tout savoir empirique. Le kalam n'en tire pas une démonstration, il rappelle seulement que ce présupposé, qui porte ici une découverte entière, est un savoir que nous recevons et non une nécessité que nous voyons.
+
+## Synthèse
+
+Une étoile morte bat toutes les huit minutes, et cette régularité suffit à peser une étoile qu'on ne voit pas. La physique s'appuie sur la constance pour lire l'invisible dans ses écarts. Baqillani avait fait de cette constance le sol du savoir ordinaire, en lui refusant seulement le titre de nécessité.
+
+*Sources citées : McSweeney, S. J., Hurley-Walker, N. et al., « A long-period transient with a Sun-like companion », Nature Astronomy, 2026, DOI 10.1038/s41550-026-03016-z ; communiqué de l'ICRAR (Université Curtin) relayé par Phys.org, 12 novembre 2026 ; Hurley-Walker, N., article publié dans The Conversation et republié par Phys.org, 14 novembre 2026. Pour le kalam : al-Bayan 'an al-Farq bayna al-Mu'jizat wa-l-Karamat d'Abu Bakr al-Baqillani (définition de l'habitude) ; Mujarrad Maqalat al-Ash'ari d'Abu Bakr Ibn Furak (section sur les savoirs nécessaires).*

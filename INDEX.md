@@ -4,6 +4,12 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-11-17 | Biologie | Le noyau qui doit s'assouplir au bon moment | [lien](biologie/2026-11-17-noyau-embryon-deux-cellules.md) |
+| 2026-11-17 | Biologie | Ce que les gènes sauteurs écrivent dans le cerveau | [lien](biologie/2026-11-17-genes-sauteurs-cerveau.md) |
+| 2026-11-17 | Physique | Une lumière qui ne traverse pas le mur | [lien](physique/2026-11-17-axion-alps-ii-absence.md) |
+| 2026-11-17 | Médecine | Une maladie qui commence cinquante ans avant de se déclarer | [lien](medecine/2026-11-17-leucemie-cinquante-ans-avant.md) |
+| 2026-11-17 | Astronomie | Une étoile morte qui bat toutes les huit minutes | [lien](astronomie/2026-11-17-naine-blanche-pulsations-huit-minutes.md) |
+| 2026-11-17 | Astronomie | Le trou noir qu'il fallait voir deux fois | [lien](astronomie/2026-11-17-m87-image-confirmee.md) |
 | 2026-11-03 | Médecine | La peur qui revient n'est pas un objet qu'on ressort (partie 2) | [lien](medecine/2026-11-03-memoire-peur-partie-2.md) |
 | 2026-11-03 | Biologie | Un sens que le bruit d'une ville suffit à éteindre (partie 2) | [lien](biologie/2026-11-03-boussole-oiseaux-partie-2.md) |
 | 2026-11-03 | Médecine | Un cerveau qui préfère se tromper dans le bon sens | [lien](medecine/2026-11-03-hippocampe-danger-securite-ptsd.md) |
