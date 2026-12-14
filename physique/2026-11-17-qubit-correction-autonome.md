@@ -22,7 +22,7 @@ Cette thèse s'accorde avec une doctrine plus ancienne de l'école, formulée pa
 
 ### Une nuance interne : la durée est-elle une réalité ajoutée ?
 
-Les ash'arites ne s'accordent pas sur la nature de la durée des substances. Al-Ash'ari tenait que la substance dure par un attribut de durée (baqa') créé en elle, distinct de son existence. Al-Baqillani, puis Imam al-Haramayn al-Juwayni dans al-Irshad (chapitre sur les accidents), rejettent cette entité supplémentaire : la durée n'est que la continuation de l'existence, sans réalité propre. Le désaccord est réel, mais il ne touche pas le point central. Que la durée soit un attribut créé ou la simple existence renouvelée d'une chose contingente, elle dépend de Dieu à chaque instant.
+Les ash'arites ne s'accordent pas sur la nature de la durée des substances. Al-Ash'ari tenait que la substance dure par un attribut de durée (baqa') créé en elle, distinct de son existence. Al-Baqillani, qui avait d'abord suivi son maître sur ce point, puis Imam al-Haramayn al-Juwayni dans al-Irshad (chapitre sur les accidents), rejettent cette entité supplémentaire, et c'est leur position qui est devenue celle de la majorité de l'école : la durée n'est que la continuation de l'existence, sans réalité propre. Le désaccord est réel, mais il ne touche pas le point central. Que la durée soit un attribut créé ou la simple existence renouvelée d'une chose contingente, elle dépend de Dieu à chaque instant.
 
 ### L'objection : produire ce qui existe déjà
 

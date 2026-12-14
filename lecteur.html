@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille Kalam &amp; Science</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Lecteur | Veille Kalam &amp; Science</title>
+<meta name="description" content="Lecteur interactif de la Veille Kalam &amp; Science : un fait scientifique relu à la lumière du kalam ash'arite.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://mehdi320.github.io/veille-kalam-science/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Literata:ital,wght@0,400;0,500;1,400&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
@@ -420,7 +425,7 @@
   var app = document.getElementById("app");
 
   function escapeHtml(s){
-    return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   }
   function inlineFmt(s){
     s = escapeHtml(s);
@@ -677,7 +682,11 @@
     onIndex = false;
     var mRead = hash.match(/^#\/read\/(.+)$/);
     var mCat = hash.match(/^#\/cat\/(.+)$/);
-    if (mRead){ viewReader(decodeURIComponent(mRead[1])); }
+    if (mRead){
+      var rp = decodeURIComponent(mRead[1]);
+      /* only local article files: blocks foreign URLs and attribute injection */
+      if (/^[a-z]+\/[a-z0-9-]+\.md$/.test(rp)) viewReader(rp); else viewIndex();
+    }
     else if (hash === "#/apropos"){ viewAbout(); }
     else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }

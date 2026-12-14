@@ -1,0 +1,320 @@
+# -*- coding: utf-8 -*-
+"""Génère la version statique du site, lisible par les moteurs de recherche.
+
+Lit INDEX.md et les articles .md, puis écrit :
+  - index.html                  page d'accueil statique (liste de tous les numéros)
+  - <categorie>/<slug>.html     une page par article, à côté du .md et du .jpg
+  - sitemap.xml, robots.txt, 404.html, .nojekyll
+
+Le style est repris tel quel de lecteur.html, qui reste la version interactive.
+Usage : python tools/build_site.py   (depuis la racine du projet)
+"""
+import html
+import json
+import os
+import re
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "https://mehdi320.github.io/veille-kalam-science/"
+SITE = "Veille Kalam & Science"
+TAGLINE = ("Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. "
+           "À lire avec le premier café.")
+MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+          "septembre", "octobre", "novembre", "décembre"]
+
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; "
+       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+       "font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; "
+       "object-src 'none'; base-uri 'self'; form-action 'none'")
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+         '<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;'
+         '9..144,600;9..144,700&family=Literata:ital,wght@0,400;0,500;1,400&family=Manrope:'
+         'wght@500;600;700&display=swap" rel="stylesheet">')
+
+THEME_JS = """<script>
+(function(){var r=document.documentElement;try{var s=localStorage.getItem("vks-theme");if(s)r.setAttribute("data-theme",s);}catch(e){}
+var b=document.getElementById("themeToggle");if(b)b.addEventListener("click",function(){var c=r.getAttribute("data-theme");
+var n=c==="dark"?"light":(c==="light"?null:(matchMedia("(prefers-color-scheme: dark)").matches?"light":"dark"));
+if(n)r.setAttribute("data-theme",n);else r.removeAttribute("data-theme");try{localStorage.setItem("vks-theme",n||"");}catch(e){}});})();
+</script>"""
+
+CUP_HTML = """<div class="progressbar" id="progressbar"></div>
+<div class="cupwrap" id="cupwrap">
+  <svg viewBox="0 0 60 60" aria-hidden="true">
+    <g class="steam"><path d="M22 14 C 20 10, 24 8, 22 4"/><path d="M30 14 C 28 10, 32 8, 30 4"/></g>
+    <defs><clipPath id="cupInner"><path d="M16 20 L44 20 L40 49 C40 52 20 52 20 49 Z"/></clipPath></defs>
+    <rect id="liquid" x="14" y="20" width="32" height="29" fill="var(--accent)" clip-path="url(#cupInner)"/>
+    <path d="M16 20 L44 20 L40 49 C40 52 20 52 20 49 Z" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M44 24 C 52 24, 52 38, 44 37" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+    <ellipse cx="30" cy="54" rx="17" ry="3" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity=".6"/>
+  </svg>
+  <span class="cup-pct" id="cupPct">100%</span>
+</div>
+<script>
+(function(){var L=document.getElementById("liquid"),P=document.getElementById("cupPct"),B=document.getElementById("progressbar");
+function u(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight,p=m>0?Math.min(1,Math.max(0,scrollY/m)):0,h=29*(1-p);
+L.setAttribute("y",49-h);L.setAttribute("height",h);P.textContent=Math.round((1-p)*100)+"%";B.style.width=(p*100)+"%";}
+var t=false;addEventListener("scroll",function(){if(!t){requestAnimationFrame(function(){u();t=false;});t=true;}},{passive:true});u();})();
+</script>"""
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def inline(s):
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(s))
+
+
+def date_fr(iso):
+    y, m, d = iso.split("-")
+    return "%d %s %s" % (int(d), MONTHS[int(m) - 1], y)
+
+
+def read(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+        return f.read()
+
+
+def write(path, text):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full) or ROOT, exist_ok=True)
+    with open(full, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def site_css():
+    src = read("lecteur.html")
+    css = src[src.index("<style>") + 7:src.index("</style>")]
+    extra = """
+  .static-foot{max-width:760px;margin:48px auto 64px;padding:0 20px;font-family:"Manrope",sans-serif;
+    font-size:13px;color:var(--ink-dim);text-align:center}
+  .static-foot a{color:var(--accent)}
+  .about-static{max-width:760px;margin:0 auto 8px;padding:0 20px}
+  .about-static p{font-size:16px;color:var(--ink);margin:0 0 14px}
+"""
+    return css + extra
+
+
+def parse_index():
+    rows = []
+    for line in read("INDEX.md").splitlines():
+        m = re.match(r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*\[[^\]]*\]\(([^)]+)\)\s*\|", line)
+        if m:
+            rows.append({"date": m.group(1), "cat": m.group(2), "title": m.group(3), "md": m.group(4)})
+    return rows
+
+
+def render_article(md):
+    """Même rendu que renderArticle() de lecteur.html, avec un sommaire en ancres."""
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", md.replace("\r\n", "\n")) if b.strip()]
+    out, subs, h2count = [], [], 0
+    for b in blocks:
+        if b.startswith("### "):
+            sid = "sub%d" % len(subs)
+            if not subs:
+                out.append("%%TOC%%")
+            subs.append((sid, b[4:]))
+            out.append('<h3 id="%s">%s</h3>' % (sid, inline(b[4:])))
+        elif b.startswith("## "):
+            heading = b[3:]
+            if h2count == 0:
+                out.append('<div class="section-eyebrow">Le fait</div>')
+            else:
+                c = heading.find(":")
+                if c > 0:
+                    sub = heading[c + 1:].strip()
+                    out.append('<div class="section-eyebrow">%s</div>' % esc(heading[:c].strip()))
+                    out.append("<h2>%s</h2>" % inline(sub[:1].upper() + sub[1:]))
+                else:
+                    out.append('<h2 class="solo">%s</h2>' % inline(heading))
+            h2count += 1
+        elif b.startswith("# "):
+            continue
+        elif b.startswith("*") and b.endswith("*"):
+            out.append('<p class="sources">%s</p>' % inline(b[1:-1]))
+        else:
+            out.append("<p>%s</p>" % inline(b))
+    body = "\n".join(out)
+    if subs:
+        toc = '<nav class="toc" aria-label="Sommaire"><div class="toc-title">Dans cette lecture</div><ol>'
+        toc += "".join('<li><a href="#%s">%s</a></li>' % (i, inline(t)) for i, t in subs)
+        body = body.replace("%%TOC%%", toc + "</ol></nav>", 1)
+    return body
+
+
+def plain(s):
+    return re.sub(r"\s+", " ", re.sub(r"[*#_`]", "", s)).strip()
+
+
+def description(md):
+    paras = [b.strip() for b in re.split(r"\n\s*\n", md) if b.strip() and not b.lstrip().startswith("#")]
+    text = plain(paras[0]) if paras else TAGLINE
+    if len(text) <= 158:
+        return text
+    cut = text[:155].rsplit(" ", 1)[0].rstrip(",;:(")
+    return cut + "…"
+
+
+def head(title, desc, canonical, og_type="website", image=None, jsonld=None, prefix=""):
+    img = image or DEFAULT_IMAGE
+    parts = [
+        "<!doctype html>", '<html lang="fr">', "<head>", '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        '<meta http-equiv="Content-Security-Policy" content="%s">' % CSP,
+        '<meta name="referrer" content="strict-origin-when-cross-origin">',
+        "<title>%s</title>" % esc(title),
+        '<meta name="description" content="%s">' % esc(desc),
+        '<meta name="robots" content="index, follow, max-image-preview:large">',
+        '<link rel="canonical" href="%s">' % esc(canonical),
+        '<meta property="og:site_name" content="%s">' % esc(SITE),
+        '<meta property="og:locale" content="fr_FR">',
+        '<meta property="og:type" content="%s">' % og_type,
+        '<meta property="og:title" content="%s">' % esc(title),
+        '<meta property="og:description" content="%s">' % esc(desc),
+        '<meta property="og:url" content="%s">' % esc(canonical),
+        '<meta property="og:image" content="%s">' % esc(img),
+        '<meta name="twitter:card" content="summary_large_image">',
+        '<link rel="sitemap" type="application/xml" href="%ssitemap.xml">' % prefix,
+        FONTS,
+    ]
+    if jsonld:
+        data = json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/")
+        parts.append('<script type="application/ld+json">%s</script>' % data)
+    parts.append("<style>%s</style>" % CSS)
+    parts.append("</head>")
+    return "\n".join(parts)
+
+
+def chrome(prefix):
+    return ('<div class="chrome"><a class="brand" href="%sindex.html"><span class="dot"></span>Veille Kalam &amp; Science</a>'
+            '<div class="chrome-right"><a class="aboutlink" href="%slecteur.html">Lecteur</a>'
+            '<button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">'
+            '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" '
+            'fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" '
+            'fill="currentColor"/></svg></button></div></div>' % (prefix, prefix))
+
+
+def foot(prefix):
+    return ('<footer class="static-foot">%s · <a href="%sindex.html">Tous les numéros</a> · '
+            '<a href="%slecteur.html">Lecteur interactif</a></footer>' % (esc(SITE), prefix, prefix))
+
+
+PUBLISHER = {"@type": "Organization", "name": SITE, "url": BASE}
+
+
+def build_article(r):
+    md = read(r["md"])
+    page = r["md"][:-3] + ".html"
+    jpg = r["md"][:-3] + ".jpg"
+    has_cover = os.path.exists(os.path.join(ROOT, jpg))
+    title = re.search(r"^##\s+(.+)$", md, re.M).group(1).strip()
+    desc = description(md)
+    url = BASE + page
+    words = len(plain(md).split())
+    minutes = max(1, -(-words // 200))
+    img_url = BASE + jpg if has_cover else None
+    ld = {
+        "@context": "https://schema.org", "@type": "Article", "headline": title[:110],
+        "description": desc, "datePublished": r["date"], "dateModified": TODAY,
+        "inLanguage": "fr", "articleSection": r["cat"], "wordCount": words,
+        "mainEntityOfPage": url, "author": PUBLISHER, "publisher": PUBLISHER,
+        "keywords": ["kalam", "ash'arisme", "théologie islamique", r["cat"].lower(), "science et foi"],
+    }
+    if img_url:
+        ld["image"] = [img_url]
+    prefix = "../"
+    cover = ('<img class="cover-hero" src="%s" alt="Illustration du numéro : %s">'
+             % (esc(os.path.basename(jpg)), esc(title))) if has_cover else ""
+    meta = ('<div class="meta-row"><time datetime="%s">%s</time><span class="dot-sep">&middot;</span>'
+            '<span class="cat-badge">%s</span><span class="dot-sep">&middot;</span><span>%d min de lecture</span></div>'
+            % (r["date"], date_fr(r["date"]), esc(r["cat"]), minutes))
+    doc = "\n".join([
+        head("%s | %s" % (title, SITE), desc, url, "article", img_url, ld, prefix),
+        "<body>", chrome(prefix),
+        '<main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>',
+        cover,
+        '<article class="article"><h1>%s</h1>%s%s</article></main>' % (inline(title), meta, render_article(md)),
+        foot(prefix), CUP_HTML, THEME_JS, "</body></html>", "",
+    ])
+    write(page, doc)
+    return page, title, has_cover
+
+
+def build_index(rows, built):
+    by_cat = {}
+    for r, (page, title, has_cover) in zip(rows, built):
+        by_cat.setdefault(r["cat"], []).append((r, page, title, has_cover))
+    chips = "".join('<a class="chip" href="#cat-%s">%s</a>' % (esc(c.lower()), esc(c)) for c in by_cat)
+    groups = []
+    for cat, items in by_cat.items():
+        cards = []
+        for r, page, title, has_cover in items:
+            img = ('<img class="cover" src="%s" alt="" loading="lazy">'
+                   % esc(page[:-5] + ".jpg")) if has_cover else ""
+            cards.append('<a class="card" href="%s">%s<div class="body"><div class="meta"><time datetime="%s">%s</time></div>'
+                         '<h3>%s</h3></div></a>' % (esc(page), img, r["date"], date_fr(r["date"]), esc(title)))
+        groups.append('<h2 class="group-label" id="cat-%s">%s</h2><div class="grid">%s</div>'
+                      % (esc(cat.lower()), esc(cat), "".join(cards)))
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE,
+          "inLanguage": "fr", "description": TAGLINE, "publisher": PUBLISHER}
+    about = (
+        "<p>Chaque semaine, Veille Kalam &amp; Science retient un fait scientifique récent (physique, médecine, "
+        "biologie ou astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique "
+        "de l'islam sunnite. Chaque numéro expose d'abord le fait, sourcé avec précision, puis la doctrine "
+        "ash'arite pour elle-même (Ghazali, Juwayni, Baqillani, Razi, Taftazani, Sanusi, Bajuri et d'autres), "
+        "avec ses preuves, ses débats internes et les objections des mu'tazilites et des philosophes.</p>"
+        "<p>Le pont entre les deux distingue toujours un lien direct, où le fait illustre concrètement la thèse, "
+        "d'un lien indirect, où il n'en est qu'un écho. Aucun lien n'est forcé.</p>")
+    doc = "\n".join([
+        head("%s : science et théologie ash'arite" % SITE,
+             "Un fait scientifique récent relu à la lumière du kalam ash'arite : causalité, contingence, "
+             "origine du monde. Physique, médecine, biologie, astronomie.", BASE, "website", None, ld, ""),
+        "<body>", chrome(""),
+        '<header class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>'
+        "<h1>Veille Kalam &amp; Science</h1><p>%s</p>"
+        '<a class="hero-link" href="lecteur.html">Ouvrir le lecteur interactif &rarr;</a></div></header>' % esc(TAGLINE),
+        '<section class="about-static">%s</section>' % about,
+        '<main class="wrap"><nav class="filters" aria-label="Catégories">%s</nav>%s</main>' % (chips, "".join(groups)),
+        foot(""), THEME_JS, "</body></html>", "",
+    ])
+    write("index.html", doc)
+
+
+def build_extras(built):
+    urls = [(BASE, TODAY, "weekly", "1.0")] + [(BASE + p, TODAY, "monthly", "0.8") for p, _, _ in built]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u, lm, cf, pr in urls:
+        sm.append("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>"
+                  % (esc(u), lm, cf, pr))
+    sm.append("</urlset>")
+    write("sitemap.xml", "\n".join(sm) + "\n")
+    write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: %ssitemap.xml\n" % BASE)
+    write(".nojekyll", "")
+    doc = "\n".join([
+        head("Page introuvable | %s" % SITE, "Cette page n'existe pas.", BASE + "404.html", prefix="/veille-kalam-science/")
+        .replace('content="index, follow, max-image-preview:large"', 'content="noindex"'),
+        "<body>", chrome("/veille-kalam-science/"),
+        '<main class="wrap"><div class="empty"><h1>Page introuvable</h1>'
+        '<p><a class="backlink" href="/veille-kalam-science/index.html">&larr; Tous les numéros</a></p></div></main>',
+        THEME_JS, "</body></html>", ""])
+    write("404.html", doc)
+
+
+TODAY = date.today().isoformat()
+DEFAULT_IMAGE = BASE + "biologie/2026-11-17-corneilles-regard-humain.jpg"
+CSS = site_css()
+
+if __name__ == "__main__":
+    rows = parse_index()
+    for r in rows:
+        if os.path.exists(os.path.join(ROOT, r["md"][:-3] + ".jpg")):
+            DEFAULT_IMAGE = BASE + r["md"][:-3] + ".jpg"
+            break
+    built = [build_article(r) for r in rows]
+    build_index(rows, built)
+    build_extras(built)
+    print("OK : %d pages d'article, index.html, sitemap.xml, robots.txt, 404.html" % len(built))

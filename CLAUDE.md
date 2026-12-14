@@ -157,6 +157,14 @@ Contrairement à `lecteur.html` (qui lit les fichiers en direct via
 `app-tel.html` est une capture figée au moment de la génération : la
 retransférer sur le téléphone après chaque régénération pour rester à jour.
 
+Après chaque nouvel article, régénérer aussi la version publique et
+indexable : `python tools/build_site.py`. Ce script écrit une page HTML
+statique par article (`<categorie>/<slug>.html`, à côté du `.md`), la
+page d'accueil `index.html`, `sitemap.xml`, `robots.txt` et `404.html`.
+Ce sont ces pages que Google indexe (le lecteur est en `noindex`). Ne pas
+modifier ces fichiers à la main : modifier le `.md` ou le script, puis
+relancer.
+
 ## 6. Rappel hebdomadaire
 
 Un rappel existe dans l'agenda local (CalendrierLocal,
