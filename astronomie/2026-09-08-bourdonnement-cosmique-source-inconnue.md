@@ -6,9 +6,31 @@ Depuis 2023, plusieurs collaborations internationales de synchronisation d'impul
 
 ## Lecture kalamique : le sabr wa-l-taqsim, ou comment remonter d'un effet à sa cause unique parmi plusieurs possibles
 
-Le kalam ash'arite a formalisé une méthode de preuve précisément adaptée aux situations où un effet observé admet, en apparence, plusieurs causes également concevables, et où la seule observation de l'effet ne suffit pas à désigner laquelle est réellement à l'œuvre : le sabr wa-l-taqsim (littéralement l'examen et la division), qui consiste à énumérer exhaustivement les causes possibles d'un effet donné, puis à les éliminer une à une par la démonstration que chacune, sauf une, se heurte à une impossibilité ou à une contradiction, ne laissant subsister que la cause véritable. Fakhr al-Din al-Razi, dans son Al-Arba'in fi Usul al-Din (le chapitre consacré aux preuves de l'unicité du Nécessaire, tawhid al-Wajib), l'emploie pour écarter, l'une après l'autre, les hypothèses concurrentes à celle d'un Créateur unique (la régression à l'infini des causes, la causalité circulaire, la pluralité de causes nécessaires pour un même effet), ne retenant que celle qui résiste seule à l'examen.
+### La question : comment désigner une cause quand plusieurs sont concevables ?
 
-Sayf al-Din al-Amidi, dans son Abkar al-Afkar fi Usul al-Din (la section consacrée aux preuves du tawhid), reprend la même démarche pour établir que deux causes nécessaires distinctes ne peuvent produire indifféremment le même effet unique : si l'univers, dans tous ses états, pouvait procéder de l'une ou l'autre de deux causes premières concurrentes, rien n'expliquerait pourquoi il porte la marque d'une seule plutôt que des deux à la fois ou d'aucune ; l'énumération des possibles et leur élimination méthodique, plutôt que la seule observation de l'effet, est ce qui permet de conclure à l'unicité de la cause véritable.
+Un effet observé admet souvent, en apparence, plusieurs causes également concevables, et la seule observation de l'effet ne suffit pas à désigner laquelle est réellement à l'œuvre. Le kalam ash'arite a formalisé une méthode adaptée à cette situation : le sondage et la division (al-sabr wa-l-taqsim). La division (al-taqsim) consiste à énumérer toutes les causes possibles d'un effet donné. Le sondage (al-sabr) consiste à les éprouver une à une, en montrant que chacune, sauf une, se heurte à une impossibilité ou à une contradiction. Ce qui reste est la cause véritable.
+
+### Les deux conditions de validité
+
+Les théologiens et les juristes, qui employaient la même méthode pour dégager la raison d'une règle légale (al-'illa), ont fixé deux conditions. La première porte sur la division : elle doit être complète (hasir), c'est-à-dire close entre l'affirmation et la négation. Une liste ouverte (« ce peut être ceci, ou cela, ou cela ») ne permet rien conclure, car l'hypothèse oubliée peut être la bonne. La seconde porte sur le sondage : chaque élimination doit être démontrée, non supposée. Ghazali, dans al-Mustasfa min 'Ilm al-Usul (chapitre sur les voies d'établissement de la raison légale), rappelle que si l'une de ces conditions manque, la méthode ne donne qu'une présomption.
+
+### Razi : l'unicité du nécessaire par élimination
+
+Fakhr al-Din al-Razi, dans al-Arba'in fi Usul al-Din (le chapitre consacré aux preuves de l'unicité du Nécessaire, tawhid al-Wajib), emploie la méthode pour écarter, l'une après l'autre, les hypothèses concurrentes à celle d'un Créateur unique : la régression à l'infini des causes, la causalité circulaire, la pluralité de causes nécessaires pour un même effet. Il ne retient que celle qui résiste seule à l'examen. La force de la démonstration ne vient pas de ce qu'elle trouve directement la cause, mais de ce qu'elle ferme toutes les autres portes.
+
+### Amidi : deux causes pour un seul effet
+
+Sayf al-Din al-Amidi, dans Abkar al-Afkar fi Usul al-Din (la section consacrée aux preuves du tawhid), reprend la même démarche pour établir que deux causes nécessaires distinctes ne peuvent produire indifféremment le même effet unique. Si l'univers, dans tous ses états, pouvait procéder de l'une ou l'autre de deux causes premières concurrentes, rien n'expliquerait pourquoi il porte la marque d'une seule plutôt que des deux à la fois ou d'aucune.
+
+La preuve par l'empêchement mutuel (burhan al-tamanu') donne le modèle le plus connu de cette division. Supposons deux dieux, dont l'un veut qu'un corps bouge et l'autre qu'il reste immobile. Trois cas seulement sont possibles : les deux volontés s'accomplissent, ce qui est contradictoire ; aucune ne s'accomplit, et les deux sont impuissants ; une seule s'accomplit, et l'autre n'est pas dieu. La division est close, chaque branche est éliminée ou ramène à l'unité.
+
+### Une nuance : la prudence d'Amidi
+
+Amidi est connu, dans l'histoire de l'école, pour sa sévérité envers les preuves de ses prédécesseurs. Dans Abkar al-Afkar, il examine plusieurs démonstrations classiques et en juge certaines insuffisantes, faute d'une division vraiment complète. Il ne remet pas en cause les thèses qu'elles visent ; il exige que la méthode soit appliquée avec toute sa rigueur. Cette exigence est la leçon la plus durable du sabr wa-l-taqsim : la conclusion vaut ce que vaut l'énumération.
+
+### L'objection et la réponse
+
+On objecte que l'on ne peut jamais être sûr d'avoir tout énuméré dans le monde naturel, et que la méthode ne sert donc qu'en théologie. Les théologiens l'accordent en partie. Dans la nature, la division est rarement close, et le sondage donne une forte présomption plutôt qu'une certitude. Mais la méthode reste la bonne : elle dit exactement jusqu'où va la conclusion, et elle désigne l'endroit où chercher l'hypothèse qui manque.
 
 ## Kalam & Science
 
@@ -20,4 +42,4 @@ La limite de ce parallèle doit être dite aussi nettement que la ressemblance :
 
 Un bourdonnement dont la source reste incertaine, et une méthode pour la trouver qui consiste à énumérer puis éliminer plutôt qu'à contempler le seul effet : c'est un cas d'école pour le sabr wa-l-taqsim que Razi et Amidi plaçaient au cœur de leur théologie rationnelle. Le champ dans lequel les astrophysiciens l'appliquent reste tout entier physique, et c'est précisément ce qui distingue leur élimination, ouverte, de celle des mutakallimun, qui se voulait terminale.
 
-*Sources citées : ScienceDaily, 27 août 2026 ; Ghodla, S. et Ilie, C., étude sur les vestiges de « dark stars » supermassives comme source du fond d'ondes gravitationnelles, Physical Review D, vol. 114, DOI 10.1103/hvfd-8fkr ; collaborations NANOGrav, EPTA, InPTA, PPTA (détection du fond gravitationnel par synchronisation de pulsars, depuis 2023). Pour le kalam : Al-Arba'in fi Usul al-Din de Fakhr al-Din al-Razi (chapitre sur les preuves du tawhid), Abkar al-Afkar fi Usul al-Din de Sayf al-Din al-Amidi (section sur les preuves du tawhid).*
+*Sources citées : ScienceDaily, 27 août 2026 ; Ghodla, S. et Ilie, C., étude sur les vestiges de « dark stars » supermassives comme source du fond d'ondes gravitationnelles, Physical Review D, vol. 114, DOI 10.1103/hvfd-8fkr ; collaborations NANOGrav, EPTA, InPTA, PPTA (détection du fond gravitationnel par synchronisation de pulsars, depuis 2023). Pour le kalam : Al-Arba'in fi Usul al-Din de Fakhr al-Din al-Razi (chapitre sur les preuves du tawhid), Abkar al-Afkar fi Usul al-Din de Sayf al-Din al-Amidi (section sur les preuves du tawhid) ; al-Mustasfa min 'Ilm al-Usul d'Abu Hamid al-Ghazali (voies d'établissement de la raison légale, conditions du sondage et de la division) ; Coran 21:22 (preuve par l'empêchement mutuel).*

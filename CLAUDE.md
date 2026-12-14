@@ -34,14 +34,25 @@ domaine le moins couvert récemment (voir INDEX.md).
   résultat scientifique, sourcé précisément (nom de l'institution, date,
   revue, DOI si disponible). Domaine possible : physique, médecine,
   biologie, ou astronomie.
-- Section 2, "Lecture kalamique" : exposition de la doctrine ash'arite
-  classique pertinente (nuances maturidites ponctuelles autorisées,
-  jamais salafies), présentée pour elle-même, sans encore la relier
-  explicitement au fait scientifique. Citer des savants classiques avec
-  référence précise à l'ouvrage et si possible au chapitre ou à la
-  section (ne pas se limiter à Ghazali, Juwayni, Sanusi, Razi — l'école
-  est vaste : Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Isfarayini,
-  Baghdadi, Laqani, etc. selon ce qui convient au sujet).
+- Section 2, "Lecture kalamique" : c'est le cœur de l'article et sa
+  section la plus longue (600 à 900 mots, contre 200 à 300 pour "Le
+  fait" ; demande de Baki, 14 décembre 2026). Exposition de la doctrine
+  ash'arite classique pertinente (nuances maturidites ponctuelles
+  autorisées, jamais salafies), présentée pour elle-même, sans encore la
+  relier explicitement au fait scientifique. Elle est découpée en trois
+  ou quatre sous-parties `###` à titre libre, qui couvrent dans cet
+  ordre : la question posée et ses termes techniques (arabe
+  translittéré, définis) ; la position ash'arite et ses preuves
+  rationnelles, exposées pas à pas ; les nuances ou désaccords internes
+  à l'école (entre savants ou entre époques) ; les objections classiques
+  (mu'tazilites, falasifa, naturalistes) et les réponses des
+  théologiens. Citer des savants classiques avec référence précise à
+  l'ouvrage et si possible au chapitre ou à la section (ne pas se
+  limiter à Ghazali, Juwayni, Sanusi, Razi — l'école est vaste :
+  Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Isfarayini, Baghdadi,
+  Laqani, etc. selon ce qui convient au sujet). Ne jamais inventer une
+  référence : si le chapitre exact n'est pas sûr, nommer l'ouvrage et la
+  question traitée sans numéro de chapitre.
 - Section 3, "Kalam & Science" : section distincte qui établit
   explicitement le pont entre la section 1 et la section 2, en
   distinguant liaison directe (le fait scientifique confirme ou illustre
@@ -103,8 +114,10 @@ l'article, vide en bas — juste après le bloc sources).
 Elle lit `INDEX.md` directement via `fetch()` pour construire la liste
 (aucun fichier manifeste séparé à maintenir : tenir `INDEX.md` à jour
 suffit) puis fetch le `.md` de l'article cliqué et le rend avec un petit
-parseur maison (le format des articles étant fixe : `#`, `##`, paragraphes,
-bloc sources en italique `*...*`).
+parseur maison (le format des articles étant fixe : `#`, `##`, `###`,
+paragraphes, bloc sources en italique `*...*`). Les sous-parties `###` de
+la lecture kalamique alimentent un petit sommaire cliquable affiché en
+tête de cette section.
 
 `fetch()` sur fichier local est bloqué par le navigateur (CORS file://) :
 il faut servir le dossier via un serveur local, pas ouvrir le fichier en

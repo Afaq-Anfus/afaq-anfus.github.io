@@ -8,11 +8,27 @@ Les vers nourris de cette bactérie ont vécu en moyenne 43,39 % plus longtemps 
 
 ## Lecture kalamique : le terme est un, et les causes sont écrites avec lui
 
-La question du terme de la vie (ajal) a opposé très tôt les mutakallimun. Les mu'tazilites (al-Ka'bi notamment) soutenaient qu'un homme tué aurait vécu plus longtemps si on ne l'avait pas tué, de sorte que le meurtrier aurait « coupé » son terme. Les ash'arites et les maturidites ont répondu d'une seule voix par une formule devenue article de credo : le tué meurt à son terme, et le terme est un. Abu Hafs al-Nasafi l'inscrit dans ses 'Aqa'id (« wa l-maqtulu mayyitun bi-ajalihi, wa l-ajalu wahid »), et Sa'd al-Din al-Taftazani, dans le Sharh al-'Aqa'id al-Nasafiyya (au passage sur le terme), en donne la raison : le terme d'une créature est le moment que Dieu a su et voulu de toute éternité pour la fin de sa vie, et l'acte du meurtrier comme toute autre cause n'est que ce lors de quoi Dieu crée la mort, non ce qui la produit. Dire que le tué « aurait vécu » suppose de connaître un monde qui n'a pas eu lieu, ce qu'aucune créature ne connaît.
+### La question : la durée d'une vie peut-elle changer ?
+
+La question du terme de la vie (al-ajal) a opposé très tôt les mutakallimun. Le mot désigne le moment fixé pour la fin d'une vie. La difficulté naît de la mort violente : si un homme est tué, faut-il dire qu'il est mort à son terme, ou qu'on a interrompu une vie qui devait durer davantage ? Et si l'on peut abréger une vie, peut-on aussi l'allonger, par un soin, une conduite, une cause ? Le débat engage la science divine, qui connaît le terme, la volonté, qui le fixe, et le statut des causes qui semblent le déplacer.
+
+### La thèse mu'tazilite
+
+Les mu'tazilites étaient divisés, mais beaucoup soutenaient qu'un homme tué aurait vécu plus longtemps si on ne l'avait pas tué, de sorte que le meurtrier aurait « coupé » son terme. Abu al-Qasim al-Ka'bi allait plus loin : selon ce que rapporte Taftazani, il distinguait le meurtre, acte de l'homme, de la mort, acte de Dieu, et attribuait au tué deux termes, celui du meurtre et celui de la mort naturelle qu'il aurait connue sans le meurtre. Le but était clair : rendre le meurtrier pleinement auteur de ce qu'il fait.
+
+### La réponse ash'arite et maturidite : le tué meurt à son terme
+
+Les ash'arites et les maturidites ont répondu d'une seule voix par une formule devenue article de credo : le tué meurt à son terme, et le terme est un. Abu Hafs al-Nasafi l'inscrit dans ses 'Aqa'id (« wa l-maqtulu mayyitun bi-ajalihi, wa l-ajalu wahid »), et Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (au passage sur le terme), en donne la raison. Le terme d'une créature est le moment que Dieu a su et voulu de toute éternité pour la fin de sa vie. L'acte du meurtrier, comme toute autre cause, n'est que ce lors de quoi Dieu crée la mort, non ce qui la produit. Dire que le tué « aurait vécu » suppose de connaître un monde qui n'a pas eu lieu, ce qu'aucune créature ne connaît.
 
 Ibrahim al-Laqani a fixé la même doctrine en un vers de la Jawharat al-Tawhid : « wa mayyitun bi-'umrihi man yuqtal, wa ghayru hadha batilun la yuqbal » (celui qui est tué meurt au terme de sa vie, et toute autre thèse est fausse et irrecevable). Le Coran en donne l'énoncé que les commentateurs ash'arites placent en tête du chapitre : « lorsque leur terme vient, ils ne peuvent ni le retarder d'une heure ni l'avancer » (al-A'raf, 7:34).
 
-Reste le cas qui semble contredire cette fixité : le hadith selon lequel « quiconque aime que sa subsistance soit élargie et que sa trace soit prolongée, qu'il entretienne ses liens de parenté » (al-Bukhari et Muslim). Al-Nawawi, dans son Sharh Sahih Muslim (Kitab al-Birr wa l-Sila, au commentaire de ce hadith), rapporte les deux réponses classiques : soit l'allongement désigne la baraka (une vie plus féconde en œuvres, non plus longue en jours), soit il est relatif à ce que consignent les anges, Dieu sachant de toute éternité que ce serviteur entretiendrait ses liens et vivrait d'autant ; c'est le sens que les savants donnent au verset « Dieu efface ce qu'Il veut et confirme, et auprès de Lui est la Mère du Livre » (al-Ra'd, 13:39). Dans les deux cas, la cause (le lien entretenu) n'agit pas contre le terme : elle est connue et écrite avec lui.
+### La difficulté du hadith : une vie prolongée
+
+Reste le cas qui semble contredire cette fixité : le hadith selon lequel « quiconque aime que sa subsistance soit élargie et que sa trace soit prolongée, qu'il entretienne ses liens de parenté » (al-Bukhari et Muslim). Al-Nawawi, dans son Sharh Sahih Muslim (Kitab al-Birr wa l-Sila, au commentaire de ce hadith), rapporte les deux réponses classiques. Soit l'allongement désigne la baraka : une vie plus féconde en œuvres, non plus longue en jours. Soit il est relatif à ce que consignent les anges, Dieu sachant de toute éternité que ce serviteur entretiendrait ses liens et vivrait d'autant ; c'est le sens que les savants donnent au verset « Dieu efface ce qu'Il veut et confirme, et auprès de Lui est la Mère du Livre » (al-Ra'd, 13:39). Dans les deux cas, la cause (le lien entretenu) n'agit pas contre le terme : elle est connue et écrite avec lui.
+
+### L'objection : le meurtrier est-il encore coupable ?
+
+Les mu'tazilites objectent que, si le tué meurt de toute façon à son terme, le meurtrier n'a rien fait et ne mérite pas de châtiment. Taftazani répond que le meurtrier est châtié pour ce qu'il a acquis (kasb) : il a voulu tuer et accompli l'acte qui, selon l'habitude, est suivi de la mort. Que Dieu ait fixé le terme ne l'excuse pas plus que le fait que Dieu sache d'avance un péché n'excuse le pécheur. La science divine ne contraint pas, et l'acte reste à son auteur.
 
 ## Kalam & Science
 

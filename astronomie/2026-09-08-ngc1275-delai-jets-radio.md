@@ -8,9 +8,29 @@ Le 21 février 2023, la luminosité en rayons X du trou noir a doublé en moins 
 
 ## Lecture kalamique : l'iqtiran, ou pourquoi une cause ne porte jamais son effet en elle-même
 
-Le kalam ash'arite classique refuse qu'il existe, entre ce que le langage courant appelle une cause et ce qu'il appelle son effet, un lien de nécessité logique. Abu Hamid al-Ghazali, dans Tahafut al-Falasifa (la Dix-septième discussion, consacrée à la réfutation de la nécessité du lien causal), prend l'exemple resté classique du coton et du feu : l'observation répétée du coton qui brûle au contact de la flamme n'établit, à elle seule, qu'une conjonction constante (iqtiran), une habitude (ada) que Dieu institue et renouvelle à chaque instant, jamais une nécessité qui rendrait logiquement impossible que le coton reste intact au contact du feu, ou que la combustion survienne sans lui. Ghazali ne conteste pas la régularité observable ; il conteste qu'elle s'explique par un pouvoir causal (ta'thir) résidant dans la nature de la cause elle-même, indépendamment de l'acte créateur qui la relie, à chaque occasion, à son effet.
+### La question : qu'est-ce qui passe d'une cause à son effet ?
 
-Ibrahim al-Laqani, dans sa Jawharat al-Tawhid, telle que commentée par Ibrahim al-Bajuri dans sa Hashiya (aux passages consacrés à la qudra divine et à la possibilité du miracle, kharq al-ada), systématise ce même principe : les asbab (les causes apparentes) et les musabbabat (leurs effets apparents) ne sont joints que par l'habitude que Dieu a instituée dans la création, jamais par une connexion nécessaire qui interdirait à l'effet habituel de manquer, à un effet de survenir sans sa cause coutumière, ou encore à un effet de survenir après elle avec un délai que rien, dans la cause elle-même, ne fixe par pure nécessité logique.
+Quand un effet suit sa cause après un délai, l'esprit se représente volontiers quelque chose qui voyage : une impulsion, une influence, une force qui part de la cause et arrive plus tard à destination. Le kalam ash'arite interroge cette représentation. Il refuse qu'il existe, entre ce que le langage courant appelle une cause et ce qu'il appelle son effet, un lien de nécessité logique, et il refuse aussi qu'une réalité passe de l'une à l'autre. Les termes du débat sont la concomitance (al-iqtiran), l'habitude (al-'ada), l'efficace (al-ta'thir) et le transfert des accidents (intiqal al-a'rad).
+
+### Ghazali : la conjonction, pas la nécessité
+
+Abu Hamid al-Ghazali, dans Tahafut al-Falasifa (dix-septième question, consacrée à la réfutation de la nécessité du lien causal), prend l'exemple resté classique du coton et du feu. L'observation répétée du coton qui brûle au contact de la flamme n'établit qu'une conjonction constante, une habitude que Dieu institue et renouvelle à chaque instant. Elle n'établit jamais une nécessité qui rendrait logiquement impossible que le coton reste intact au contact du feu, ou que la combustion survienne sans lui. Ghazali ne conteste pas la régularité observable ; il conteste qu'elle s'explique par un pouvoir causal résidant dans la nature de la cause elle-même.
+
+### Rien ne voyage : l'accident ne se transfère pas
+
+Les ash'arites ajoutent un principe de leur physique qui ferme la porte à l'image du voyage. L'accident ne passe pas d'un substrat à un autre (al-'arad la yantaqil). Un accident est un état d'une substance déterminée ; il n'a pas d'existence hors d'elle, et il ne peut donc pas la quitter pour gagner une autre substance. Imam al-Haramayn al-Juwayni l'établit dans al-Irshad (chapitre sur les accidents) : si la chaleur passait du feu à l'eau, il faudrait qu'elle existe un instant sans substrat, ce qui est impossible. Ce que nous appelons propagation est une suite de créations : un état ici, puis un état semblable là, puis là encore, chacun créé dans sa substance propre au moment voulu.
+
+### Laqani et Bajuri : l'habitude règle aussi le délai
+
+Ibrahim al-Laqani, dans Jawharat al-Tawhid, telle que commentée par Ibrahim al-Bajuri dans Tuhfat al-Murid (aux passages consacrés à la puissance divine et à la possibilité du miracle, kharq al-'ada), systématise ce principe. Les causes apparentes (al-asbab) et leurs effets apparents (al-musabbabat) ne sont joints que par l'habitude que Dieu a instituée. Aucune connexion nécessaire n'interdit à l'effet habituel de manquer, à un effet de survenir sans sa cause coutumière, ou à un effet de survenir après elle avec un délai que rien, dans la cause elle-même, ne fixe par nécessité. Le délai fait partie de l'habitude au même titre que l'effet.
+
+### Une nuance : le miracle et la constance de l'habitude
+
+La doctrine a un corollaire que Baqillani développe dans al-Bayan 'an al-Farq bayna al-Mu'jizat wa-l-Karamat : si l'habitude n'était pas constante, le miracle (qui la rompt) ne serait pas reconnaissable. L'école insiste donc autant sur la fermeté de l'habitude que sur sa contingence. Le délai entre une cause et son effet est aussi régulier que l'effet lui-même ; c'est cette régularité qui permet à la science de le mesurer, et à la théologie d'en reconnaître la rupture quand elle survient.
+
+### L'objection et la réponse
+
+Les philosophes objectent que le délai prouve justement qu'une influence se propage : si l'effet était créé directement, pourquoi attendrait-il ? Les ash'arites répondent que l'attente n'est pas une contrainte subie par l'agent, mais une modalité de l'ordre qu'Il institue. Que l'effet survienne tard ne prouve pas qu'une force a dû parcourir la distance ; cela prouve que l'habitude a fixé à l'effet ce moment-là.
 
 ## Kalam & Science
 
@@ -22,4 +42,4 @@ Ce que le cas de NGC 1275 illustre avec une netteté rare, c'est justement l'abs
 
 Un sursaut qui met dix mois à répondre à lui-même, à travers un trajet que seule la physique du plasma explique : la doctrine ash'arite de l'iqtiran ne réclame rien de plus, et rien de moins, que cette absence de nécessité logique entre ce qui précède et ce qui suit. Elle laisse à la physique la description entière du comment, et retient seulement qu'aucune régularité, même vieille de vingt ans d'observation, ne se convertit d'elle-même en connexion nécessaire.
 
-*Sources citées : Phys.org, 1er septembre 2026 ; Ketchum, S. et al., « X-ray Flaring and Variability in NGC 1275, the Heart of the Perseus Cluster », arXiv:2608.13281 (soumis le 13 août 2026), accepté dans The Astrophysical Journal Letters ; observations du télescope Swift (NASA) et suivi radio à 43 GHz. Pour le kalam : Tahafut al-Falasifa d'Abu Hamid al-Ghazali (Dix-septième discussion), Hashiyat al-Bajuri 'ala Jawharat al-Tawhid d'Ibrahim al-Bajuri (section sur la qudra et le kharq al-ada).*
+*Sources citées : Phys.org, 1er septembre 2026 ; Ketchum, S. et al., « X-ray Flaring and Variability in NGC 1275, the Heart of the Perseus Cluster », arXiv:2608.13281 (soumis le 13 août 2026), accepté dans The Astrophysical Journal Letters ; observations du télescope Swift (NASA) et suivi radio à 43 GHz. Pour le kalam : Tahafut al-Falasifa d'Abu Hamid al-Ghazali (Dix-septième discussion), Hashiyat al-Bajuri 'ala Jawharat al-Tawhid d'Ibrahim al-Bajuri (section sur la qudra et le kharq al-ada) ; al-Irshad d'Imam al-Haramayn al-Juwayni (chapitre sur les accidents, impossibilité de leur transfert) ; al-Bayan 'an al-Farq bayna al-Mu'jizat wa-l-Karamat d'Abu Bakr al-Baqillani (constance de l'habitude et miracle).*

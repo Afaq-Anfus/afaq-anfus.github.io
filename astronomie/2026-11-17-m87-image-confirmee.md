@@ -8,9 +8,27 @@ L'équipe australienne a repris les mêmes données avec une autre méthode. Au 
 
 ## Lecture kalamique : le savoir qui naît de la convergence
 
-'Abd al-Qahir al-Baghdadi consacre le premier des quinze fondements d'Usul al-Din à la nature du savoir et à ses sources. Il y range parmi les savoirs nécessaires (al-'ulum al-daruriyya), à côté de ce que livrent les sens, celui que produit la nouvelle transmise par un grand nombre (al-khabar al-mutawatir) : nous savons qu'il existe une ville nommée La Mecque sans l'avoir vue, et ce savoir ne nous laisse pas le choix de douter. Abu Bakr al-Baqillani, au chapitre d'ouverture de Kitab al-Tamhid consacré au savoir, en précise les conditions. La nouvelle doit reposer en dernière instance sur une perception sensible et non sur un raisonnement, et ceux qui la rapportent doivent être assez nombreux et assez indépendants pour que leur entente sur une erreur ou un mensonge (al-tawatu' 'ala al-kadhib) soit exclue.
+### La question : peut-on être certain de ce qu'on n'a pas vu ?
 
-Le point décisif de cette doctrine est que la certitude ne tient pas à la qualité d'un témoin pris à part. Chacun, isolé, ne donnerait qu'une présomption (zann). C'est la convergence de voies indépendantes, dont aucune ne peut avoir réglé son récit sur celui des autres, qui produit un savoir d'un autre ordre. Baqillani insiste sur le fait que le nombre seul ne suffit pas : mille témoins qui répètent la même source n'en font qu'un.
+La plus grande partie de ce que nous savons, nous ne l'avons pas vu. Nous savons qu'il a existé des rois anciens, que des villes lointaines existent, que le Prophète a vécu et prêché, sans avoir été témoins de rien de cela. Le kalam pose donc une question de fond : la nouvelle (al-khabar) peut-elle donner un savoir aussi ferme que la perception ? Il distingue la nouvelle rapportée par un seul ou par quelques-uns (khabar al-ahad), qui donne une présomption (zann), et la nouvelle transmise par un grand nombre (al-khabar al-mutawatir), qui donne la certitude. Il faut alors dire d'où vient cette différence, et à quelles conditions une convergence de témoignages change de nature.
+
+### Baghdadi et Baqillani : un savoir nécessaire, sous conditions
+
+'Abd al-Qahir al-Baghdadi consacre le premier des quinze fondements d'Usul al-Din à la nature du savoir et à ses sources. Il y range parmi les savoirs nécessaires (al-'ulum al-daruriyya), à côté de ce que livrent les sens, celui que produit la nouvelle transmise par un grand nombre : nous savons qu'il existe une ville nommée La Mecque sans l'avoir vue, et ce savoir ne nous laisse pas le choix de douter.
+
+Abu Bakr al-Baqillani, au chapitre d'ouverture de Kitab al-Tamhid consacré au savoir, en précise les conditions. La première : la nouvelle doit reposer en dernière instance sur une perception sensible, et non sur un raisonnement (mille personnes convaincues par le même argument ne font pas un tawatur, car elles peuvent toutes se tromper de la même manière). La deuxième : ceux qui la rapportent doivent être assez nombreux et assez indépendants pour que leur entente sur une erreur ou un mensonge (al-tawatu' 'ala al-kadhib) soit exclue. La troisième, que les juristes formulent comme l'égalité des extrémités et du milieu : cette condition doit valoir à chaque étape de la transmission, et non seulement à la dernière.
+
+### La structure de l'argument : l'indépendance plutôt que le nombre
+
+Le point décisif de cette doctrine est que la certitude ne tient pas à la qualité d'un témoin pris à part. Chacun, isolé, ne donnerait qu'une présomption. C'est la convergence de voies indépendantes, dont aucune ne peut avoir réglé son récit sur celui des autres, qui produit un savoir d'un autre ordre. Baqillani insiste sur le fait que le nombre seul ne suffit pas : mille témoins qui répètent la même source n'en font qu'un. Il refuse d'ailleurs de fixer un chiffre. Il note seulement que quatre ne suffisent pas, puisque la Loi exige qu'on vérifie la probité de quatre témoins, ce qui serait inutile si leur nombre donnait par lui-même la certitude.
+
+### Une discussion interne : savoir nécessaire ou savoir déduit ?
+
+Le statut de ce savoir a été discuté. La majorité des ash'arites, avec Baqillani et Baghdadi, le tient pour nécessaire : il s'impose sans raisonnement, même à l'enfant et à l'homme du commun. D'autres, dont le mu'tazilite Abu al-Qasim al-Ka'bi, le tenaient pour déduit (nazari), puisqu'il faut bien savoir que les témoins ne pouvaient pas s'entendre. Imam al-Haramayn al-Juwayni, dans al-Burhan, et Ghazali, dans al-Mustasfa, tranchent en faveur de la nécessité, tout en reconnaissant qu'une réflexion implicite accompagne ce savoir sans en être la cause.
+
+### L'objection sceptique et la réponse
+
+Une secte que les théologiens nomment les Sumaniyya niait toute connaissance hors des sens. Baghdadi la réfute dans le même premier fondement : celui qui nie la certitude des nouvelles transmises doit douter de l'existence de son propre père, qu'il ne connaît que par témoignage, et de pays où il n'est jamais allé. Personne ne vit ainsi. Le refus de la convergence comme source de savoir est contredit par la conduite même de celui qui le professe.
 
 ## Kalam & Science
 
@@ -22,4 +40,4 @@ Le lien reste indirect, et il faut le marquer avec la rigueur même de Baqillani
 
 Une image célèbre a été refaite par une autre route, et elle est revenue la même. Le kalam savait déjà que la certitude naît de voies indépendantes qui convergent, et il savait aussi compter les sources plutôt que les voix. La confirmation de M87 est solide pour la première raison, et encore incomplète pour la seconde.
 
-*Sources citées : Lai, S., Thyagarajan, N. et al., « Independent interferometric observable confirms black hole shadow in M87* », Nature, 2026, DOI 10.1038/s41586-026-11241-9 ; communiqué du CSIRO relayé par Phys.org, 11 novembre 2026. Pour le kalam : Usul al-Din d'Abd al-Qahir al-Baghdadi (premier fondement, sur les réalités et les savoirs) ; Kitab al-Tamhid d'Abu Bakr al-Baqillani (chapitre d'ouverture sur le savoir, conditions de la nouvelle transmise par un grand nombre).*
+*Sources citées : Lai, S., Thyagarajan, N. et al., « Independent interferometric observable confirms black hole shadow in M87* », Nature, 2026, DOI 10.1038/s41586-026-11241-9 ; communiqué du CSIRO relayé par Phys.org, 11 novembre 2026. Pour le kalam : Usul al-Din d'Abd al-Qahir al-Baghdadi (premier fondement, sur les réalités et les savoirs) ; Kitab al-Tamhid d'Abu Bakr al-Baqillani (chapitre d'ouverture sur le savoir, conditions de la nouvelle transmise par un grand nombre) ; al-Burhan fi Usul al-Fiqh d'Imam al-Haramayn al-Juwayni et al-Mustasfa min 'Ilm al-Usul d'Abu Hamid al-Ghazali (livre sur les nouvelles, statut du savoir par tawatur).*

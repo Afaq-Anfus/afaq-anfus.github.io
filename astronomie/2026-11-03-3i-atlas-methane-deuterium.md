@@ -8,9 +8,29 @@ Le rapport entre deutérium et hydrogène dans ce méthane dépasse 3 %. C'est p
 
 ## Lecture kalamique : pourquoi ceci plutôt qu'autre chose
 
-L'argument de la spécification (dalil al-takhsis) occupe une place centrale dans la démonstration ash'arite de l'existence d'un Créateur doué de volonté. 'Abd al-Qahir al-Baghdadi l'expose dans Usul al-Din, au troisième des quinze fondements de l'ouvrage (celui qui traite de la connaissance de l'artisan du monde) : chaque corps du monde aurait pu, en droit, recevoir une autre taille, une autre forme, une autre place, un autre temps d'existence. La raison ne trouve dans le corps lui-même rien qui exige la configuration qu'il a reçue plutôt qu'une autre également possible. Qu'il ait reçu celle-ci exige donc un spécificateur (mukhassis) extérieur à lui, et ce qui choisit entre des possibles équivalents ne peut être qu'un agent qui veut.
+### La question : d'où vient qu'une chose soit ainsi et pas autrement ?
 
-Sa'd al-Din al-Taftazani reprend la même structure dans Sharh al-Maqasid, au chapitre sur les attributs et plus précisément dans la section consacrée à la volonté (irada). Il y définit la volonté comme l'attribut dont la fonction propre est de spécifier l'un des deux côtés du possible, et il écarte l'objection selon laquelle une cause naturelle suffirait : une cause qui agirait par nécessité de nature produirait le même effet partout et toujours, et ne rendrait pas compte de la diversité. La science (ilm) éclaire le possible, la puissance (qudra) le fait exister, mais c'est la volonté qui tranche entre ce qui pouvait être et ce qui est.
+Tout ce qui existe a une taille, une forme, une composition, un lieu et un moment. La raison peut concevoir chacune de ces déterminations autrement : une étoile plus grande, une comète d'une autre glace, un astre né plus tôt. Le kalam ash'arite tire de ce constat l'argument de la spécification (dalil al-takhsis). Trois termes le portent. Le possible (al-mumkin) est ce dont l'existence et la non-existence, ou telle détermination et une autre, sont également concevables. Le spécificateur (al-mukhassis) est ce qui fait qu'un possible plutôt qu'un autre est réalisé. La volonté (al-irada) est l'attribut divin dont c'est la fonction propre.
+
+### Baghdadi : chaque corps aurait pu être autre
+
+'Abd al-Qahir al-Baghdadi expose l'argument dans Usul al-Din, au troisième des quinze fondements de l'ouvrage (celui qui traite de la connaissance de l'artisan du monde). Chaque corps du monde aurait pu, en droit, recevoir une autre taille, une autre forme, une autre place, un autre temps d'existence. La raison ne trouve dans le corps lui-même rien qui exige la configuration qu'il a reçue plutôt qu'une autre également possible. Qu'il ait reçu celle-ci exige donc un spécificateur extérieur à lui. Et ce qui choisit entre des possibles équivalents ne peut être qu'un agent qui veut.
+
+L'argument a une force particulière parce qu'il ne dépend pas de la rareté ni de l'étrangeté de ce qu'on observe. Il vaut pour le caillou ordinaire comme pour le phénomène exceptionnel. Ce qui fait problème n'est pas que le monde soit merveilleux, c'est qu'il soit déterminé.
+
+### Taftazani : la volonté tranche, la nature ne le peut pas
+
+Sa'd al-Din al-Taftazani reprend la même structure dans Sharh al-Maqasid, au chapitre sur les attributs, dans la section consacrée à la volonté. Il y définit la volonté comme l'attribut dont la fonction propre est de spécifier l'un des deux côtés du possible. La science éclaire le possible, la puissance le fait exister, mais c'est la volonté qui tranche entre ce qui pouvait être et ce qui est.
+
+Il écarte ensuite l'objection selon laquelle une cause naturelle suffirait. Une cause qui agit par nécessité de nature (bi-l-ijab) produit le même effet partout et toujours, comme le feu chauffe sans choisir. Elle ne rend pas compte de la diversité : si le principe du monde agissait ainsi, tout ce qui en procède immédiatement serait semblable.
+
+### L'objection de la chaîne et la réponse
+
+Les philosophes objectent que chaque configuration s'explique par les conditions qui l'ont précédée : la composition d'une comète par la région où elle s'est formée, cette région par l'histoire du nuage dont elle provient, et ainsi de suite. Nul besoin d'un spécificateur extérieur. Les ash'arites répondent que chaque maillon de la chaîne est lui-même un possible, déterminé d'une manière qui aurait pu être autre. Allonger la chaîne déplace la question sans la résoudre ; la chaîne entière reste une configuration parmi d'autres concevables, et il faut encore rendre compte de ce qu'elle soit celle-ci.
+
+### Une nuance maturidite
+
+Les maturidites partagent l'argument, mais Abu Mansur al-Maturidi, dans Kitab al-Tawhid, lui donne une coloration propre. Il insiste moins sur l'indifférence des possibles que sur la sagesse qui se manifeste dans leur agencement : la diversité des choses n'est pas seulement l'effet d'un choix, elle porte la marque d'un ordre. La spécification ash'arite et la sagesse maturidite ne s'opposent pas ; l'une montre qu'il y a un choix, l'autre qu'il est sage.
 
 ## Kalam & Science
 
@@ -22,4 +42,4 @@ Le lien est indirect, et il faut l'avouer, quand on passe à la conclusion. La s
 
 Une comète étrangère traverse notre ciel en emportant dans son méthane la mémoire chimique d'un froid que nous ne connaissons pas. La science remonte de la valeur mesurée aux conditions qui l'expliquent, et elle a raison de le faire. Le kalam pose seulement la question que ce chemin laisse ouverte à chaque étape, celle de savoir pourquoi les conditions elles-mêmes ont été celles-ci.
 
-*Sources citées : Roth, N. X. et al., « An enriched methane D/H ratio in the interstellar object 3I/ATLAS », Nature Astronomy, 2026, DOI 10.1038/s41550-026-03002-5 (version préliminaire arXiv 2603.20445) ; présentation sur Phys.org, 1er novembre 2026. Pour le kalam : Usul al-Din d'Abd al-Qahir al-Baghdadi (troisième fondement, sur la connaissance de l'artisan du monde) ; Sharh al-Maqasid de Sa'd al-Din al-Taftazani (chapitre sur les attributs, section sur la volonté).*
+*Sources citées : Roth, N. X. et al., « An enriched methane D/H ratio in the interstellar object 3I/ATLAS », Nature Astronomy, 2026, DOI 10.1038/s41550-026-03002-5 (version préliminaire arXiv 2603.20445) ; présentation sur Phys.org, 1er novembre 2026. Pour le kalam : Usul al-Din d'Abd al-Qahir al-Baghdadi (troisième fondement, sur la connaissance de l'artisan du monde) ; Sharh al-Maqasid de Sa'd al-Din al-Taftazani (chapitre sur les attributs, section sur la volonté) ; Kitab al-Tawhid d'Abu Mansur al-Maturidi (sagesse et diversité des choses).*

@@ -8,9 +8,27 @@ L'équipe a mis au point un outil de calcul (TEChim) pour repérer, dans les ARN
 
 ## Lecture kalamique : rien n'arrive hors de la volonté
 
-Le credo de Najm al-Din al-Nasafi affirme que Dieu veut tout ce qui advient, et Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (passage sur la volonté universelle), en développe la portée : il n'est aucun événement dans le monde, du plus grand au plus infime, qui survienne sans être voulu de Lui, car un événement qui échapperait à Sa volonté supposerait en Lui une impuissance ou une inattention. Sur ce point, Ash'arites et Maturidites parlent d'une même voix. Abu 'Abd Allah al-Sanusi, dans sa grande profession de foi ('Aqidat Ahl al-Tawhid al-Kubra) et son commentaire, le formule en règle : tout ce qui entre dans l'existence est voulu (kullu ma waqa'a fi al-wujud fa-huwa murad), qu'il nous paraisse ordonné ou désordonné, utile ou vain.
+### La question : la volonté divine s'étend-elle à tout ?
 
-Il en découle une thèse sur ce que l'on nomme le hasard (al-ittifaq). Les théologiens ne nient pas qu'il y ait des événements dont nous ne voyons ni la raison ni la régularité. Ils nient que ce défaut de régularité visible soit une propriété des choses. Le hasard décrit l'état de notre savoir devant un événement, pas un trou dans la volonté qui l'a spécifié. Ce qui nous semble tiré au sort est, pour le kalam, aussi particularisé que ce qui nous semble planifié.
+Le credo de Najm al-Din al-Nasafi affirme que Dieu veut tout ce qui advient. La formule paraît simple ; elle tranche pourtant un débat ancien. Les mu'tazilites, soucieux de ne pas attribuer le mal à Dieu, soutenaient qu'Il ne veut pas les péchés des hommes, qui arrivent contre Sa volonté. Les ash'arites et les maturidites répondent que rien, ni bien ni mal, ni ordonné ni désordonné, n'arrive sans être voulu. Il faut pour comprendre ce débat préciser deux termes. La volonté (al-irada, synonyme de al-mashi'a) est l'attribut qui spécifie (yukhassis) le possible : elle choisit, parmi tout ce qui pourrait être, ce qui sera, et quand, et comment. La complaisance (al-rida) et l'ordre (al-amr) en sont distincts : Dieu peut vouloir ce qu'Il n'agrée pas et ordonner ce qu'Il ne veut pas faire advenir.
+
+### Taftazani et Sanusi : l'argument de l'universalité
+
+Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (passage sur la volonté universelle), en développe la preuve. Un événement qui surviendrait sans être voulu de Dieu ne pourrait être que de deux sortes : ou bien voulu par un autre que Lui, ce qui ferait de cet autre un créateur à Ses côtés ; ou bien voulu par personne, ce qui ferait pencher le possible sans rien qui le fasse pencher (tarjih bila murajjih), ce que la raison rejette. Il resterait une troisième hypothèse, que quelque chose arrive contre Sa volonté ; elle supposerait en Lui une impuissance, incompatible avec la perfection divine.
+
+Muhammad ibn Yusuf al-Sanusi, dans sa grande profession de foi ('Aqidat Ahl al-Tawhid al-Kubra) et son commentaire, le formule en règle : tout ce qui entre dans l'existence est voulu (kullu ma waqa'a fi al-wujud fa-huwa murad), qu'il nous paraisse ordonné ou désordonné, utile ou vain. Sanusi précise que la volonté porte sur chaque détail : non seulement qu'une chose soit, mais sa quantité, sa forme, son lieu et son moment.
+
+### La thèse sur le hasard
+
+Il en découle une thèse sur ce que l'on nomme le hasard (al-ittifaq). Les théologiens ne nient pas qu'il y ait des événements dont nous ne voyons ni la raison ni la régularité. Ils nient que ce défaut de régularité visible soit une propriété des choses. Le hasard décrit l'état de notre savoir devant un événement, pas un trou dans la volonté qui l'a spécifié. Taftazani, dans Sharh al-Maqasid, discute ceux qui attribuaient l'ordre du monde à la rencontre fortuite des éléments, et leur oppose que le fortuit, pour se produire, a autant besoin d'un spécificateur que le réglé.
+
+### Une nuance : volonté et agrément
+
+Ash'arites et maturidites s'accordent sur l'universalité de la volonté, mais ils insistent l'un et l'autre sur la distinction qui empêche d'en faire un fatalisme moral. Abu Mansur al-Maturidi, dans Kitab al-Tawhid, distingue la volonté créatrice, qui s'étend à tout, de l'agrément, qui ne s'attache qu'au bien. Al-Laqani le résume dans Jawharat al-Tawhid, et Ibrahim al-Bajuri le commente dans Tuhfat al-Murid : la volonté n'implique pas l'ordre, et l'ordre n'implique pas la volonté.
+
+### L'objection et la réponse
+
+Les mu'tazilites objectent que vouloir le mal est un mal. Les ash'arites répondent que vouloir l'existence d'une chose n'est pas l'approuver : celui qui veut qu'un remède amer existe ne veut pas l'amertume pour elle-même. La volonté divine porte sur l'existence des choses dans l'ordre total qu'elle spécifie, non sur un jugement moral de chacune prise à part.
 
 ## Kalam & Science
 
@@ -22,4 +40,4 @@ Le lien est indirect sur deux points qu'il faut garder fermes. D'abord, la biolo
 
 Des gènes réputés parasites se retrouvent dans une part notable des messages du cerveau de la mouche. La biologie révise son jugement sur ce qu'elle tenait pour du bruit. Le kalam n'avait jamais accordé au bruit le statut d'une exception à la volonté, et il n'attendait pas d'y trouver une fonction pour le dire voulu.
 
-*Sources citées : Choucri, M., Treiber, C. et al., « Transposons contribute to splice-isoform diversity in the Drosophila brain », eLife, 2026, DOI 10.7554/eLife.110625 ; communiqué de l'Université d'Oxford relayé par Phys.org, 17 novembre 2026. Pour le kalam : Sharh al-'Aqa'id al-Nasafiyya de Sa'd al-Din al-Taftazani (passage sur la volonté universelle) ; 'Aqidat Ahl al-Tawhid al-Kubra d'Abu 'Abd Allah al-Sanusi et son commentaire (chapitre sur la volonté).*
+*Sources citées : Choucri, M., Treiber, C. et al., « Transposons contribute to splice-isoform diversity in the Drosophila brain », eLife, 2026, DOI 10.7554/eLife.110625 ; communiqué de l'Université d'Oxford relayé par Phys.org, 17 novembre 2026. Pour le kalam : Sharh al-'Aqa'id al-Nasafiyya de Sa'd al-Din al-Taftazani (passage sur la volonté universelle) ; 'Aqidat Ahl al-Tawhid al-Kubra d'Abu 'Abd Allah al-Sanusi et son commentaire (chapitre sur la volonté) ; Sharh al-Maqasid de Sa'd al-Din al-Taftazani (sur le hasard et la rencontre fortuite) ; Kitab al-Tawhid d'Abu Mansur al-Maturidi (volonté et agrément) ; Jawharat al-Tawhid d'Ibrahim al-Laqani avec Tuhfat al-Murid d'Ibrahim al-Bajuri (volonté, ordre et agrément).*

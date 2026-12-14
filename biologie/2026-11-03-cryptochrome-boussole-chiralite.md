@@ -8,9 +8,27 @@ L'équipe a étudié par spectroscopie de résonance paramagnétique électroniq
 
 ## Lecture kalamique : la précision de l'acte et la science de l'agent
 
-Abu al-Hasan al-Ash'ari ouvre la démonstration des attributs, dans Kitab al-Luma' fi al-Radd 'ala Ahl al-Zaygh wa-l-Bida' (chapitre sur l'établissement des attributs), par un argument qu'il tient pour évident : l'acte maîtrisé et ordonné (al-fi'l al-muhkam al-mutqan) ne procède que d'un agent qui sait. Il prend l'exemple de l'écriture : on ne conçoit pas qu'une page régulièrement tracée sorte d'une main ignorante de l'écriture. Or les êtres créés présentent un agencement de parties ajustées les unes aux autres, chacune à sa place, et cet agencement atteste que leur Auteur est savant ('alim), puis, par extension, vivant, puissant et voulant.
+### La question : que révèle un ouvrage bien fait ?
 
-Abu Bakr Ibn Furak, dans Mujarrad Maqalat al-Ash'ari (section sur la preuve des attributs à partir des actes), précise la portée de l'argument tel que son maître l'entendait. L'itqan n'est pas une affaire d'utilité ou de beauté au sens courant, c'est la correspondance réglée entre des éléments multiples et un résultat déterminé, telle que le désordre d'un seul élément compromettrait l'ensemble. Ibn Furak souligne aussi la limite de l'argument : il établit la science de l'agent, il ne prétend pas dévoiler les raisons de chaque disposition, et il ne fait pas de la fin poursuivie une cause qui contraindrait Dieu. On conclut de l'ordre à la science, sans prétendre lire dans l'ordre un dessein dont on aurait le détail.
+La théologie ash'arite procède en deux temps. Elle établit d'abord que le monde a un auteur, puis elle établit les attributs de cet auteur à partir de ce qu'il a fait. Le premier attribut qu'elle déduit ainsi est la science (al-'ilm). Le terme technique est celui d'ouvrage maîtrisé (al-fi'l al-muhkam al-mutqan) : un acte dont les parties sont disposées avec exactitude en vue d'un résultat. La question est de savoir si une telle maîtrise peut venir d'autre chose que d'un agent qui sait.
+
+### Ash'ari : l'écriture et la main qui l'ignore
+
+Abu al-Hasan al-Ash'ari ouvre la démonstration des attributs, dans Kitab al-Luma' fi al-Radd 'ala Ahl al-Zaygh wa-l-Bida' (chapitre sur l'établissement des attributs), par un argument qu'il tient pour évident : l'acte maîtrisé et ordonné ne procède que d'un agent qui sait. Il prend l'exemple de l'écriture. On ne conçoit pas qu'une page régulièrement tracée sorte d'une main ignorante de l'écriture ; un trait peut venir par hasard, une ligne entière non. Or les êtres créés présentent un agencement de parties ajustées les unes aux autres, chacune à sa place, et cet agencement atteste que leur auteur est savant. De la science, on remonte à la vie (seul un vivant sait), et l'on établit de même la puissance et la volonté.
+
+### Ibn Furak : la portée exacte de l'argument
+
+Abu Bakr Ibn Furak, dans Mujarrad Maqalat al-Ash'ari (section sur la preuve des attributs à partir des actes), précise la portée de l'argument tel que son maître l'entendait. La maîtrise (al-itqan) n'est pas une affaire d'utilité ou de beauté au sens courant. C'est la correspondance réglée entre des éléments multiples et un résultat déterminé, telle que le désordre d'un seul élément compromettrait l'ensemble.
+
+Ibn Furak souligne aussi la limite de l'argument. Il établit la science de l'agent ; il ne prétend pas dévoiler les raisons de chaque disposition, et il ne fait pas de la fin poursuivie une cause qui contraindrait Dieu. On conclut de l'ordre à la science, sans prétendre lire dans l'ordre un dessein dont on aurait le détail.
+
+### Une discussion avec les mu'tazilites : savant par une science ?
+
+Les mu'tazilites acceptaient l'argument, mais refusaient sa conséquence ash'arite. Pour eux, Dieu est savant par Son essence, sans qu'il faille Lui reconnaître une science distincte de cette essence, de peur de multiplier les éternels. Abu al-Hudhayl al-'Allaf tenait une position intermédiaire : Dieu est savant par une science qui est Lui-même. Les ash'arites répondent, avec Imam al-Haramayn al-Juwayni dans al-Irshad (chapitre sur les attributs), que ce qui rend un être savant chez nous est une science, et que la raison qui fait qu'on appelle quelqu'un savant ne change pas avec le sujet. Si Dieu est savant, c'est par une science, éternelle comme Lui, qui n'est ni Lui ni autre que Lui.
+
+### L'objection de l'abeille et la réponse
+
+Les adversaires ont opposé à l'argument un contre-exemple célèbre : l'abeille construit des alvéoles hexagonales d'une régularité parfaite, l'araignée tisse une toile exacte, et pourtant ni l'une ni l'autre ne sait la géométrie. L'ouvrage maîtrisé ne prouverait donc pas la science de son auteur. Les ash'arites répondent que l'objection confirme leur thèse au lieu de la ruiner. L'abeille n'est pas l'auteur véritable de son ouvrage : Dieu crée en elle le mouvement et la forme de ce qu'elle bâtit. La régularité de l'alvéole prouve la science de celui qui la crée, et l'ignorance de l'abeille montre seulement que cette science n'est pas la sienne.
 
 ## Kalam & Science
 
@@ -22,4 +40,4 @@ Le lien est indirect pour tout le reste. D'abord le résultat est une prédictio
 
 Un sens de torsion dans une seule molécule pourrait multiplier par cinq la finesse d'une boussole vivante. La physique le mesure, la biologie le décrit comme une fonction, et le kalam y voit un acte maîtrisé. Ash'ari et Ibn Furak n'en concluaient pas plus que ceci : un tel ordre ne vient pas d'un agent qui ignore.
 
-*Sources citées : Kobori, Y. et al., The Journal of Physical Chemistry Letters, 30 octobre 2026, DOI 10.1021/acs.jpclett.6c02747 ; présentation sur Phys.org, 30 octobre 2026 (Université de Kobe, avec les universités Toho, de Saitama, l'Institut de technologie de Nagoya et l'Université de Fribourg). Pour le kalam : Kitab al-Luma' fi al-Radd 'ala Ahl al-Zaygh wa-l-Bida' d'Abu al-Hasan al-Ash'ari (chapitre sur l'établissement des attributs, argument de l'acte maîtrisé) ; Mujarrad Maqalat al-Ash'ari d'Abu Bakr Ibn Furak (section sur la preuve des attributs à partir des actes).*
+*Sources citées : Kobori, Y. et al., The Journal of Physical Chemistry Letters, 30 octobre 2026, DOI 10.1021/acs.jpclett.6c02747 ; présentation sur Phys.org, 30 octobre 2026 (Université de Kobe, avec les universités Toho, de Saitama, l'Institut de technologie de Nagoya et l'Université de Fribourg). Pour le kalam : Kitab al-Luma' fi al-Radd 'ala Ahl al-Zaygh wa-l-Bida' d'Abu al-Hasan al-Ash'ari (chapitre sur l'établissement des attributs, argument de l'acte maîtrisé) ; Mujarrad Maqalat al-Ash'ari d'Abu Bakr Ibn Furak (section sur la preuve des attributs à partir des actes) ; al-Irshad d'Imam al-Haramayn al-Juwayni (chapitre sur les attributs, débat sur la science divine).*

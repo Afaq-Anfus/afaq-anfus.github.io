@@ -8,9 +8,27 @@ Le spectrographe NIRSpec du télescope spatial James Webb a cartographié la lum
 
 ## Lecture kalamique : les corps sont des assemblages
 
-Les Ash'arites ont adopté et développé la théorie de la substance indivisible (al-jawhar al-fard). Imam al-Haramayn al-Juwayni lui consacre une longue partie d'al-Shamil fi Usul al-Din (livre sur les substances), où il établit que tout corps est composé de parties qui ne se divisent plus, et que ce que l'on appelle un corps n'est rien d'autre que l'union (ijtima') de telles parties en un lieu, tout comme sa dissolution n'est que leur séparation (iftiraq). L'union et la séparation sont des accidents que Dieu crée dans les substances, si bien que la formation et la ruine d'un corps ne sont ni l'œuvre d'une forme qui s'impose à une matière, ni celle d'une tendance propre des parties à se rejoindre.
+### La question : de quoi un corps est-il fait ?
 
-Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (passage sur la composition du monde en substances et accidents), retient de cette théorie sa portée théologique plus que son détail physique. Un monde fait d'assemblages est un monde dont chaque état est contingent : que telles parties soient réunies plutôt que dispersées, ici plutôt que là, est un fait qui aurait pu être autrement et qui requiert à chaque instant celui qui le spécifie. Taftazani reconnaît d'ailleurs que la question de l'indivisible est disputée et que la foi n'en dépend pas ; ce qui importe est le statut d'assemblage du corps.
+Le kalam a reçu deux grandes physiques en concurrence. Celle des philosophes, héritée d'Aristote, voit dans chaque corps une matière (hayula) informée par une forme (sura) qui lui donne sa nature et ses tendances. Celle des théologiens voit dans chaque corps un assemblage de parties dernières. Le vocabulaire ash'arite est précis. La substance (al-jawhar) est ce qui occupe un lieu (mutahayyiz) ; la substance indivisible (al-jawhar al-fard) est la plus petite, qui ne se divise plus. Le corps (al-jism) est ce qui est composé d'au moins deux substances. Les accidents (al-a'rad) sont ce qui existe dans les substances sans occuper de lieu par soi. Parmi eux, les théologiens isolent quatre états de lieu (al-akwan) : l'union (al-ijtima'), la séparation (al-iftiraq), le mouvement et le repos.
+
+### Juwayni : la formation n'est qu'union, la ruine n'est que séparation
+
+Imam al-Haramayn al-Juwayni consacre une longue partie d'al-Shamil fi Usul al-Din (livre sur les substances) à cette théorie. Il y établit que tout corps est composé de parties qui ne se divisent plus. L'argument classique, qu'on lit aussi chez 'Abd al-Qahir al-Baghdadi dans Usul al-Din, est le suivant : si chaque corps était divisible à l'infini, la graine de moutarde et la montagne contiendraient l'une et l'autre une infinité de parties, et la montagne ne serait pas plus grande que la graine. Il faut donc un terme à la division.
+
+Ce que l'on appelle un corps n'est rien d'autre que l'union de telles parties en un lieu, tout comme sa dissolution n'est que leur séparation. L'union et la séparation sont des accidents que Dieu crée dans les substances. La formation et la ruine d'un corps ne sont donc ni l'œuvre d'une forme qui s'impose à une matière, ni celle d'une tendance propre des parties à se rejoindre.
+
+### De l'assemblage à l'origination
+
+Cette physique porte la preuve centrale de l'école, que Juwayni expose dans al-Irshad (chapitre sur l'origination du monde). Les corps ne sont jamais vides des quatre états : ils sont toujours unis ou séparés, en mouvement ou au repos. Ces états sont originés, puisqu'on les voit se succéder. Ce qui n'est jamais vide d'originés ne les précède pas ; il est donc lui-même originé. Le monde, fait de corps, a commencé.
+
+### Une nuance : la foi ne dépend pas de l'atome
+
+Sa'd al-Din al-Taftazani, dans Sharh al-'Aqa'id al-Nasafiyya (passage sur la composition du monde en substances et accidents), retient de cette théorie sa portée théologique plus que son détail physique. Un monde fait d'assemblages est un monde dont chaque état est contingent : que telles parties soient réunies plutôt que dispersées, ici plutôt que là, est un fait qui aurait pu être autrement et qui requiert à chaque instant celui qui le spécifie. Taftazani reconnaît que la question de l'indivisible est disputée. Fakhr al-Din al-Razi lui-même a varié selon ses ouvrages. Ce qui importe est le statut d'assemblage du corps, que la preuve de l'origination peut garder même si la division ne s'arrête pas exactement là où le pensaient les anciens.
+
+### Les objections et les réponses
+
+Deux adversaires refusaient cette physique. Les philosophes soutenaient que le corps est continu et que l'atome est contradictoire : une partie sans étendue ne peut pas, jointe à d'autres, produire de l'étendue. Ibrahim al-Nazzam, mu'tazilite, admettait au contraire une divisibilité infinie et inventait le « saut » (al-tafra) pour expliquer qu'on traverse une distance infiniment divisée. Les ash'arites répondent aux premiers que l'étendue résulte de la juxtaposition, non de l'étendue de chaque partie, et se moquent du second : un saut qui franchit des parties sans les parcourir concède qu'elles ne sont pas réellement infinies.
 
 ## Kalam & Science
 
@@ -22,4 +40,4 @@ Le lien est indirect, et il faut l'énoncer nettement, dès qu'on passe à l'ato
 
 Autour d'une jeune étoile, des corps de glace jamais chauffée se heurtent lentement et sans relâche, et c'est de ces chocs que se font les planètes. La physique décrit une formation par union et séparation. Juwayni décrivait déjà le corps comme un assemblage, et Taftazani en tirait l'essentiel : un assemblage aurait pu ne pas être celui-ci.
 
-*Sources citées : Betti, S. K. et al., « Carbon dioxide and amorphous water ices in the debris disk around β Pictoris », Science, 2026, DOI 10.1126/science.adw7770 ; présentation sur Phys.org, 16 novembre 2026. Pour le kalam : al-Shamil fi Usul al-Din d'Imam al-Haramayn al-Juwayni (livre sur les substances, union et séparation) ; Sharh al-'Aqa'id al-Nasafiyya de Sa'd al-Din al-Taftazani (passage sur la composition du monde en substances et accidents).*
+*Sources citées : Betti, S. K. et al., « Carbon dioxide and amorphous water ices in the debris disk around β Pictoris », Science, 2026, DOI 10.1126/science.adw7770 ; présentation sur Phys.org, 16 novembre 2026. Pour le kalam : al-Shamil fi Usul al-Din d'Imam al-Haramayn al-Juwayni (livre sur les substances, union et séparation) ; Sharh al-'Aqa'id al-Nasafiyya de Sa'd al-Din al-Taftazani (passage sur la composition du monde en substances et accidents) ; Usul al-Din d'Abd al-Qahir al-Baghdadi (argument de la graine de moutarde et de la montagne) ; al-Irshad d'Imam al-Haramayn al-Juwayni (chapitre sur l'origination du monde, preuve par les quatre états).*

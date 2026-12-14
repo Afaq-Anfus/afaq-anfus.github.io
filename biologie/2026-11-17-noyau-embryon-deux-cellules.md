@@ -8,9 +8,27 @@ Une équipe de l'Université de Kyushu (faculté d'agriculture) et de l'Institut
 
 ## Lecture kalamique : la préparation n'oblige pas ce qui vient
 
-Les philosophes que discute Abu Hamid al-Ghazali dans Tahafut al-Falasifa (dix-septième question, sur la causalité) expliquaient l'apparition des formes nouvelles par la préparation du réceptacle (isti'dad al-mahall) : lorsqu'une matière a reçu les dispositions convenables, la forme lui est donnée nécessairement par le principe qui l'émet, sans délai ni choix, comme la lumière éclaire ce qui est exposé. Ghazali rapporte cette thèse avec soin avant de la rejeter : la disposition du réceptacle est une condition que Dieu a jointe à ce qui suit, non une cause qui l'exige, et rien n'empêche en droit que la préparation soit présente et que la forme ne vienne pas, ou l'inverse.
+### La question : une matière préparée appelle-t-elle sa forme ?
 
-Fakhr al-Din al-Razi, dans al-Arba'in fi Usul al-Din (question sur l'attribution de tous les possibles à Dieu sans intermédiaire), donne à cette réponse sa forme générale : tout possible, une fois ses conditions réunies, demeure possible, et il lui faut encore un agent qui le fasse être. Les conditions limitent ce qui arrive selon l'ordre institué, elles ne font pas arriver. Le temps de chaque chose, la place de chaque condition dans la suite, relèvent de la même spécification.
+Les philosophes de tradition avicennienne expliquaient la nouveauté dans le monde par un couple de notions. D'un côté, la préparation du réceptacle (isti'dad al-mahall) : une matière reçoit peu à peu les dispositions qui la rendent apte à une forme nouvelle (la semence devient apte à la vie, le bois apte au feu). De l'autre, un principe qui donne les formes (wahib al-suwar, l'intellect agent), qui émane sans cesse et sans choix. Lorsque la préparation est complète, la forme descend nécessairement, comme la lumière éclaire ce qui est exposé. Dans ce schéma, le temps où une chose apparaît est entièrement fixé par la matière : rien n'attend une décision.
+
+### Ghazali : la condition n'est pas la cause
+
+Abu Hamid al-Ghazali rapporte cette thèse dans Tahafut al-Falasifa (dix-septième question, sur la causalité) avant de la défaire. Il distingue soigneusement la condition (shart) de la cause efficiente (fa'il). Que la forme n'apparaisse jamais sans la préparation, l'observation le montre ; que la préparation produise ou exige la forme, l'observation ne le montre pas. Elle montre une concomitance (iqtiran), rien de plus. Ghazali donne son exemple célèbre : le coton brûle au contact du feu, mais ni la vue ni la raison ne montrent que le feu est l'agent de la combustion. Ce que nous voyons, c'est que la combustion survient lors du contact. L'agent véritable, qui crée la combustion au moment voulu, demeure caché aux sens.
+
+Il en tire une conséquence de droit : rien n'empêche que la préparation soit présente et que la forme ne vienne pas, ou que la forme vienne par une autre voie. Ce n'est pas une affirmation sur ce qui arrive (Dieu ne rompt pas Son habitude sans raison), c'est une affirmation sur ce qui est possible.
+
+### Razi : tout possible attend encore son agent
+
+Fakhr al-Din al-Razi, dans al-Arba'in fi Usul al-Din (question sur l'attribution de tous les possibles à Dieu sans intermédiaire), donne à cette réponse sa forme générale. Il raisonne à partir de la contingence. Une chose dont toutes les conditions sont réunies reste, en elle-même, un possible : elle n'a pas acquis par ses conditions la capacité de se donner l'existence. Il lui faut encore un agent qui la fasse passer du possible au réel. Les conditions dessinent l'ordre dans lequel les choses arrivent, elles ne les font pas arriver. Le moment de chaque événement, la place de chaque condition dans la suite, relèvent de la même spécification (takhsis) par la volonté divine.
+
+### Une nuance chez Ghazali lui-même
+
+La dix-septième question contient deux réponses successives, et les commentateurs l'ont souvent remarqué. Dans la première, Ghazali nie toute efficace aux causes créées. Dans la seconde, il concède pour les besoins du débat que les choses aient des natures, et montre que même alors Dieu peut changer la disposition du réceptacle (rendre le corps insensible au feu, par exemple) sans contradiction. Cette seconde voie est plus proche de la position que Taftazani attribuera dans Sharh al-Maqasid aux maturidites et à certains ash'arites modérés : les causes ont un rôle réel dans l'ordre créé, mais un rôle accordé et révocable.
+
+### L'objection : alors on ne peut plus rien savoir
+
+Les philosophes objectent que si rien ne lie nécessairement la préparation à sa forme, on ne peut plus rien prévoir : un livre laissé dans la maison pourrait devenir un animal. Ghazali répond, dans la même question, que Dieu crée en nous la connaissance qu'Il ne fera pas ces possibles. L'ordre du monde est assuré par la constance de la volonté qui le soutient, non par une nécessité inscrite dans la matière.
 
 ## Kalam & Science
 
@@ -22,4 +40,4 @@ Le lien est indirect sur la conclusion que les philosophes en tiraient. Rien dan
 
 Au stade de deux cellules, le noyau de l'embryon s'assouplit pour quelques heures, et sans cet assouplissement le génome peine à s'éveiller. La biologie montre une préparation exacte, à l'heure exacte. Ghazali et Razi lui reconnaissaient ce rang de condition, en lui refusant seulement celui de cause qui oblige.
 
-*Sources citées : Miyamoto, K., Shimamoto, Y. et al., « Transient Nuclear Softening for Zygotic Gene Activation in Mice », Nature, 2026, DOI 10.1038/s41586-026-11240-w ; communiqué de l'Université de Kyushu relayé par Phys.org, 11 novembre 2026. Pour le kalam : Tahafut al-Falasifa d'Abu Hamid al-Ghazali (dix-septième question, sur la causalité, thèse de la préparation du réceptacle) ; al-Arba'in fi Usul al-Din de Fakhr al-Din al-Razi (question sur l'attribution de tous les possibles à Dieu).*
+*Sources citées : Miyamoto, K., Shimamoto, Y. et al., « Transient Nuclear Softening for Zygotic Gene Activation in Mice », Nature, 2026, DOI 10.1038/s41586-026-11240-w ; communiqué de l'Université de Kyushu relayé par Phys.org, 11 novembre 2026. Pour le kalam : Tahafut al-Falasifa d'Abu Hamid al-Ghazali (dix-septième question, sur la causalité, thèse de la préparation du réceptacle) ; al-Arba'in fi Usul al-Din de Fakhr al-Din al-Razi (question sur l'attribution de tous les possibles à Dieu) ; Sharh al-Maqasid de Sa'd al-Din al-Taftazani (discussion des causes et des natures).*
