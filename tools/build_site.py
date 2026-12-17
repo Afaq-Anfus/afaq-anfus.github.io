@@ -19,7 +19,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Adresse publique du site : seule ligne à changer si le site déménage (organisation, nom de domaine).
 BASE = "https://mehdi320.github.io/veille-kalam-science/"
 PATH = "/" + BASE.split("://", 1)[1].split("/", 1)[1]
-SITE = "Veille Kalam & Science"
+SITE = "Âfâq & Anfus"
+NAME_ABOUT = ["Pourquoi « Âfâq &amp; Anfus » ? Le nom vient de la sourate Fussilat : « Nous leur montrerons Nos signes dans les horizons et en eux‑mêmes, jusqu'à ce qu'il leur devienne évident que c'est la Vérité » (41:53).<span class='ayah' dir='rtl' lang='ar'>سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</span>Âfâq, ce sont les horizons ; anfus, les âmes.", "Les deux onglets du site suivent ce verset. Kalam &amp; Science lit les signes dans les horizons : le cosmos, le vivant et la matière, relus à la lumière du kalam ash'arite. Khawâtir lit les signes dans les âmes : la purification du cœur et le chemin vers Allah. Le but est le même des deux côtés, celui que donne le verset : que la Vérité devienne évidente."]
 TAGLINE = ("Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. "
            "À lire avec le premier café.")
 MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -266,7 +267,7 @@ def chrome(prefix, kh=False):
             '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" '
             'fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" '
             'fill="currentColor"/></svg></button></div></div>'
-            % (home, "Khawâtir" if kh else "Veille Kalam &amp; Science", "" if kh else " active", prefix,
+            % (home, "Âfâq &amp; Anfus", "" if kh else " active", prefix,
                " active" if kh else "", prefix, home))
 
 
@@ -346,17 +347,17 @@ def build_listing(rows, built, kh):
     if kh:
         url = BASE + "khawatir/index.html"
         title = "Khawâtir | %s" % SITE
-        desc = ("Khawâtir : les traités de tazkiya de l'auteur de Veille Kalam & Science, adossés au Coran, "
+        desc = ("Khawâtir : les traités de tazkiya de l'auteur d'Âfâq & Anfus, adossés au Coran, "
                 "à la Sunna et au soufisme orthodoxe ash'arite.")
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Khawâtir", "url": url,
               "inLanguage": "fr", "description": desc, "publisher": PUBLISHER}
         hero = ('<header class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>'
                 "<h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : purifier le cœur sur le chemin vers Allah.</p>"
                 '<a class="hero-link" href="../lecteur.html#/khawatir">Ouvrir le lecteur interactif &rarr;</a></div></header>')
-        about = "".join("<p>%s</p>" % p for p in KHAWATIR_ABOUT)
+        about = "".join("<p>%s</p>" % p for p in NAME_ABOUT + KHAWATIR_ABOUT)
         out = "khawatir/index.html"
     else:
-        url, title = BASE, "%s : science et théologie ash'arite" % SITE
+        url, title = BASE, "%s : kalam, science et tazkiya" % SITE
         desc = ("Un fait scientifique récent relu à la lumière du kalam ash'arite : causalité, contingence, "
                 "origine du monde. Physique, médecine, biologie, astronomie.")
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE,
@@ -364,7 +365,7 @@ def build_listing(rows, built, kh):
         hero = ('<header class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>'
                 "<h1>Veille Kalam &amp; Science</h1><p>%s</p>"
                 '<a class="hero-link" href="lecteur.html">Ouvrir le lecteur interactif &rarr;</a></div></header>' % esc(TAGLINE))
-        about = (
+        about = "".join("<p>%s</p>" % p for p in NAME_ABOUT) + (
             "<p>Chaque semaine, Veille Kalam &amp; Science retient un fait scientifique récent (physique, médecine, "
             "biologie ou astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique "
             "de l'islam sunnite. Chaque numéro expose d'abord le fait, sourcé avec précision, puis la doctrine "
