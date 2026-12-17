@@ -108,41 +108,68 @@ def parse_index():
 
 
 def render_article(md):
-    """Même rendu que renderArticle() de lecteur.html, avec un sommaire en ancres."""
+    """Même rendu que renderArticle() de lecteur.html : résumé, mots clés, sommaire en ancres."""
     blocks = [b.strip() for b in re.split(r"\n\s*\n", md.replace("\r\n", "\n")) if b.strip()]
-    out, subs, h2count = [], [], 0
+    out, toc, h2count = [], [], 0
+    state = {"pending": False}
+
+    def open_fact():
+        if state["pending"]:
+            state["pending"] = False
+            out.append("%%TOC%%")
+            out.append('<div class="section-eyebrow" id="sec0">Le fait</div>')
+            toc.append(["sec0", "Le fait", []])
+
+    nsub = 0
     for b in blocks:
+        front = b.startswith("**Résumé") or b.startswith("**Mots clés")
+        if not (b.startswith("# ") or b.startswith("## ")) and not front:
+            open_fact()
         if b.startswith("### "):
-            sid = "sub%d" % len(subs)
-            if not subs:
-                out.append("%%TOC%%")
-            subs.append((sid, b[4:]))
+            sid = "sub%d" % nsub
+            nsub += 1
+            if toc:
+                toc[-1][2].append((sid, b[4:]))
             out.append('<h3 id="%s">%s</h3>' % (sid, inline(b[4:])))
         elif b.startswith("## "):
             heading = b[3:]
             if h2count == 0:
-                out.append('<div class="section-eyebrow">Le fait</div>')
+                state["pending"] = True
             else:
+                open_fact()
+                hid = "sec%d" % h2count
                 c = heading.find(":")
                 if c > 0:
                     sub = heading[c + 1:].strip()
-                    out.append('<div class="section-eyebrow">%s</div>' % esc(heading[:c].strip()))
+                    out.append('<div class="section-eyebrow" id="%s">%s</div>' % (hid, esc(heading[:c].strip())))
                     out.append("<h2>%s</h2>" % inline(sub[:1].upper() + sub[1:]))
+                    toc.append([hid, heading[:c].strip(), []])
                 else:
-                    out.append('<h2 class="solo">%s</h2>' % inline(heading))
+                    out.append('<h2 class="solo" id="%s">%s</h2>' % (hid, inline(heading)))
+                    toc.append([hid, heading, []])
             h2count += 1
         elif b.startswith("# "):
             continue
+        elif b.startswith("**Résumé"):
+            out.append('<p class="abstract">%s</p>' % inline(b))
+        elif b.startswith("**Mots clés"):
+            out.append('<p class="keywords">%s</p>' % inline(b))
         elif b.startswith("*") and b.endswith("*"):
             out.append('<p class="sources">%s</p>' % inline(b[1:-1]))
         else:
             out.append("<p>%s</p>" % inline(b))
+    open_fact()
     body = "\n".join(out)
-    if subs:
-        toc = '<nav class="toc" aria-label="Sommaire"><div class="toc-title">Dans cette lecture</div><ol>'
-        toc += "".join('<li><a href="#%s">%s</a></li>' % (i, inline(t)) for i, t in subs)
-        body = body.replace("%%TOC%%", toc + "</ol></nav>", 1)
-    return body
+    nav = ""
+    if len(toc) > 1 or (toc and toc[0][2]):
+        nav = '<nav class="toc" aria-label="Sommaire"><div class="toc-title">Dans cette lecture</div><ol>'
+        for hid, title, subs in toc:
+            nav += '<li><a href="#%s">%s</a>' % (hid, inline(title))
+            if subs:
+                nav += "<ol>" + "".join('<li><a href="#%s">%s</a></li>' % (i, inline(t)) for i, t in subs) + "</ol>"
+            nav += "</li>"
+        nav += "</ol></nav>"
+    return body.replace("%%TOC%%", nav, 1)
 
 
 def plain(s):
@@ -152,6 +179,7 @@ def plain(s):
 def description(md):
     paras = [b.strip() for b in re.split(r"\n\s*\n", md) if b.strip() and not b.lstrip().startswith("#")]
     text = plain(paras[0]) if paras else TAGLINE
+    text = re.sub(r"^Résumé\.\s*", "", text)
     if len(text) <= 158:
         return text
     cut = text[:155].rsplit(" ", 1)[0].rstrip(",;:(")

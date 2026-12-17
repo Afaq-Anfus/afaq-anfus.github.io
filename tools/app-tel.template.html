@@ -311,6 +311,17 @@
   .article .toc li{ margin:3px 0; font-size:15px; }
   .article .toc a{ color:var(--ink); text-decoration:none; }
   .article .toc a:hover{ color:var(--accent); text-decoration:underline; }
+  .article .toc > ol > li{ font-weight:600; }
+  .article .toc ol ol{ padding-left:16px; margin:2px 0 6px; }
+  .article .toc ol ol li{ font-size:14px; font-weight:400; }
+  .article .section-eyebrow, .article h2{ scroll-margin-top:80px; }
+  .article p.abstract{
+    background:var(--surface); border:1px solid var(--border);
+    border-radius:10px; padding:16px 18px; font-size:15.5px; line-height:1.6;
+  }
+  .article p.keywords{
+    font-family:"Manrope",sans-serif; font-size:13px; color:var(--ink-dim); margin:-4px 0 24px;
+  }
   .article p{
     font-size:16.5px; color:var(--ink); margin:0 0 16px;
     overflow-wrap:break-word;
@@ -468,44 +479,71 @@
     var blocks = md.replace(/\r\n/g,"\n").split(/\n\s*\n/).map(function(b){ return b.trim(); }).filter(Boolean);
     var html = "";
     var h2count = 0;
-    var subs = [];
+    var factPending = false;
+    var toc = [];
+    function openFact(){
+      if (!factPending) return;
+      factPending = false;
+      html += "%%TOC%%" + '<div class="section-eyebrow" id="sec0">Le fait</div>';
+      toc.push({id:"sec0", title:"Le fait", subs:[]});
+    }
     blocks.forEach(function(b){
+      var front = b.indexOf("**Résumé") === 0 || b.indexOf("**Mots clés") === 0;
+      if (b.indexOf("# ") !== 0 && b.indexOf("## ") !== 0 && !front) openFact();
       if (b.indexOf("### ") === 0){
-        var sid = "sub" + subs.length;
-        if (subs.length === 0) html += "%%TOC%%";
-        subs.push({id:sid, title:b.slice(4)});
+        var sid = "sub" + toc.reduce(function(n, s){ return n + s.subs.length; }, 0);
+        if (toc.length) toc[toc.length-1].subs.push({id:sid, title:b.slice(4)});
         html += '<h3 id="' + sid + '">' + inlineFmt(b.slice(4)) + "</h3>";
       } else if (b.indexOf("## ") === 0){
         var heading = b.slice(3);
         if (h2count === 0){
-          html += '<div class="section-eyebrow">Le fait</div>';
+          factPending = true;
         } else {
+          openFact();
+          var hid = "sec" + h2count;
           var colon = heading.indexOf(":");
           if (colon > 0){
             var sub = heading.slice(colon + 1).trim();
-            html += '<div class="section-eyebrow">' + escapeHtml(heading.slice(0, colon).trim()) + "</div>";
+            html += '<div class="section-eyebrow" id="' + hid + '">' + escapeHtml(heading.slice(0, colon).trim()) + "</div>";
             html += "<h2>" + inlineFmt(sub.charAt(0).toUpperCase() + sub.slice(1)) + "</h2>";
+            toc.push({id:hid, title:heading.slice(0, colon).trim(), subs:[]});
           } else {
-            html += '<h2 class="solo">' + inlineFmt(heading) + "</h2>";
+            html += '<h2 class="solo" id="' + hid + '">' + inlineFmt(heading) + "</h2>";
+            toc.push({id:hid, title:heading, subs:[]});
           }
         }
         h2count++;
       } else if (b.indexOf("# ") === 0){
         /* generic numero title — superseded by the article title in the page header */
+      } else if (b.indexOf("**Résumé") === 0){
+        html += '<p class="abstract">' + inlineFmt(b) + "</p>";
+      } else if (b.indexOf("**Mots clés") === 0){
+        html += '<p class="keywords">' + inlineFmt(b) + "</p>";
       } else if (b.charAt(0) === "*" && b.charAt(b.length-1) === "*"){
         html += '<p class="sources">' + inlineFmt(b.slice(1,-1)) + "</p>";
       } else {
         html += "<p>" + inlineFmt(b) + "</p>";
       }
     });
-    if (subs.length){
-      var toc = '<nav class="toc"><div class="toc-title">Dans cette lecture</div><ol>';
-      subs.forEach(function(x){
-        toc += '<li><a href="#" onclick="document.getElementById(\'' + x.id + '\').scrollIntoView({behavior:\'smooth\',block:\'start\'});return false;">' + inlineFmt(x.title) + "</a></li>";
-      });
-      html = html.replace("%%TOC%%", toc + "</ol></nav>");
+    openFact();
+    function link(x){
+      return '<a href="#" onclick="document.getElementById(\'' + x.id + '\').scrollIntoView({behavior:\'smooth\',block:\'start\'});return false;">' + inlineFmt(x.title) + "</a>";
     }
-    return html;
+    var nav = "";
+    if (toc.length > 1 || (toc.length && toc[0].subs.length)){
+      nav = '<nav class="toc"><div class="toc-title">Dans cette lecture</div><ol>';
+      toc.forEach(function(s){
+        nav += "<li>" + link(s);
+        if (s.subs.length){
+          nav += "<ol>";
+          s.subs.forEach(function(x){ nav += "<li>" + link(x) + "</li>"; });
+          nav += "</ol>";
+        }
+        nav += "</li>";
+      });
+      nav += "</ol></nav>";
+    }
+    return html.replace("%%TOC%%", nav);
   }
 
   /* ---------- scroll -> coffee cup + progress bar ---------- */
