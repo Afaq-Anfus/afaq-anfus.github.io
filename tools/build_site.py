@@ -333,7 +333,7 @@ def build_listing(rows, built, kh):
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Khawâtir", "url": url,
               "inLanguage": "fr", "description": desc, "publisher": PUBLISHER}
         hero = ('<header class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>'
-                "<h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p>"
+                "<h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : purifier le cœur sur le chemin vers Allah.</p>"
                 '<a class="hero-link" href="../lecteur.html#/khawatir">Ouvrir le lecteur interactif &rarr;</a></div></header>')
         about = "".join("<p>%s</p>" % p for p in KHAWATIR_ABOUT)
         out = "khawatir/index.html"

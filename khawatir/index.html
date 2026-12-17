@@ -184,7 +184,8 @@
   .about-body .backlink{ margin-top:8px; }
 
   .filters{
-    display:flex; gap:8px; flex-wrap:wrap;
+    display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
     margin:26px 0 20px;
     font-family:"Manrope",sans-serif;
   }
@@ -195,6 +196,12 @@
     transition:background .18s ease, color .18s ease, border-color .18s ease, transform .1s ease;
   }
   a.chip{ text-decoration:none; display:inline-block; }
+  .filters::-webkit-scrollbar{ display:none; }
+  .filters .chip{ flex:0 0 auto; white-space:nowrap; }
+  @media (max-width:560px){
+    .filters{ gap:5px; }
+    .filters .chip{ font-size:11px; padding:6px 8px; letter-spacing:-.1px; }
+  }
   .chip:hover{ border-color:var(--accent); color:var(--accent); }
   .chip:active{ transform:scale(.95); }
   .chip[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
@@ -421,7 +428,7 @@
 </head>
 <body>
 <div class="chrome"><a class="brand" href="../khawatir/index.html"><span class="dot"></span><span id="brandText">Khawâtir</span></a><div class="chrome-right"><nav class="tabs" aria-label="Sections"><a class="aboutlink tab" href="../index.html">Kalam &amp; Science</a><a class="aboutlink tab active" href="../khawatir/index.html">Khawâtir</a></nav><a class="aboutlink" href="../khawatir/index.html#apropos">À propos</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
-<header class="hero"><div class="inner"><div class="eyebrow">Textes de l'auteur</div><h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p><a class="hero-link" href="../lecteur.html#/khawatir">Ouvrir le lecteur interactif &rarr;</a></div></header>
+<header class="hero"><div class="inner"><div class="eyebrow">Textes de l'auteur</div><h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : purifier le cœur sur le chemin vers Allah.</p><a class="hero-link" href="../lecteur.html#/khawatir">Ouvrir le lecteur interactif &rarr;</a></div></header>
 <section class="about-static" id="apropos"><p>Khawâtir est l'espace personnel de l'auteur du site, à côté de la revue Kalam &amp; Science. Le mot (خواطر) désigne, dans la langue des maîtres du chemin, les pensées qui traversent le cœur : Qushayri leur consacre un chapitre de sa Risala, où il distingue celles qui viennent d'Allah, de l'ange, de l'âme et du diable.</p><p>On y trouve des traités de tazkiya, la purification de l'âme, écrits par l'auteur et nés d'un cheminement personnel. Ils ne prétendent pas à l'autorité d'un savant : ce sont des réflexions ordonnées et sourcées, adossées au Coran, à la Sunna et aux maîtres du soufisme orthodoxe (Ghazali, al-Muhasibi, Qushayri, Ibn 'Ata'illah, Zarruq), dans le cadre de la doctrine ash'arite et du fiqh malikite.</p><p>La revue Kalam &amp; Science part d'un fait scientifique et le relit à la lumière du kalam. Les Khawâtir partent de l'âme et de son chemin vers Allah : se connaître devant Lui, mettre la science du cœur en pratique au quotidien par des exercices simples, et revenir quand on s'est perdu.</p><p>Chaque texte rassemble ses sources en fin de lecture et sépare ce qui vient de la tradition de ce qui relève de la proposition personnelle de l'auteur. Ce qui y est juste vient d'Allah ; ce qui y est erroné vient de l'auteur.</p></section>
 <main class="wrap"><nav class="filters" aria-label="Catégories"><a class="chip" href="#cat-tazkiya">Tazkiya</a></nav><h2 class="group-label" id="cat-tazkiya">Tazkiya</h2><div class="grid"><a class="card" href="2026-11-23-la-triade.html"><img class="cover" src="2026-11-23-la-triade.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><time datetime="2026-11-23">23 novembre 2026</time></div><h3>La Triade : se connaître devant Allah</h3></div></a></div></main>
 <footer class="static-foot">Veille Kalam &amp; Science · <a href="../index.html">Tous les numéros</a> · <a href="../lecteur.html">Lecteur interactif</a></footer>

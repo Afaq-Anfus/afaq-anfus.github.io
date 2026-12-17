@@ -184,7 +184,8 @@
   .about-body .backlink{ margin-top:8px; }
 
   .filters{
-    display:flex; gap:8px; flex-wrap:wrap;
+    display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
     margin:26px 0 20px;
     font-family:"Manrope",sans-serif;
   }
@@ -195,6 +196,12 @@
     transition:background .18s ease, color .18s ease, border-color .18s ease, transform .1s ease;
   }
   a.chip{ text-decoration:none; display:inline-block; }
+  .filters::-webkit-scrollbar{ display:none; }
+  .filters .chip{ flex:0 0 auto; white-space:nowrap; }
+  @media (max-width:560px){
+    .filters{ gap:5px; }
+    .filters .chip{ font-size:11px; padding:6px 8px; letter-spacing:-.1px; }
+  }
   .chip:hover{ border-color:var(--accent); color:var(--accent); }
   .chip:active{ transform:scale(.95); }
   .chip[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
