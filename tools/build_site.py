@@ -16,7 +16,9 @@ import re
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Adresse publique du site : seule ligne à changer si le site déménage (organisation, nom de domaine).
 BASE = "https://mehdi320.github.io/veille-kalam-science/"
+PATH = "/" + BASE.split("://", 1)[1].split("/", 1)[1]
 SITE = "Veille Kalam & Science"
 TAGLINE = ("Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. "
            "À lire avec le premier café.")
@@ -382,6 +384,13 @@ def build_listing(rows, built, kh):
     return out
 
 
+def sync_lecteur_canonical():
+    src = read("lecteur.html")
+    new = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', r"\g<1>%s\g<2>" % BASE, src, count=1)
+    if new != src:
+        write("lecteur.html", new)
+
+
 def build_extras(built):
     urls = [(BASE, TODAY, "weekly", "1.0")] + [(BASE + p, TODAY, "monthly", "0.8") for p, _, _ in built]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -394,11 +403,11 @@ def build_extras(built):
     write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: %ssitemap.xml\n" % BASE)
     write(".nojekyll", "")
     doc = "\n".join([
-        head("Page introuvable | %s" % SITE, "Cette page n'existe pas.", BASE + "404.html", prefix="/veille-kalam-science/")
+        head("Page introuvable | %s" % SITE, "Cette page n'existe pas.", BASE + "404.html", prefix=PATH)
         .replace('content="index, follow, max-image-preview:large"', 'content="noindex"'),
-        "<body>", chrome("/veille-kalam-science/"),
+        "<body>", chrome(PATH),
         '<main class="wrap"><div class="empty"><h1>Page introuvable</h1>'
-        '<p><a class="backlink" href="/veille-kalam-science/index.html">&larr; Tous les numéros</a></p></div></main>',
+        '<p><a class="backlink" href="%sindex.html">&larr; Tous les numéros</a></p></div></main>' % PATH,
         THEME_JS, "</body></html>", ""])
     write("404.html", doc)
 
@@ -419,4 +428,5 @@ if __name__ == "__main__":
     if kh:
         built.append((kh, "Khawâtir", False))
     build_extras(built)
+    sync_lecteur_canonical()
     print("OK : %d pages d'article, index.html, sitemap.xml, robots.txt, 404.html" % len(built))
