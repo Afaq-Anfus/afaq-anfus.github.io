@@ -108,6 +108,7 @@ def parse_index():
 
 
 KHAWATIR = "Khawâtir"
+KHAWATIR_ABOUT = ["Khawâtir est l'espace personnel de l'auteur du site, à côté de la revue Kalam &amp; Science. Le mot (خواطر) désigne, dans la langue des maîtres du chemin, les pensées qui traversent le cœur : Qushayri leur consacre un chapitre de sa Risala, où il distingue celles qui viennent d'Allah, de l'ange, de l'âme et du diable.", "On y trouve des traités de tazkiya, la purification de l'âme, écrits par l'auteur et nés d'un cheminement personnel. Ils ne prétendent pas à l'autorité d'un savant : ce sont des réflexions ordonnées et sourcées, adossées au Coran, à la Sunna et aux maîtres du soufisme orthodoxe (Ghazali, al-Muhasibi, Qushayri, Ibn 'Ata'illah, Zarruq), dans le cadre de la doctrine ash'arite et du fiqh malikite.", "La revue Kalam &amp; Science part d'un fait scientifique et le relit à la lumière du kalam. Les Khawâtir partent de l'âme et de son chemin vers Allah : se connaître devant Lui, mettre la science du cœur en pratique au quotidien par des exercices simples, et revenir quand on s'est perdu.", "Chaque texte rassemble ses sources en fin de lecture et sépare ce qui vient de la tradition de ce qui relève de la proposition personnelle de l'auteur. Ce qui y est juste vient d'Allah ; ce qui y est erroné vient de l'auteur."]
 KHAWATIR_INTRO = ("Les traités de tazkiya de l'auteur du site : des textes personnels, nés d'un cheminement propre, "
                   "adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.")
 FIG_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)$")
@@ -240,11 +241,12 @@ def head(title, desc, canonical, og_type="website", image=None, jsonld=None, pre
 
 def chrome(prefix):
     return ('<div class="chrome"><a class="brand" href="%sindex.html"><span class="dot"></span>Veille Kalam &amp; Science</a>'
-            '<div class="chrome-right"><a class="aboutlink" href="%slecteur.html">Lecteur</a>'
+            '<div class="chrome-right"><a class="aboutlink" href="%skhawatir/index.html">Khawâtir</a>'
+            '<a class="aboutlink" href="%slecteur.html">Lecteur</a>'
             '<button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">'
             '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" '
             'fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" '
-            'fill="currentColor"/></svg></button></div></div>' % (prefix, prefix))
+            'fill="currentColor"/></svg></button></div></div>' % (prefix, prefix, prefix))
 
 
 def foot(prefix):
@@ -287,7 +289,8 @@ def build_article(r):
     doc = "\n".join([
         head("%s | %s" % (title, SITE), desc, url, "article", img_url, ld, prefix),
         "<body>", chrome(prefix),
-        '<main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>',
+        ('<main class="reader"><a class="backlink" href="index.html">&larr; Khawâtir</a>' if r["cat"] == KHAWATIR
+         else '<main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>'),
         cover,
         '<article class="article"><h1>%s</h1>%s%s</article></main>' % (inline(title), meta, render_article(md)),
         foot(prefix), CUP_HTML, THEME_JS, "</body></html>", "",
@@ -296,9 +299,42 @@ def build_article(r):
     return page, title, has_cover
 
 
+def card(r, page, title, has_cover, prefix=""):
+    img = ('<img class="cover" src="%s" alt="" loading="lazy">'
+           % esc(prefix + page[:-5] + ".jpg")) if has_cover else ""
+    return ('<a class="card" href="%s">%s<div class="body"><div class="meta"><time datetime="%s">%s</time></div>'
+            '<h3>%s</h3></div></a>' % (esc(prefix + page), img, r["date"], date_fr(r["date"]), esc(title)))
+
+
+def build_khawatir(rows, built):
+    items = [(r, b) for r, b in zip(rows, built) if r["cat"] == KHAWATIR]
+    if not items:
+        return
+    url = BASE + "khawatir/index.html"
+    desc = ("Khawâtir : les traités de tazkiya de l'auteur de Veille Kalam & Science, adossés au Coran, "
+            "à la Sunna et au soufisme orthodoxe ash'arite.")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Khawâtir", "url": url,
+          "inLanguage": "fr", "description": desc, "publisher": PUBLISHER}
+    cards = "".join(card(r, os.path.basename(p), t, c) for r, (p, t, c) in items)
+    doc = "\n".join([
+        head("Khawâtir | %s" % SITE, desc, url, "website", None, ld, "../"),
+        "<body>", chrome("../"),
+        '<header class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>'
+        "<h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p>"
+        "</div></header>",
+        '<section class="about-static" style="margin-top:34px;max-width:680px">%s</section>' % "".join("<p>%s</p>" % p for p in KHAWATIR_ABOUT),
+        '<main class="wrap"><div class="grid">%s</div></main>' % cards,
+        foot("../"), THEME_JS, "</body></html>", "",
+    ])
+    write("khawatir/index.html", doc)
+    return "khawatir/index.html"
+
+
 def build_index(rows, built):
     by_cat = {}
     for r, (page, title, has_cover) in zip(rows, built):
+        if r["cat"] == KHAWATIR:
+            continue
         by_cat.setdefault(r["cat"], []).append((r, page, title, has_cover))
     order = [c for c in by_cat if c != KHAWATIR] + ([KHAWATIR] if KHAWATIR in by_cat else [])
     chips = "".join('<a class="chip" href="#cat-%s">%s</a>' % (esc(c.lower()), esc(c)) for c in order)
@@ -329,7 +365,7 @@ def build_index(rows, built):
         "avec ses preuves, ses débats internes et les objections des mu'tazilites et des philosophes.</p>"
         "<p>Le pont entre les deux distingue toujours un lien direct, où le fait illustre concrètement la thèse, "
         "d'un lien indirect, où il n'en est qu'un écho. Aucun lien n'est forcé.</p>"
-        "<p>À côté de la revue, la section <a href=\"#khawatir\">Khawâtir</a> rassemble les traités de tazkiya "
+        "<p>À côté de la revue, l'onglet <a href=\"khawatir/index.html\">Khawâtir</a> rassemble les traités de tazkiya "
         "de l'auteur : des textes personnels, présentés comme tels, avec leurs sources.</p>")
     doc = "\n".join([
         head("%s : science et théologie ash'arite" % SITE,
@@ -379,5 +415,8 @@ if __name__ == "__main__":
             break
     built = [build_article(r) for r in rows]
     build_index(rows, built)
+    kh = build_khawatir(rows, built)
+    if kh:
+        built.append((kh, "Khawâtir", False))
     build_extras(built)
     print("OK : %d pages d'article, index.html, sitemap.xml, robots.txt, 404.html" % len(built))

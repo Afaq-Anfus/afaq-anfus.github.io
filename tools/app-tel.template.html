@@ -347,6 +347,7 @@
   .article ul.gloss{ list-style:none; padding:0; margin:0 0 18px; columns:2 280px; column-gap:28px; }
   .article ul.gloss li{ break-inside:avoid; font-size:15px; margin:0 0 8px; color:var(--ink); }
   .part-label{ font-family:"Fraunces",serif; font-size:30px; margin:46px 0 4px; color:var(--ink); }
+  .kh-about{ margin-bottom:26px; }
   .part-intro{ font-size:15.5px; color:var(--ink-dim); margin:0 0 10px; max-width:680px; }
 
 
@@ -395,6 +396,7 @@
 <div class="chrome">
   <a class="brand" href="#/"><span class="dot"></span>Veille Kalam &amp; Science</a>
   <div class="chrome-right">
+    <a class="aboutlink" href="#/khawatir">Khawâtir</a>
     <a class="aboutlink" href="#/apropos">À propos</a>
     <button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
@@ -627,17 +629,22 @@
   }
 
   /* ---------- views ---------- */
-  function viewIndex(initialCat){
+  function viewIndex(initialCat, kh){
     cupwrap.hidden = true;
     progressbar.hidden = true;
     app.innerHTML =
+      (kh ? '<div class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>' +
+      "<h1>Khawâtir</h1>" +
+      "<p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p></div></div>" +
+      '<div class="wrap"><div class="about-body kh-about">' + "<p>Khawâtir est l'espace personnel de l'auteur du site, à côté de la revue Kalam &amp; Science. Le mot (خواطر) désigne, dans la langue des maîtres du chemin, les pensées qui traversent le cœur : Qushayri leur consacre un chapitre de sa Risala, où il distingue celles qui viennent d'Allah, de l'ange, de l'âme et du diable.</p>" + "<p>On y trouve des traités de tazkiya, la purification de l'âme, écrits par l'auteur et nés d'un cheminement personnel. Ils ne prétendent pas à l'autorité d'un savant : ce sont des réflexions ordonnées et sourcées, adossées au Coran, à la Sunna et aux maîtres du soufisme orthodoxe (Ghazali, al-Muhasibi, Qushayri, Ibn 'Ata'illah, Zarruq), dans le cadre de la doctrine ash'arite et du fiqh malikite.</p>" + "<p>La revue Kalam &amp; Science part d'un fait scientifique et le relit à la lumière du kalam. Les Khawâtir partent de l'âme et de son chemin vers Allah : se connaître devant Lui, mettre la science du cœur en pratique au quotidien par des exercices simples, et revenir quand on s'est perdu.</p>" + "<p>Chaque texte rassemble ses sources en fin de lecture et sépare ce qui vient de la tradition de ce qui relève de la proposition personnelle de l'auteur. Ce qui y est juste vient d'Allah ; ce qui y est erroné vient de l'auteur.</p>" + '</div><div id="filters" hidden></div><div id="list"></div></div>' :
       '<div class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p>" +
       '<a class="hero-link" href="#/apropos">Pourquoi ce site &rarr;</a></div></div>' +
-      '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>';
+      '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>');
 
     var rows = parseIndex(EMBEDDED_INDEX);
+    rows = rows.filter(function(r){ return (r.categoryLabel === "Khawâtir") === !!kh; });
     var list = document.getElementById("list");
     var filters = document.getElementById("filters");
     if (!rows.length){
@@ -664,8 +671,8 @@
       var parted = !activeCat && keys.length > 1 && byCat["Khawâtir"];
       keys.forEach(function(cat, ki){
         if (parted && ki === 0) out += '<h2 class="part-label">Kalam &amp; Science</h2>';
-        if (cat === "Khawâtir") out += '<h2 class="part-label">Khawâtir</h2><p class="part-intro">Les traités de tazkiya de l\'auteur du site : des textes personnels, nés d\'un cheminement propre, adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.</p>';
-        if (cat !== "Khawâtir" || !parted) out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
+        if (cat === "Khawâtir" && parted) out += '<h2 class="part-label">Khawâtir</h2><p class="part-intro">Les traités de tazkiya de l\'auteur du site : des textes personnels, nés d\'un cheminement propre, adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.</p>';
+        if (!kh && !(cat === "Khawâtir" && parted)) out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
         out += '<div class="grid">';
         byCat[cat].forEach(function(r){
           var delay = (idx++ * 45);
@@ -680,8 +687,8 @@
       list.innerHTML = out || '<div class="empty">Rien dans cette catégorie.</div>';
     }
     draw();
-    onIndex = true;
-    restoreIndexScroll();
+    onIndex = !kh;
+    if (!kh) restoreIndexScroll();
     filters.addEventListener("click", function(e){
       var btn = e.target.closest(".chip");
       if (!btn) return;
@@ -720,7 +727,8 @@
     var dm = path.match(/(\d{4}-\d{2}-\d{2})/);
     var dateLabel = dm ? dateFR(dm[1]) : "";
     var coverUri = EMBEDDED_COVERS[path];
-    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="#/">&larr; Tous les numéros</a>' +
+    var khp = path.indexOf("khawatir/") === 0;
+    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="' + (khp ? '#/khawatir">&larr; Khawâtir' : '#/">&larr; Tous les numéros') + '</a>' +
       (coverUri ? '<img class="cover-hero" src="' + coverUri + '" alt="">' : '') +
       '<div class="article" id="article"></div></div>';
     cupwrap.hidden = false;
@@ -755,6 +763,7 @@
     var mCat = hash.match(/^#\/cat\/(.+)$/);
     if (mRead){ viewReader(decodeURIComponent(mRead[1])); }
     else if (hash === "#/apropos"){ viewAbout(); }
+    else if (hash === "#/khawatir"){ viewIndex(null, true); }
     else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }
     if (!isIndex) window.scrollTo({top:0, behavior:"instant"});
