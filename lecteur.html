@@ -94,6 +94,13 @@
     text-decoration:none; transition:color .15s ease;
   }
   .aboutlink:hover{ color:var(--accent); }
+  .tabs{ display:flex; gap:14px; padding-right:14px; margin-right:0; border-right:1px solid var(--border); }
+  .aboutlink.tab.active{ color:var(--ink); box-shadow:inset 0 -2px 0 var(--accent); padding-bottom:3px; }
+  @media (max-width:560px){
+    .brand #brandText{ display:none; }
+    .tabs{ gap:10px; padding-right:10px; }
+    .chrome-right{ gap:10px; }
+  }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -399,10 +406,10 @@
 <body>
 
 <div class="chrome">
-  <a class="brand" href="#/"><span class="dot"></span>Veille Kalam &amp; Science</a>
+  <a class="brand" id="brand" href="#/"><span class="dot"></span><span id="brandText">Veille Kalam &amp; Science</span></a>
   <div class="chrome-right">
-    <a class="aboutlink" href="#/khawatir">Khawâtir</a>
-    <a class="aboutlink" href="#/apropos">À propos</a>
+    <nav class="tabs" aria-label="Sections"><a class="aboutlink tab" id="tabKs" href="#/">Kalam &amp; Science</a><a class="aboutlink tab" id="tabKh" href="#/khawatir">Khawâtir</a></nav>
+    <a class="aboutlink" id="aboutLink" href="#/apropos">À propos</a>
     <button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
 </div>
@@ -449,7 +456,7 @@
     try{ localStorage.setItem("vks-theme", next || ""); }catch(e){}
   });
 
-  var CATS = {astronomie:"Astronomie", medecine:"Médecine", biologie:"Biologie", physique:"Physique", divers:"Divers", khawatir:"Khawâtir"};
+  var CATS = {astronomie:"Astronomie", medecine:"Médecine", biologie:"Biologie", physique:"Physique", divers:"Divers", khawatir:"Tazkiya"};
   var MONTHS_FR = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
   var app = document.getElementById("app");
 
@@ -636,8 +643,9 @@
     app.innerHTML =
       (kh ? '<div class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>' +
       "<h1>Khawâtir</h1>" +
-      "<p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p></div></div>" +
-      '<div class="wrap"><div class="about-body kh-about">' + "<p>Khawâtir est l'espace personnel de l'auteur du site, à côté de la revue Kalam &amp; Science. Le mot (خواطر) désigne, dans la langue des maîtres du chemin, les pensées qui traversent le cœur : Qushayri leur consacre un chapitre de sa Risala, où il distingue celles qui viennent d'Allah, de l'ange, de l'âme et du diable.</p>" + "<p>On y trouve des traités de tazkiya, la purification de l'âme, écrits par l'auteur et nés d'un cheminement personnel. Ils ne prétendent pas à l'autorité d'un savant : ce sont des réflexions ordonnées et sourcées, adossées au Coran, à la Sunna et aux maîtres du soufisme orthodoxe (Ghazali, al-Muhasibi, Qushayri, Ibn 'Ata'illah, Zarruq), dans le cadre de la doctrine ash'arite et du fiqh malikite.</p>" + "<p>La revue Kalam &amp; Science part d'un fait scientifique et le relit à la lumière du kalam. Les Khawâtir partent de l'âme et de son chemin vers Allah : se connaître devant Lui, mettre la science du cœur en pratique au quotidien par des exercices simples, et revenir quand on s'est perdu.</p>" + "<p>Chaque texte rassemble ses sources en fin de lecture et sépare ce qui vient de la tradition de ce qui relève de la proposition personnelle de l'auteur. Ce qui y est juste vient d'Allah ; ce qui y est erroné vient de l'auteur.</p>" + '</div><div id="filters" hidden></div><div id="list"></div></div>' :
+      "<p>Les traités de tazkiya de l'auteur : se connaître devant Allah, et revenir à Lui.</p>" +
+      '<a class="hero-link" href="#/khawatir/apropos">Pourquoi Khawâtir &rarr;</a></div></div>' +
+      '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>' :
       '<div class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>' +
       "<h1>Veille Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p>" +
@@ -646,7 +654,7 @@
 
     fetch("INDEX.md", {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(md){
       var rows = parseIndex(md);
-      rows = rows.filter(function(r){ return (r.categoryLabel === "Khawâtir") === !!kh; });
+      rows = rows.filter(function(r){ return (r.path.indexOf("khawatir/") === 0) === !!kh; });
       var list = document.getElementById("list");
       var filters = document.getElementById("filters");
       if (!rows.length){
@@ -668,13 +676,8 @@
         });
         var out = "";
         var idx = 0;
-        var keys = Object.keys(byCat).filter(function(c){ return c !== "Khawâtir"; });
-        if (byCat["Khawâtir"]) keys.push("Khawâtir");
-        var parted = !activeCat && keys.length > 1 && byCat["Khawâtir"];
-        keys.forEach(function(cat, ki){
-          if (parted && ki === 0) out += '<h2 class="part-label">Kalam &amp; Science</h2>';
-          if (cat === "Khawâtir" && parted) out += '<h2 class="part-label">Khawâtir</h2><p class="part-intro">Les traités de tazkiya de l\'auteur du site : des textes personnels, nés d\'un cheminement propre, adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.</p>';
-          if (!kh && !(cat === "Khawâtir" && parted)) out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
+        Object.keys(byCat).forEach(function(cat){
+          out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
           out += '<div class="grid">';
           byCat[cat].forEach(function(r){
             var delay = (idx++ * 45);
@@ -696,13 +699,26 @@
         [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed","false"); });
         btn.setAttribute("aria-pressed","true");
         activeCat = btn.getAttribute("data-cat") || null;
-        try{ history.replaceState(null, "", activeCat ? "#/cat/" + encodeURIComponent(activeCat) : "#/"); }catch(e){}
+        try{ history.replaceState(null, "", (kh ? "#/khawatir" : "#") + (activeCat ? "/cat/" + encodeURIComponent(activeCat) : (kh ? "" : "/"))); }catch(e){}
         draw();
       });
     }).catch(function(){
       document.getElementById("list").innerHTML =
         '<div class="empty">Impossible de charger INDEX.md — verifie que la page est servie depuis le dossier veille-kalam-science (via un serveur local, pas en double-clic direct).</div>';
     });
+  }
+
+  function viewAboutKh(){
+    cupwrap.hidden = true;
+    progressbar.hidden = true;
+    app.innerHTML =
+      '<div class="hero"><div class="inner"><div class="eyebrow">Pourquoi Khawâtir</div>' +
+      "<h1>Khawâtir, les pensées du cœur</h1>" +
+      "<p>Des traités de tazkiya écrits par l'auteur, sourcés, à côté de la revue Kalam &amp; Science.</p></div></div>" +
+      '<div class="wrap"><div class="about-body">' + "<p>Khawâtir est l'espace personnel de l'auteur du site, à côté de la revue Kalam &amp; Science. Le mot (خواطر) désigne, dans la langue des maîtres du chemin, les pensées qui traversent le cœur : Qushayri leur consacre un chapitre de sa Risala, où il distingue celles qui viennent d'Allah, de l'ange, de l'âme et du diable.</p>" + "<p>On y trouve des traités de tazkiya, la purification de l'âme, écrits par l'auteur et nés d'un cheminement personnel. Ils ne prétendent pas à l'autorité d'un savant : ce sont des réflexions ordonnées et sourcées, adossées au Coran, à la Sunna et aux maîtres du soufisme orthodoxe (Ghazali, al-Muhasibi, Qushayri, Ibn 'Ata'illah, Zarruq), dans le cadre de la doctrine ash'arite et du fiqh malikite.</p>" + "<p>La revue Kalam &amp; Science part d'un fait scientifique et le relit à la lumière du kalam. Les Khawâtir partent de l'âme et de son chemin vers Allah : se connaître devant Lui, mettre la science du cœur en pratique au quotidien par des exercices simples, et revenir quand on s'est perdu.</p>" + "<p>Chaque texte rassemble ses sources en fin de lecture et sépare ce qui vient de la tradition de ce qui relève de la proposition personnelle de l'auteur. Ce qui y est juste vient d'Allah ; ce qui y est erroné vient de l'auteur.</p>" +
+      '<a class="backlink" href="#/khawatir">&larr; Tous les textes</a>' +
+      '</div></div>';
+    setupReveal(document.querySelector(".about-body"));
   }
 
   function viewAbout(){
@@ -732,7 +748,7 @@
     var dm = path.match(/(\d{4}-\d{2}-\d{2})/);
     var dateLabel = dm ? dateFR(dm[1]) : "";
     var khp = path.indexOf("khawatir/") === 0;
-    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="' + (khp ? '#/khawatir">&larr; Khawâtir' : '#/">&larr; Tous les numéros') + '</a>' +
+    app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="' + (khp ? '#/khawatir">&larr; Tous les textes' : '#/">&larr; Tous les numéros') + '</a>' +
       '<img class="cover-hero" src="' + escapeHtml(coverPath(path)) + '" alt="" onerror="this.style.display=\'none\'">' +
       '<div class="article" id="article"><p>Chargement…</p></div></div>';
     cupwrap.hidden = false;
@@ -760,8 +776,17 @@
   window.addEventListener("scroll", function(){ if (onIndex) indexScroll = window.scrollY; }, {passive:true});
   function restoreIndexScroll(){ window.scrollTo({top:indexScroll, behavior:"instant"}); }
 
+  function setSection(kh){
+    document.getElementById("brandText").innerHTML = kh ? "Khawâtir" : "Veille Kalam &amp; Science";
+    document.getElementById("brand").setAttribute("href", kh ? "#/khawatir" : "#/");
+    document.getElementById("aboutLink").setAttribute("href", kh ? "#/khawatir/apropos" : "#/apropos");
+    document.getElementById("tabKs").classList.toggle("active", !kh);
+    document.getElementById("tabKh").classList.toggle("active", kh);
+    document.title = kh ? "Khawâtir" : "Veille Kalam & Science";
+  }
   function route(){
     var hash = location.hash || "#/";
+    setSection(/^#\/khawatir/.test(hash) || /^#\/read\/khawatir/.test(hash));
     var isIndex = hash === "#/" || /^#\/cat\//.test(hash);
     onIndex = false;
     var mRead = hash.match(/^#\/read\/(.+)$/);
@@ -772,6 +797,8 @@
       if (/^[a-z]+\/[a-z0-9-]+\.md$/.test(rp)) viewReader(rp); else viewIndex();
     }
     else if (hash === "#/apropos"){ viewAbout(); }
+    else if (hash === "#/khawatir/apropos"){ viewAboutKh(); }
+    else if (/^#\/khawatir\/cat\//.test(hash)){ viewIndex(decodeURIComponent(hash.slice(15)), true); }
     else if (hash === "#/khawatir"){ viewIndex(null, true); }
     else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }

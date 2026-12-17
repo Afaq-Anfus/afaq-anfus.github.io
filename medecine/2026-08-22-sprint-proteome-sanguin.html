@@ -104,6 +104,13 @@
     text-decoration:none; transition:color .15s ease;
   }
   .aboutlink:hover{ color:var(--accent); }
+  .tabs{ display:flex; gap:14px; padding-right:14px; margin-right:0; border-right:1px solid var(--border); }
+  .aboutlink.tab.active{ color:var(--ink); box-shadow:inset 0 -2px 0 var(--accent); padding-bottom:3px; }
+  @media (max-width:560px){
+    .brand #brandText{ display:none; }
+    .tabs{ gap:10px; padding-right:10px; }
+    .chrome-right{ gap:10px; }
+  }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -408,12 +415,12 @@
   .static-foot{max-width:760px;margin:48px auto 64px;padding:0 20px;font-family:"Manrope",sans-serif;
     font-size:13px;color:var(--ink-dim);text-align:center}
   .static-foot a{color:var(--accent)}
-  .about-static{max-width:760px;margin:0 auto 8px;padding:0 20px}
+  .about-static{max-width:760px;margin:30px auto 8px;padding:0 20px}
   .about-static p{font-size:16px;color:var(--ink);margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span>Veille Kalam &amp; Science</a><div class="chrome-right"><a class="aboutlink" href="../khawatir/index.html">Khawâtir</a><a class="aboutlink" href="../lecteur.html">Lecteur</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
+<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span><span id="brandText">Veille Kalam &amp; Science</span></a><div class="chrome-right"><nav class="tabs" aria-label="Sections"><a class="aboutlink tab active" href="../index.html">Kalam &amp; Science</a><a class="aboutlink tab" href="../khawatir/index.html">Khawâtir</a></nav><a class="aboutlink" href="../index.html#apropos">À propos</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
 <main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>
 <img class="cover-hero" src="2026-08-22-sprint-proteome-sanguin.jpg" alt="Illustration du numéro : Trois minutes qui déplacent un quart du sang">
 <article class="article"><h1>Trois minutes qui déplacent un quart du sang</h1><div class="meta-row"><time datetime="2026-08-22">22 août 2026</time><span class="dot-sep">&middot;</span><span class="cat-badge">Médecine</span><span class="dot-sep">&middot;</span><span>16 min de lecture</span></div><p class="abstract"><strong>Résumé.</strong> Une équipe de la Rockefeller University (Olsen, Cohen et al., Cell Reports Medicine, 2026) compare six sprints de trente secondes et quatre-vingt-dix minutes d&#x27;effort modéré. Mesuré sur près de trois mille protéines sanguines, le sprint en modifie immédiatement près d&#x27;un quart, en partie par un relargage rapide de protéines de surface (ectodomain shedding), tandis que l&#x27;effort long n&#x27;en modifie qu&#x27;une fraction infime. La lecture kalamique expose le débat sur l&#x27;engendrement (tawallud) entre mu&#x27;tazilites et ash&#x27;arites, la réfutation de Baqillani, la capacité limitée à son lieu chez Ibn Furak, la position singulière de Nazzam, puis la manière dont Ghazali fonde la certitude des savoirs d&#x27;expérience (mujarrabat) sans nécessité causale, et le statut de la force physique dans le hadith et le fiqh malikite de la course. La discussion finale distingue la non-proportionnalité observée et l&#x27;absence de nécessité affirmée par le kalam.</p>

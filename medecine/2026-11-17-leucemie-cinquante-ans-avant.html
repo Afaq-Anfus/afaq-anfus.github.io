@@ -104,6 +104,13 @@
     text-decoration:none; transition:color .15s ease;
   }
   .aboutlink:hover{ color:var(--accent); }
+  .tabs{ display:flex; gap:14px; padding-right:14px; margin-right:0; border-right:1px solid var(--border); }
+  .aboutlink.tab.active{ color:var(--ink); box-shadow:inset 0 -2px 0 var(--accent); padding-bottom:3px; }
+  @media (max-width:560px){
+    .brand #brandText{ display:none; }
+    .tabs{ gap:10px; padding-right:10px; }
+    .chrome-right{ gap:10px; }
+  }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -408,12 +415,12 @@
   .static-foot{max-width:760px;margin:48px auto 64px;padding:0 20px;font-family:"Manrope",sans-serif;
     font-size:13px;color:var(--ink-dim);text-align:center}
   .static-foot a{color:var(--accent)}
-  .about-static{max-width:760px;margin:0 auto 8px;padding:0 20px}
+  .about-static{max-width:760px;margin:30px auto 8px;padding:0 20px}
   .about-static p{font-size:16px;color:var(--ink);margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span>Veille Kalam &amp; Science</a><div class="chrome-right"><a class="aboutlink" href="../khawatir/index.html">Khawâtir</a><a class="aboutlink" href="../lecteur.html">Lecteur</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
+<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span><span id="brandText">Veille Kalam &amp; Science</span></a><div class="chrome-right"><nav class="tabs" aria-label="Sections"><a class="aboutlink tab active" href="../index.html">Kalam &amp; Science</a><a class="aboutlink tab" href="../khawatir/index.html">Khawâtir</a></nav><a class="aboutlink" href="../index.html#apropos">À propos</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
 <main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>
 <img class="cover-hero" src="2026-11-17-leucemie-cinquante-ans-avant.jpg" alt="Illustration du numéro : Une maladie qui commence cinquante ans avant de se déclarer">
 <article class="article"><h1>Une maladie qui commence cinquante ans avant de se déclarer</h1><div class="meta-row"><time datetime="2026-11-17">17 novembre 2026</time><span class="dot-sep">&middot;</span><span class="cat-badge">Médecine</span><span class="dot-sep">&middot;</span><span>16 min de lecture</span></div><p class="abstract"><strong>Résumé.</strong> Une équipe de Cambridge et de l&#x27;University College de Londres (Watson, Blundell et al., Nature, 2026) reconstitue, à partir de prélèvements sanguins annuels conservés dans l&#x27;essai UKCTOCS, l&#x27;histoire des clones de cellules sanguines dans les années qui précèdent une leucémie aiguë myéloïde. Dans deux tiers des cas, la première mutation motrice est apparue avant vingt ans ; chaque mutation supplémentaire accélère la croissance du clone, et la domination d&#x27;un clone sur le sang n&#x27;est observée que chez les futures malades. La lecture kalamique expose la thèse de la latence (kumun) chez Nazzam et sa réfutation par Baghdadi, Shahrastani et Juwayni, la distinction entre détermination et mise à l&#x27;existence chez Taftazani, puis le verset « Il fait sortir le vivant du mort », et la définition malikite de la maladie redoutée (al-marad al-makhuf) qui fixe le moment où une maladie compte en droit. La discussion finale distingue le risque mesurable et la maladie elle-même.</p>

@@ -104,6 +104,13 @@
     text-decoration:none; transition:color .15s ease;
   }
   .aboutlink:hover{ color:var(--accent); }
+  .tabs{ display:flex; gap:14px; padding-right:14px; margin-right:0; border-right:1px solid var(--border); }
+  .aboutlink.tab.active{ color:var(--ink); box-shadow:inset 0 -2px 0 var(--accent); padding-bottom:3px; }
+  @media (max-width:560px){
+    .brand #brandText{ display:none; }
+    .tabs{ gap:10px; padding-right:10px; }
+    .chrome-right{ gap:10px; }
+  }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -408,12 +415,12 @@
   .static-foot{max-width:760px;margin:48px auto 64px;padding:0 20px;font-family:"Manrope",sans-serif;
     font-size:13px;color:var(--ink-dim);text-align:center}
   .static-foot a{color:var(--accent)}
-  .about-static{max-width:760px;margin:0 auto 8px;padding:0 20px}
+  .about-static{max-width:760px;margin:30px auto 8px;padding:0 20px}
   .about-static p{font-size:16px;color:var(--ink);margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span>Veille Kalam &amp; Science</a><div class="chrome-right"><a class="aboutlink" href="../khawatir/index.html">Khawâtir</a><a class="aboutlink" href="../lecteur.html">Lecteur</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
+<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span><span id="brandText">Veille Kalam &amp; Science</span></a><div class="chrome-right"><nav class="tabs" aria-label="Sections"><a class="aboutlink tab active" href="../index.html">Kalam &amp; Science</a><a class="aboutlink tab" href="../khawatir/index.html">Khawâtir</a></nav><a class="aboutlink" href="../index.html#apropos">À propos</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
 <main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>
 <img class="cover-hero" src="2026-09-29-bacterie-magnetique-longevite-ajal.jpg" alt="Illustration du numéro : Des vers qui vivent plus longtemps grâce à un grain d&#x27;aimant">
 <article class="article"><h1>Des vers qui vivent plus longtemps grâce à un grain d&#x27;aimant</h1><div class="meta-row"><time datetime="2026-09-29">29 septembre 2026</time><span class="dot-sep">&middot;</span><span class="cat-badge">Biologie</span><span class="dot-sep">&middot;</span><span>17 min de lecture</span></div><p class="abstract"><strong>Résumé.</strong> L&#x27;équipe de Xu An (Hefei Institutes of Physical Science) rapporte que des nématodes C. elegans nourris de la bactérie magnétotactique Magnetospirillum magneticum AMB-1 vivent en moyenne 43 % plus longtemps que des témoins, avec un meilleur état de santé, par la suppression de la ferroptose, une mort cellulaire liée au fer et à l&#x27;oxydation des lipides ; l&#x27;effet dépend de la capacité de la bactérie à fabriquer ses cristaux de magnétite. La lecture kalamique expose le débat sur le terme de la vie (ajal) entre mu&#x27;tazilites, ash&#x27;arites et maturidites, la formule « le tué meurt à son terme, et le terme est un », la difficulté du hadith sur la vie prolongée, puis met l&#x27;argument en forme et présente la position malikite sur le recours aux soins et son rapport à la confiance en Dieu. La discussion finale distingue la moyenne d&#x27;une population du terme d&#x27;un individu.</p>

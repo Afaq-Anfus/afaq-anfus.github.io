@@ -41,4 +41,4 @@ Un numéro par ligne, du plus récent au plus ancien.
 | 2026-08-24 | Physique | Un état de la matière qui n'existe que si on l'appelle par son nom | [lien](physique/2026-08-24-etat-cache-photoinduit.md) |
 | 2026-08-22 | Médecine | Trois minutes qui déplacent un quart du sang | [lien](medecine/2026-08-22-sprint-proteome-sanguin.md) |
 | 2026-08-21 | Biologie | La mémoire qui n'est pas dans l'ADN | [lien](biologie/2026-08-21-memoire-epigenetique.md) |
-| 2026-11-23 | Khawâtir | La Triade : se connaître devant Allah | [lien](khawatir/2026-11-23-la-triade.md) |
+| 2026-11-23 | Tazkiya | La Triade : se connaître devant Allah | [lien](khawatir/2026-11-23-la-triade.md) |

@@ -104,6 +104,13 @@
     text-decoration:none; transition:color .15s ease;
   }
   .aboutlink:hover{ color:var(--accent); }
+  .tabs{ display:flex; gap:14px; padding-right:14px; margin-right:0; border-right:1px solid var(--border); }
+  .aboutlink.tab.active{ color:var(--ink); box-shadow:inset 0 -2px 0 var(--accent); padding-bottom:3px; }
+  @media (max-width:560px){
+    .brand #brandText{ display:none; }
+    .tabs{ gap:10px; padding-right:10px; }
+    .chrome-right{ gap:10px; }
+  }
   .themebtn{
     border:1px solid var(--border); background:var(--surface);
     color:var(--ink-dim); width:32px; height:32px; border-radius:9px;
@@ -408,12 +415,12 @@
   .static-foot{max-width:760px;margin:48px auto 64px;padding:0 20px;font-family:"Manrope",sans-serif;
     font-size:13px;color:var(--ink-dim);text-align:center}
   .static-foot a{color:var(--accent)}
-  .about-static{max-width:760px;margin:0 auto 8px;padding:0 20px}
+  .about-static{max-width:760px;margin:30px auto 8px;padding:0 20px}
   .about-static p{font-size:16px;color:var(--ink);margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span>Veille Kalam &amp; Science</a><div class="chrome-right"><a class="aboutlink" href="../khawatir/index.html">Khawâtir</a><a class="aboutlink" href="../lecteur.html">Lecteur</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
+<div class="chrome"><a class="brand" href="../index.html"><span class="dot"></span><span id="brandText">Veille Kalam &amp; Science</span></a><div class="chrome-right"><nav class="tabs" aria-label="Sections"><a class="aboutlink tab active" href="../index.html">Kalam &amp; Science</a><a class="aboutlink tab" href="../khawatir/index.html">Khawâtir</a></nav><a class="aboutlink" href="../index.html#apropos">À propos</a><button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></div>
 <main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>
 <img class="cover-hero" src="2026-11-03-naine-blanche-double-anneau.jpg" alt="Illustration du numéro : Deux anneaux autour d&#x27;un soleil éteint">
 <article class="article"><h1>Deux anneaux autour d&#x27;un soleil éteint</h1><div class="meta-row"><time datetime="2026-11-03">3 novembre 2026</time><span class="dot-sep">&middot;</span><span class="cat-badge">Astronomie</span><span class="dot-sep">&middot;</span><span>17 min de lecture</span></div><p class="abstract"><strong>Résumé.</strong> Une équipe de Trieste et de Warwick découvre autour de la naine blanche WD J1328−1450 le premier disque de gaz double connu : deux anneaux concentriques séparés par un vide, de compositions différentes (l&#x27;un riche en magnésium, l&#x27;autre presque dépourvu), que les auteurs attribuent à deux corps planétaires rescapés qui broient chacun la poussière de leur anneau. C&#x27;est une image de ce que deviendra le système solaire après la mort du Soleil. La lecture kalamique expose la preuve de l&#x27;origination du monde (huduth al-&#x27;alam) dans la forme que lui donne Juwayni, met en évidence la thèse la plus disputée (l&#x27;impossibilité d&#x27;une série d&#x27;événements sans commencement), présente l&#x27;argument de Ghazali sur les révolutions des planètes et la réponse d&#x27;Ibn Sina, et situe la preuve par la contingence. La discussion finale distingue la fin d&#x27;un système stellaire du commencement du monde.</p>
