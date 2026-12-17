@@ -199,7 +199,7 @@
   }
   .grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    grid-template-columns:repeat(auto-fill, minmax(150px,1fr));
     gap:26px 20px;
     margin-bottom:10px;
   }
@@ -348,6 +348,22 @@
     overflow-wrap:break-word;
   }
   .article h1, .article h2, .article h3, .card h3, .hero h1{ overflow-wrap:break-word; }
+  /* ---------- KHAWATIR : figures, épigraphe, glossaire ---------- */
+  .article figure.fig{ margin:26px 0 28px; }
+  .article figure.fig img{ display:block; width:100%; height:auto; border-radius:10px;
+    border:1px solid var(--border); background:#fff; }
+  .article figure.fig.photo img{ background:none; }
+  .article figure.fig figcaption{ font-family:"Manrope",sans-serif; font-size:12.5px; color:var(--ink-dim);
+    margin-top:8px; text-align:center; }
+  .article blockquote.epigraph{ margin:6px 0 26px; padding:4px 0 4px 18px; border-left:3px solid var(--accent);
+    font-family:"Literata",serif; font-style:italic; font-size:17px; color:var(--ink); }
+  .article p.author-note{ font-family:"Manrope",sans-serif; font-size:13.5px; line-height:1.55; color:var(--ink-dim);
+    background:var(--surface-2); border-radius:10px; padding:12px 16px; margin:0 0 22px; }
+  .article ul.gloss{ list-style:none; padding:0; margin:0 0 18px; columns:2 280px; column-gap:28px; }
+  .article ul.gloss li{ break-inside:avoid; font-size:15px; margin:0 0 8px; color:var(--ink); }
+  .part-label{ font-family:"Fraunces",serif; font-size:30px; margin:46px 0 4px; color:var(--ink); }
+  .part-intro{ font-size:15.5px; color:var(--ink-dim); margin:0 0 10px; max-width:680px; }
+
 
   /* ---------- COFFEE CUP ---------- */
   .cupwrap{

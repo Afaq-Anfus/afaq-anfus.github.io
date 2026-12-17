@@ -107,8 +107,16 @@ def parse_index():
     return rows
 
 
+KHAWATIR = "Khawâtir"
+KHAWATIR_INTRO = ("Les traités de tazkiya de l'auteur du site : des textes personnels, nés d'un cheminement propre, "
+                  "adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.")
+FIG_RE = re.compile(r"^!\[([^\]]*)\]\(([^)]+)\)$")
+
+
 def render_article(md):
-    """Même rendu que renderArticle() de lecteur.html : résumé, mots clés, sommaire en ancres."""
+    """Même rendu que renderArticle() de lecteur.html : résumé, mots clés, sommaire en ancres,
+    plus figures, épigraphe et glossaire (section Khawâtir)."""
+    first_label = "" if re.search(r"^# Khawâtir", md, re.M) else "Le fait"
     blocks = [b.strip() for b in re.split(r"\n\s*\n", md.replace("\r\n", "\n")) if b.strip()]
     out, toc, h2count = [], [], 0
     state = {"pending": False}
@@ -117,12 +125,14 @@ def render_article(md):
         if state["pending"]:
             state["pending"] = False
             out.append("%%TOC%%")
-            out.append('<div class="section-eyebrow" id="sec0">Le fait</div>')
-            toc.append(["sec0", "Le fait", []])
+            if first_label:
+                out.append('<div class="section-eyebrow" id="sec0">%s</div>' % first_label)
+                toc.append(["sec0", first_label, []])
 
     nsub = 0
     for b in blocks:
-        front = b.startswith("**Résumé") or b.startswith("**Mots clés")
+        front = (b.startswith("**Résumé") or b.startswith("**Mots clés")
+                 or b.startswith("**Texte de l'auteur") or b.startswith("> "))
         if not (b.startswith("# ") or b.startswith("## ")) and not front:
             open_fact()
         if b.startswith("### "):
@@ -150,6 +160,17 @@ def render_article(md):
             h2count += 1
         elif b.startswith("# "):
             continue
+        elif b.startswith("**Texte de l'auteur"):
+            out.append('<p class="author-note">%s</p>' % inline(b))
+        elif b.startswith("> "):
+            out.append('<blockquote class="epigraph">%s</blockquote>' % inline(re.sub(r"(?m)^> ?", "", b)))
+        elif FIG_RE.match(b):
+            cap, src = FIG_RE.match(b).groups()
+            out.append('<figure class="fig%s"><img src="%s" alt="%s" loading="lazy">%s</figure>'
+                       % ("" if cap else " photo", esc(src), esc(cap),
+                          "<figcaption>%s</figcaption>" % inline(cap) if cap else ""))
+        elif all(l.startswith("- ") for l in b.split("\n")):
+            out.append('<ul class="gloss">%s</ul>' % "".join("<li>%s</li>" % inline(l[2:]) for l in b.split("\n")))
         elif b.startswith("**Résumé"):
             out.append('<p class="abstract">%s</p>' % inline(b))
         elif b.startswith("**Mots clés"):
@@ -177,7 +198,8 @@ def plain(s):
 
 
 def description(md):
-    paras = [b.strip() for b in re.split(r"\n\s*\n", md) if b.strip() and not b.lstrip().startswith("#")]
+    paras = [b.strip() for b in re.split(r"\n\s*\n", md)
+             if b.strip() and not b.lstrip().startswith(("#", "**Texte de l'auteur", "> ", "!["))]
     text = plain(paras[0]) if paras else TAGLINE
     text = re.sub(r"^Résumé\.\s*", "", text)
     if len(text) <= 158:
@@ -251,6 +273,9 @@ def build_article(r):
         "mainEntityOfPage": url, "author": PUBLISHER, "publisher": PUBLISHER,
         "keywords": ["kalam", "ash'arisme", "théologie islamique", r["cat"].lower(), "science et foi"],
     }
+    if r["cat"] == KHAWATIR:
+        ld["keywords"] = ["tazkiya", "soufisme", "Ghazali", "Ibn 'Ata'illah", "ash'arisme", "Khawâtir"]
+        ld["author"] = {"@type": "Person", "name": "L'auteur du site", "url": BASE}
     if img_url:
         ld["image"] = [img_url]
     prefix = "../"
@@ -275,17 +300,25 @@ def build_index(rows, built):
     by_cat = {}
     for r, (page, title, has_cover) in zip(rows, built):
         by_cat.setdefault(r["cat"], []).append((r, page, title, has_cover))
-    chips = "".join('<a class="chip" href="#cat-%s">%s</a>' % (esc(c.lower()), esc(c)) for c in by_cat)
+    order = [c for c in by_cat if c != KHAWATIR] + ([KHAWATIR] if KHAWATIR in by_cat else [])
+    chips = "".join('<a class="chip" href="#cat-%s">%s</a>' % (esc(c.lower()), esc(c)) for c in order)
     groups = []
-    for cat, items in by_cat.items():
+    parted = KHAWATIR in by_cat and len(order) > 1
+    for k, cat in enumerate(order):
+        items = by_cat[cat]
+        if parted and k == 0:
+            groups.append('<h2 class="part-label" id="kalam-science">Kalam &amp; Science</h2>')
+        if cat == KHAWATIR:
+            groups.append('<h2 class="part-label" id="khawatir"><span id="cat-%s"></span>Khawâtir</h2><p class="part-intro">%s</p>'
+                          % (esc(cat.lower()), esc(KHAWATIR_INTRO)))
         cards = []
         for r, page, title, has_cover in items:
             img = ('<img class="cover" src="%s" alt="" loading="lazy">'
                    % esc(page[:-5] + ".jpg")) if has_cover else ""
             cards.append('<a class="card" href="%s">%s<div class="body"><div class="meta"><time datetime="%s">%s</time></div>'
                          '<h3>%s</h3></div></a>' % (esc(page), img, r["date"], date_fr(r["date"]), esc(title)))
-        groups.append('<h2 class="group-label" id="cat-%s">%s</h2><div class="grid">%s</div>'
-                      % (esc(cat.lower()), esc(cat), "".join(cards)))
+        label = "" if cat == KHAWATIR else '<h2 class="group-label" id="cat-%s">%s</h2>' % (esc(cat.lower()), esc(cat))
+        groups.append('%s<div class="grid">%s</div>' % (label, "".join(cards)))
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE,
           "inLanguage": "fr", "description": TAGLINE, "publisher": PUBLISHER}
     about = (
@@ -295,7 +328,9 @@ def build_index(rows, built):
         "ash'arite pour elle-même (Ghazali, Juwayni, Baqillani, Razi, Taftazani, Sanusi, Bajuri et d'autres), "
         "avec ses preuves, ses débats internes et les objections des mu'tazilites et des philosophes.</p>"
         "<p>Le pont entre les deux distingue toujours un lien direct, où le fait illustre concrètement la thèse, "
-        "d'un lien indirect, où il n'en est qu'un écho. Aucun lien n'est forcé.</p>")
+        "d'un lien indirect, où il n'en est qu'un écho. Aucun lien n'est forcé.</p>"
+        "<p>À côté de la revue, la section <a href=\"#khawatir\">Khawâtir</a> rassemble les traités de tazkiya "
+        "de l'auteur : des textes personnels, présentés comme tels, avec leurs sources.</p>")
     doc = "\n".join([
         head("%s : science et théologie ash'arite" % SITE,
              "Un fait scientifique récent relu à la lumière du kalam ash'arite : causalité, contingence, "

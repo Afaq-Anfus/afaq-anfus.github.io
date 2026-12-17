@@ -184,7 +184,7 @@
   }
   .grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    grid-template-columns:repeat(auto-fill, minmax(150px,1fr));
     gap:26px 20px;
     margin-bottom:10px;
   }
@@ -333,6 +333,22 @@
     overflow-wrap:break-word;
   }
   .article h1, .article h2, .article h3, .card h3, .hero h1{ overflow-wrap:break-word; }
+  /* ---------- KHAWATIR : figures, épigraphe, glossaire ---------- */
+  .article figure.fig{ margin:26px 0 28px; }
+  .article figure.fig img{ display:block; width:100%; height:auto; border-radius:10px;
+    border:1px solid var(--border); background:#fff; }
+  .article figure.fig.photo img{ background:none; }
+  .article figure.fig figcaption{ font-family:"Manrope",sans-serif; font-size:12.5px; color:var(--ink-dim);
+    margin-top:8px; text-align:center; }
+  .article blockquote.epigraph{ margin:6px 0 26px; padding:4px 0 4px 18px; border-left:3px solid var(--accent);
+    font-family:"Literata",serif; font-style:italic; font-size:17px; color:var(--ink); }
+  .article p.author-note{ font-family:"Manrope",sans-serif; font-size:13.5px; line-height:1.55; color:var(--ink-dim);
+    background:var(--surface-2); border-radius:10px; padding:12px 16px; margin:0 0 22px; }
+  .article ul.gloss{ list-style:none; padding:0; margin:0 0 18px; columns:2 280px; column-gap:28px; }
+  .article ul.gloss li{ break-inside:avoid; font-size:15px; margin:0 0 8px; color:var(--ink); }
+  .part-label{ font-family:"Fraunces",serif; font-size:30px; margin:46px 0 4px; color:var(--ink); }
+  .part-intro{ font-size:15.5px; color:var(--ink-dim); margin:0 0 10px; max-width:680px; }
+
 
   /* ---------- COFFEE CUP ---------- */
   .cupwrap{
@@ -415,6 +431,7 @@
   var EMBEDDED_INDEX = __EMBEDDED_INDEX_JSON__;
   var EMBEDDED_ARTICLES = __EMBEDDED_ARTICLES_JSON__;
   var EMBEDDED_COVERS = __EMBEDDED_COVERS_JSON__;
+  var EMBEDDED_FIGS = __EMBEDDED_FIGS_JSON__;
   var GENERATED_AT = __GENERATED_AT_JSON__;
 
   /* ---------- theme ---------- */
@@ -432,7 +449,7 @@
     try{ localStorage.setItem("vks-theme", next || ""); }catch(e){}
   });
 
-  var CATS = {astronomie:"Astronomie", medecine:"Médecine", biologie:"Biologie", physique:"Physique", divers:"Divers"};
+  var CATS = {astronomie:"Astronomie", medecine:"Médecine", biologie:"Biologie", physique:"Physique", divers:"Divers", khawatir:"Khawâtir"};
   var MONTHS_FR = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
   var app = document.getElementById("app");
 
@@ -475,7 +492,10 @@
   }
 
   /* ---------- article .md -> HTML (title/meta handled separately) ---------- */
-  function renderArticle(md){
+  function figSrc(p){ return EMBEDDED_FIGS[p] || p; }
+  function renderArticle(md, base){
+    base = base || "";
+    var firstLabel = /^# Khawâtir/m.test(md) ? "" : "Le fait";
     var blocks = md.replace(/\r\n/g,"\n").split(/\n\s*\n/).map(function(b){ return b.trim(); }).filter(Boolean);
     var html = "";
     var h2count = 0;
@@ -484,11 +504,14 @@
     function openFact(){
       if (!factPending) return;
       factPending = false;
-      html += "%%TOC%%" + '<div class="section-eyebrow" id="sec0">Le fait</div>';
-      toc.push({id:"sec0", title:"Le fait", subs:[]});
+      html += "%%TOC%%";
+      if (!firstLabel) return;
+      html += '<div class="section-eyebrow" id="sec0">' + firstLabel + '</div>';
+      toc.push({id:"sec0", title:firstLabel, subs:[]});
     }
     blocks.forEach(function(b){
-      var front = b.indexOf("**Résumé") === 0 || b.indexOf("**Mots clés") === 0;
+      var front = b.indexOf("**Résumé") === 0 || b.indexOf("**Mots clés") === 0 ||
+        b.indexOf("**Texte de l'auteur") === 0 || b.indexOf("> ") === 0;
       if (b.indexOf("# ") !== 0 && b.indexOf("## ") !== 0 && !front) openFact();
       if (b.indexOf("### ") === 0){
         var sid = "sub" + toc.reduce(function(n, s){ return n + s.subs.length; }, 0);
@@ -515,6 +538,17 @@
         h2count++;
       } else if (b.indexOf("# ") === 0){
         /* generic numero title — superseded by the article title in the page header */
+      } else if (b.indexOf("**Texte de l'auteur") === 0){
+        html += '<p class="author-note">' + inlineFmt(b) + "</p>";
+      } else if (b.indexOf("> ") === 0){
+        html += '<blockquote class="epigraph">' + inlineFmt(b.replace(/^> ?/gm, "")) + "</blockquote>";
+      } else if (/^!\[[^\]]*\]\([^)]+\)$/.test(b)){
+        var fm = b.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+        var src = figSrc(base + fm[2]);
+        html += '<figure class="fig' + (fm[1] ? '' : ' photo') + '"><img src="' + escapeHtml(src) + '" alt="' + escapeHtml(fm[1]) + '" loading="lazy">' +
+          (fm[1] ? '<figcaption>' + inlineFmt(fm[1]) + '</figcaption>' : '') + '</figure>';
+      } else if (/^- /.test(b) && b.split("\n").every(function(l){ return /^- /.test(l); })){
+        html += '<ul class="gloss">' + b.split("\n").map(function(l){ return "<li>" + inlineFmt(l.slice(2)) + "</li>"; }).join("") + "</ul>";
       } else if (b.indexOf("**Résumé") === 0){
         html += '<p class="abstract">' + inlineFmt(b) + "</p>";
       } else if (b.indexOf("**Mots clés") === 0){
@@ -625,8 +659,13 @@
       });
       var out = "";
       var idx = 0;
-      Object.keys(byCat).forEach(function(cat){
-        out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
+      var keys = Object.keys(byCat).filter(function(c){ return c !== "Khawâtir"; });
+      if (byCat["Khawâtir"]) keys.push("Khawâtir");
+      var parted = !activeCat && keys.length > 1 && byCat["Khawâtir"];
+      keys.forEach(function(cat, ki){
+        if (parted && ki === 0) out += '<h2 class="part-label">Kalam &amp; Science</h2>';
+        if (cat === "Khawâtir") out += '<h2 class="part-label">Khawâtir</h2><p class="part-intro">Les traités de tazkiya de l\'auteur du site : des textes personnels, nés d\'un cheminement propre, adossés au Coran, à la Sunna et aux maîtres du soufisme orthodoxe, avec leurs sources en fin de lecture.</p>';
+        if (cat !== "Khawâtir" || !parted) out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
         out += '<div class="grid">';
         byCat[cat].forEach(function(r){
           var delay = (idx++ * 45);
@@ -699,7 +738,7 @@
       '<span class="dot-sep">&middot;</span><span class="cat-badge">' + escapeHtml(catLabel) + '</span>' +
       '<span class="dot-sep">&middot;</span><span>' + minutes + ' min de lecture</span></div>';
     var articleEl = document.getElementById("article");
-    articleEl.innerHTML = "<h1>" + inlineFmt(title) + "</h1>" + metaHtml + renderArticle(md);
+    articleEl.innerHTML = "<h1>" + inlineFmt(title) + "</h1>" + metaHtml + renderArticle(md, path.slice(0, path.lastIndexOf("/") + 1));
     setupReveal(articleEl);
     updateCup();
   }

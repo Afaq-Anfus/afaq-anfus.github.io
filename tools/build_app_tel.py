@@ -26,6 +26,7 @@ INDEX_MD = ROOT / "INDEX.md"
 TEMPLATE = ROOT / "tools" / "app-tel.template.html"
 OUTPUT = ROOT / "app-tel.html"
 
+FIG_RE = re.compile(r"^!\[[^\]]*\]\(([^)]+)\)\s*$", re.MULTILINE)
 LINK_RE = re.compile(r"^\|\s*\d{4}-\d{2}-\d{2}\s*\|[^|]+\|[^|]+\|\s*\[lien\]\(([^)]+)\)\s*\|", re.MULTILINE)
 
 
@@ -40,6 +41,7 @@ def main():
 
     articles = {}
     covers = {}
+    figs = {}
     missing = []
     missing_covers = []
     for rel_path in paths:
@@ -48,6 +50,13 @@ def main():
             missing.append(rel_path)
             continue
         articles[rel_path] = f.read_text(encoding="utf-8")
+
+        base = rel_path.rsplit("/", 1)[0] + "/" if "/" in rel_path else ""
+        for src in FIG_RE.findall(articles[rel_path]):
+            fig = ROOT / (base + src)
+            if fig.exists():
+                mime = "image/png" if fig.suffix.lower() == ".png" else "image/jpeg"
+                figs[base + src] = "data:%s;base64,%s" % (mime, base64.b64encode(fig.read_bytes()).decode("ascii"))
 
         cover_path = f.with_suffix(".jpg")
         if cover_path.exists():
@@ -67,10 +76,11 @@ def main():
         .replace("__EMBEDDED_INDEX_JSON__", json.dumps(index_md))
         .replace("__EMBEDDED_ARTICLES_JSON__", json.dumps(articles))
         .replace("__EMBEDDED_COVERS_JSON__", json.dumps(covers))
+        .replace("__EMBEDDED_FIGS_JSON__", json.dumps(figs))
         .replace("__GENERATED_AT_JSON__", json.dumps(datetime.now().isoformat(timespec="seconds")))
     )
     OUTPUT.write_text(output, encoding="utf-8")
-    print(f"OK — {OUTPUT} genere avec {len(articles)} article(s), {len(covers)} couverture(s).")
+    print(f"OK — {OUTPUT} genere avec {len(articles)} article(s), {len(covers)} couverture(s), {len(figs)} figure(s).")
     print("Transfere ce fichier unique sur le telephone (mail a toi-meme, cable, etc.) et ouvre-le directement.")
 
 
