@@ -98,10 +98,6 @@ La physiologie cherche une loi : une relation reproductible entre l'intensité, 
 
 Il ne permet pas de dire que l'étude confirme l'occasionalisme : la non-proportionnalité est banale en biologie (les seuils, les réponses en tout ou rien, les effets de saturation sont partout), et un philosophe qui croit aux causes efficientes l'expliquerait sans peine. Il ne permet pas de soutenir qu'aucun mécanisme ne sera trouvé ; il est probable qu'il le sera. Il ne permet pas non plus de tirer de l'étude une recommandation d'entraînement universelle, ni de faire du hadith du croyant fort une prescription de méthode sportive.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la non-proportionnalité observée n'est-elle pas nécessaire à l'argument de Baqillani, et que gagne-t-on à le reconnaître ? Deuxièmement : le « raisonnement caché » que Ghazali place sous les mujarrabat (si c'était fortuit, ce ne serait pas constant) présuppose-t-il une forme de causalité qu'il refuse par ailleurs ? Troisièmement : en quoi la doctrine de l'acquisition (kasb) éclaire-t-elle le hadith du croyant fort, placé par Muslim dans le livre du destin ?
-
 ## Synthèse
 
 Le corps répond à trois minutes d'intensité par un bouleversement que quatre vingt dix minutes de modération n'approchent pas, et les auteurs de l'étude admettent ne pas tenir le mécanisme causal exact. C'est un cas d'école pour la position ash'arite sur le tawallud : la régularité existe et se laisse mesurer, la nécessité causale qu'on voudrait y lire n'est pas démontrée, elle ne l'a jamais été, et son absence de démonstration n'est pas un défaut de la science mais l'écho d'un point que Baqillani posait par la seule raison il y a plus de mille ans.

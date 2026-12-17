@@ -88,10 +88,6 @@ La physiologie distingue la capacité maximale d'un tissu (combien de chaleur il
 
 Il ne permet pas de dire que la graisse brune « agit » au sens où le kalam parle des actes : elle ne veut ni ne choisit. Il ne permet pas de présenter l'étude comme un argument pour la thèse ash'arite de la capacité, qui porte sur la responsabilité des agents. Il ne permet pas, enfin, d'en tirer une recommandation médicale sur la mifépristone ou sur l'exposition au froid chez les personnes âgées, pour qui le froid reste un risque réel.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi le second argument ash'arite (si la capacité suffisait, l'acte se produirait) est-il indépendant de la non-persistance des accidents ? Est-il pour autant convaincant ? Deuxièmement : la position attribuée à Abu Hanifa (une capacité donnée avec l'acte mais apte aux deux contraires) est-elle cohérente ? Troisièmement : pourquoi l'obligation religieuse porte-t-elle sur la capacité au sens des moyens et non sur la puissance réelle, et que montre le récit de 'Amr ibn al-'As sur la manière dont la loi mesure ces moyens ?
-
 ## Synthèse
 
 Les vieilles souris n'ont pas perdu leur graisse chauffante, elles mettent plus de temps à l'allumer, et un frein levé suffit à en rendre une part. Le déclin ressemble moins à une réserve épuisée qu'à une capacité plus lente à se donner. Ash'ari et Taftazani distinguaient déjà les moyens qui demeurent et la puissance qui ne vient qu'avec l'acte.

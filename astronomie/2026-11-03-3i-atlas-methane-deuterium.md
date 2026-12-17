@@ -96,10 +96,6 @@ La chimie astrophysique transforme une valeur en récit : un rapport isotopique 
 
 Il ne permet pas de dire que l'étrangeté de la valeur mesurée la rend plus « divine » qu'une valeur ordinaire : la prémisse 1 vaut pour le caillou comme pour la comète, et Baghdadi y insistait. Il ne permet pas non plus d'attendre de la chimie qu'elle laisse un résidu inexplicable sur lequel la théologie viendrait se poser ; si la chimie des glaces parvient demain à reproduire la valeur, l'argument restera intact. Enfin, la provenance interstellaire de l'objet n'a pas de portée particulière : tous les mondes sont, pour le kalam, également créés.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 3 (une cause par nature a le même rapport à tous ses effets) est-elle vraie d'une cause physique comme la température d'un nuage ? Comment l'ash'arite la défend-il face à la physique moderne ? Deuxièmement : pourquoi les ash'arites refusent-ils que les actes divins soient motivés par des fins, et comment concilient-ils ce refus avec l'affirmation de la sagesse ? Troisièmement : la remarque selon laquelle « on ne veut pas ce qu'on ignore » établit-elle la science divine à partir de la volonté, ou présuppose-t-elle les deux ?
-
 ## Synthèse
 
 Une comète étrangère traverse notre ciel en emportant dans son méthane la mémoire chimique d'un froid que nous ne connaissons pas. La science remonte de la valeur mesurée aux conditions qui l'expliquent, et elle a raison de le faire. Le kalam pose seulement la question que ce chemin laisse ouverte à chaque étape, celle de savoir pourquoi les conditions elles-mêmes ont été celles-ci.

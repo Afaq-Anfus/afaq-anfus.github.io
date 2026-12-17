@@ -88,10 +88,6 @@ La physique dresse ici une carte : elle établit, avec des incertitudes qu'elle 
 
 Il ne permet pas de dire que la science a prouvé l'existence de Dieu : l'argument ash'arite n'est pas une preuve d'existence, et l'étude de Trachenko n'en revendique aucune. Il ne permet pas non plus de fonder la foi sur l'état actuel d'une recherche : si demain une théorie montrait que les constantes ne pouvaient avoir d'autres valeurs, la lecture kalamique ne s'effondrerait pas, elle se déplacerait vers la théorie elle-même, qui serait un possible spécifié. Enfin, il faut se garder de présenter l'objection du multivers comme une réponse athée définitive ou comme une échappatoire absurde : c'est une hypothèse physique, à évaluer selon ses propres critères, et que la réponse de Razi sur le cadre du tri concerne directement.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi l'argument par la maîtrise de l'ouvrage est-il chez les ash'arites une preuve des attributs plutôt que de l'existence, et que gagnent-ils à cette prudence ? Deuxièmement : la réponse de Razi aux partisans du hasard s'applique-t-elle à l'hypothèse du multivers ? Sur quelle prémisse précise ? Troisièmement : l'ash'arite a-t-il besoin que la fenêtre de viscosité soit étroite pour que son argument tienne, ou une fenêtre large suffirait-elle ?
-
 ## Synthèse
 
 Une fenêtre de quelques pour cent sépare un univers où le sang coule d'un univers où rien ne vivrait. La physique décrit cette fenêtre sans avoir besoin d'en expliquer l'origine ; l'argument par la maîtrise de l'ouvrage, que pose al-Ash'ari et que développe Razi sous le nom de mesure, propose d'y lire, en plus du mécanisme, une mesure voulue plutôt qu'un hasard parmi d'autres également possibles.

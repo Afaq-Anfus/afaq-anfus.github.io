@@ -88,10 +88,6 @@ La biologie de l'évolution parle de compromis (trade-off) : un trait qui améli
 
 Il ne permet pas de présenter la souffrance des personnes atteintes de stress post-traumatique comme le prix acceptable d'un mécanisme utile : ni la biologie ni le kalam ne l'autorisent, et la tradition demande au contraire de soigner l'excès. Il ne permet pas de dire que la biologie a réfuté la thèse mu'tazilite : celle-ci était théologique, et sa réfutation l'est aussi. Il ne permet pas, enfin, de transposer directement le résultat chez l'humain.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la prémisse 2 suffit-elle contre la thèse de Bagdad mais non contre celle de Bassora ? Deuxièmement : la distinction de Ghazali entre la juste mesure et l'excès de la crainte suppose-t-elle une norme naturelle, et comment s'accorde-t-elle avec la thèse ash'arite qui refuse que la raison fixe le bien ? Troisièmement : le principe du détecteur de fumée raisonne en termes de coût moyen ; quelle place la tradition laisse-t-elle à celui pour qui ce coût moyen est une souffrance réelle ?
-
 ## Synthèse
 
 Le cerveau de la souris apprend à confondre un peu le danger et la sécurité, parce qu'une alarme trop lente coûte plus cher qu'une alarme injustifiée. Le kalam avait refusé de mesurer l'ordre du monde à l'optimal de chaque cas. Une partie de la physiologie de la peur semble construite sur ce même refus.

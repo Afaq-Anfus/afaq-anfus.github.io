@@ -92,10 +92,6 @@ La biologie du développement décrit des horloges : des oscillations de gènes 
 
 Il ne permet pas de dire que l'ARN d'activateur est la volonté divine à l'œuvre, ni qu'il en est une image privilégiée : pour le kalam, tout événement est également spécifié, et l'ARN n'est pas plus « voulu » que le gène qu'il règle. Il ne permet pas de soutenir que la biologie a prouvé la thèse ash'arite du temps relationnel : la biologie emploie le temps de l'horloge du laboratoire, et sa méthode est neutre à l'égard du débat entre temps absolu et temps relationnel. Il ne permet pas, enfin, d'étendre à l'humain un résultat obtenu chez la drosophile.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi Juwayni exclut-il que la science puisse fixer le moment d'un événement, et comment cette exclusion s'accorde-t-elle avec l'éternité de la science divine ? Deuxièmement : la doctrine du renouvellement des accidents est-elle nécessaire à la thèse de la spécification du moment, ou peut-on tenir l'une sans l'autre ? Troisièmement : la définition du qadar donnée par Taftazani inclut le temps et le lieu ; qu'est-ce que cela change à la manière de comprendre le terme (ajal) dans le Coran ?
-
 ## Synthèse
 
 Privé d'un ARN que l'on croyait accessoire, un gène s'allume encore, mais à contretemps, et le corps de l'embryon s'en ressent. La biologie découvre que l'heure d'un événement relève d'une commande à part. Le kalam faisait du temps une relation entre événements et de l'heure de chaque chose une spécification de plus.

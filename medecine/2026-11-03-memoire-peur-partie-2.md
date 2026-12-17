@@ -92,10 +92,6 @@ Les neurosciences disent que la mémoire est reconstruite : à chaque rappel, et
 
 Il ne permet pas de dire que les neurosciences confirment la non-persistance des accidents : elles décrivent un changement de substrat, non une recréation à chaque instant. Il ne permet pas de faire de la vulnérabilité mise en évidence chez les jumeaux une prédestination au stress post-traumatique : il s'agit d'une corrélation de population. Il ne permet pas, enfin, de proposer la doctrine du kalam ou le régime du mustankih comme traitement : celui qui souffre relève des soins, que la tradition elle-même recommande.
 
-### Questions pour l'étude
-
-Premièrement : la conclusion 2 est-elle une promesse ou une possibilité ? Quelle différence cela fait-il pour celui qui souffre, et quel est le fondement de l'espoir dans la tradition ? Deuxièmement : si l'oubli est créé, en quoi l'homme est-il responsable de ce qu'il oublie, et comment le hadith qui lève la responsabilité de l'oubli s'articule-t-il avec la doctrine de l'acquisition ? Troisièmement : pourquoi le fiqh malikite interdit-il au mustankih de suivre ses doutes, alors qu'il oblige le douteur ordinaire à reprendre son acte ?
-
 ## Synthèse
 
 La mémoire de la peur se refait sans cesse et se déforme en se refaisant, et le terrain sur lequel elle se forme existait souvent avant le choc. Le kalam décrivait déjà un souvenir qui ne dure que par sa recréation. Cette lecture n'enlève rien à la souffrance de ceux qui revivent leur traumatisme, elle rappelle seulement que la répétition n'est pas une fatalité inscrite dans la chose.

@@ -90,10 +90,6 @@ La neurobiologie montre comment une préférence se forme : un signal post-inges
 
 Il ne permet pas de dire que la neurobiologie a tranché le débat entre ash'arites et mu'tazilites : elle n'en touche qu'une prémisse commune. Il ne permet pas de faire des préférences alimentaires un critère du licite et de l'illicite, ce que l'école malikite refuse justement. Il ne permet pas, enfin, d'étendre aux humains, ou aux médicaments de type GLP-1, des conclusions établies chez la souris.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la prémisse 2 n'est-elle qu'un argument de vraisemblance, et quel argument les ash'arites tiennent-ils pour décisif ? Deuxièmement : la distinction d'Iji entre les trois sens du bon permet-elle de comprendre pourquoi les écoles divergent sur les tayyibat ? Troisièmement : le hadith selon lequel le Prophète ne critiquait jamais un aliment est-il une règle de convenance ou l'expression d'une thèse sur la nature de l'agrément ?
-
 ## Synthèse
 
 Le goût du café ne se trouve pas dans le café, il se forme dans un circuit qui relie l'estomac au cerveau. La science décrit comment une saveur devient aimée. Iji et Juwayni avaient déjà rangé l'agréable parmi les relations et non parmi les qualités des choses, et c'est à partir de là qu'ils posaient la question, plus difficile, du bien.

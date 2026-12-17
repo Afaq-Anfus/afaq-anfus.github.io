@@ -90,10 +90,6 @@ Toute l'astronomie du chronométrage repose sur un présupposé : l'astre émet 
 
 Il ne permet pas de dire que l'astronomie prouve la doctrine de l'habitude : elle prouverait tout aussi bien, aux yeux d'un aristotélicien, l'existence de natures stables. Il ne permet pas non plus de présenter le silence de l'astre comme un « miracle » ou une rupture, ni d'imaginer que la science attende un écart inexpliqué pour y loger la volonté divine. Enfin, la régularité de la naine blanche n'est pas une preuve de la sagesse divine plus forte que la régularité du lever du soleil : elle est seulement plus difficile à observer.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 de l'argument (on ne reconnaît une rupture que si l'on connaît l'habitude avec certitude) implique-t-elle que l'homme qui ignore une loi physique ne peut pas reconnaître un miracle ? Comment la tradition répond-elle ? Deuxièmement : pourquoi la classification de Bajuri place-t-elle l'istidraj et l'ihana parmi les faits extraordinaires, et que montre-t-elle de la valeur probante d'un prodige isolé ? Troisièmement : la théorie avicennienne de l'âme prophétique est-elle compatible avec l'ash'arisme si l'on retire la nécessité de la nature ?
-
 ## Synthèse
 
 Une étoile morte bat toutes les huit minutes, et cette régularité suffit à peser une étoile qu'on ne voit pas. La physique s'appuie sur la constance pour lire l'invisible dans ses écarts. Baqillani avait fait de cette constance le sol du savoir ordinaire, en lui refusant seulement le titre de nécessité.

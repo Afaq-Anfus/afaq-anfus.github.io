@@ -96,10 +96,6 @@ La biologie du vieillissement cherche des causes : des voies moléculaires dont 
 
 Il ne permet pas de dire que la doctrine du terme rend la recherche sur le vieillissement vaine ou suspecte : elle la situe, elle ne l'interdit pas, et la tradition malikite encourage le soin. Il ne permet pas non plus d'inverser l'argument et de voir dans l'allongement de la vie moyenne une réfutation du terme : l'allongement porte sur une population, le terme sur un individu. Enfin, il serait abusif d'invoquer ce résultat sur des vers pour promettre quoi que ce soit aux hommes ; la prudence des auteurs est aussi celle de la science honnête.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la réponse de Taftazani à al-Ka'bi exige-t-elle de distinguer ce qui existe dans le meurtrier et ce qui existe dans le tué ? Deuxièmement : la parole de 'Umar (« nous fuyons le décret de Dieu vers le décret de Dieu ») résout-elle la tension entre l'usage des causes et la fixité du terme ? Montrez comment elle s'articule à la conclusion 2. Troisièmement : dans le classement de Ghazali, où placer un traitement dont l'efficacité n'est établie que sur des animaux de laboratoire ?
-
 ## Synthèse
 
 Une bactérie qui porte en elle une boussole de fer allonge de près de moitié la vie moyenne d'un ver, et c'est la boussole elle même qui compte. La biologie mesure cet allongement entre deux groupes ; le kalam parle d'un terme qui, pour chaque créature, est un et connu, et range la bactérie parmi les moyens qui l'accompagnent plutôt que parmi ceux qui le déplacent.

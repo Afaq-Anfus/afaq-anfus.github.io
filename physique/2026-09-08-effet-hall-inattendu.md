@@ -88,10 +88,6 @@ La physique moderne possède un outil qui rejoint de façon frappante la démarc
 
 Il ne permet pas de dire que la physique se trompait pendant un siècle : elle décrivait correctement le régime des matériaux symétriques. Il ne permet pas non plus de transformer chaque découverte inattendue en argument théologique ; une théorie qui prévoit le nouvel effet (comme c'était le cas ici, la prédiction théorique ayant précédé l'expérience) montre au contraire que la physique sait elle-même distinguer ses lois de leurs conditions d'application. Enfin, il ne faut pas lire la tripartition comme un scepticisme : la nécessité d'habitude n'est pas une incertitude, c'est une certitude d'un autre ordre.
 
-### Questions pour l'étude
-
-Premièrement : quelle différence y a-t-il entre la nécessité par autre chose (wajib bi-l-ghayr) de Razi et la nécessité d'habitude (wujub 'adi) de Sanusi ? Les deux s'appliquent-elles aux lois physiques ? Deuxièmement : Ghazali tient les mujarrabat pour certaines ; comment cette certitude se concilie-t-elle avec la possibilité du miracle ? Troisièmement : une loi de conservation, comme celle de l'énergie, est-elle pour le kalam plus nécessaire qu'une règle de symétrie cristalline ?
-
 ## Synthèse
 
 Un effet qu'on croyait borné à une seule géométrie retrouve, sous une symétrie différente, une existence que rien n'annonçait ni n'excluait par la seule logique. Wajib, mumkin, mustahil : la distinction que Baqillani plaçait en ouverture de son Tamhid reste la meilleure boussole pour ne jamais confondre une régularité, si robuste soit-elle depuis un siècle, avec une nécessité que la raison seule aurait démontrée.

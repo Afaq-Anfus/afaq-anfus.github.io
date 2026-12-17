@@ -92,10 +92,6 @@ La médecine moderne a renoncé, pour la plupart des maladies communes, au langa
 
 Il ne permet pas de dire que la protection par FN1 est une rupture de l'habitude : c'est une régularité de plus, qui sera sans doute elle-même expliquée par d'autres. Il ne permet pas de soutenir que la médecine a abandonné la causalité : elle cherche toujours des mécanismes, et l'étude en est un exemple. Il ne permet pas, enfin, de tirer de l'étude un conseil aux porteurs d'APOE ε4, ni une conclusion sur le dépistage génétique, question qui mériterait un examen propre, médical et juridique.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi le cas de FN1 illustre-t-il la conclusion 1 sans établir la conclusion 2, et quel argument faut-il ajouter pour passer de l'une à l'autre ? Deuxièmement : la grille d'Amidi (cause, condition, empêchement) a été forgée pour le droit ; son application à la biologie est-elle légitime, ou change-t-elle le sens des termes ? Troisièmement : la formule « on guérit avec la permission de Dieu » est-elle compatible avec la thèse des maturidites, qui accordent aux causes un rôle réel ?
-
 ## Synthèse
 
 Un gène redouté peut voyager toute une vie dans un génome sans produire ce qu'on attendait de lui, parce qu'une autre lettre, ailleurs, le retient. La médecine nomme cela protection, le kalam l'aurait nommé empêchement. Les deux langages s'accordent pour refuser à la cause créée le pouvoir de garantir seule son effet.

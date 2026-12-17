@@ -98,10 +98,6 @@ La physique et le kalam posent ici des questions de même forme et de niveau dif
 
 Il ne permet pas de dire que la superposition prouve l'existence de Dieu, ni que l'échec d'un modèle d'effondrement « laisse la place » à une intervention divine : ce serait faire de Dieu une cause parmi les causes, en concurrence avec la gravité, ce que la doctrine refuse expressément. Il ne permet pas non plus d'assimiler la volonté divine à un effondrement de la fonction d'onde : la volonté spécifie aussi les états dont la physique dit qu'ils évoluent de manière déterministe. Enfin, il ne faut pas lire le hasard quantique comme un tarajjuh : l'aléatoire de la physique est une imprévisibilité pour nous, non une absence de spécificateur.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 de la preuve de la volonté est-elle une évidence rationnelle ou une généralisation de l'expérience ? Que répondraient Sanusi et un empiriste ? Deuxièmement : pourquoi la distinction entre tarajjuh et tarjih est-elle indispensable pour que la preuve de la volonté ne se retourne pas contre la volonté elle-même ? Troisièmement : l'interprétation d'Everett, où toutes les branches existent, supprime-t-elle la question du mukhassis, ou la déplace-t-elle vers le choix de la fonction d'onde initiale ?
-
 ## Synthèse
 
 Un détecteur enfoui sous une montagne a attendu deux mois une lumière que la gravité aurait dû émettre, et cette lumière n'est pas venue. La physique en conclut qu'une explication de moins tient pour le passage du multiple possible à l'unique réel ; le kalam rappelle que toute explication de ce genre, quand bien même elle tiendrait, resterait elle même un possible qui attend d'être spécifié.

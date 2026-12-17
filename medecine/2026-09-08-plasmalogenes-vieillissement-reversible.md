@@ -90,10 +90,6 @@ La biologie du vieillissement distingue des dommages difficilement réparables (
 
 Il ne permet pas de dire que l'expérience confirme la non-persistance des accidents : un état qui dure et un état recréé à l'identique ne se distinguent par aucune mesure. Il ne permet pas de présenter la vieillesse comme « réversible » en général, ni chez l'humain, ni même chez la souris au-delà des signes mesurés. Il ne permet pas, enfin, de recommander une supplémentation : la littérature humaine est trop mince.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la conclusion 2 peut-elle être obtenue sans la thèse de la non-persistance des accidents, et que perd-on à s'en passer ? Deuxièmement : la preuve qui fait de la durée un accident de l'accident est-elle convaincante ? Quelle objection Razi ou Taftazani pourraient-ils lui opposer ? Troisièmement : en quoi la demande de protection contre l'âge le plus vil éclaire-t-elle le rapport entre le décret et la recherche des causes ?
-
 ## Synthèse
 
 Une seule molécule relevée suffit à faire reculer, presque en même temps, la mémoire qui s'effaçait, l'inflammation qui montait et le pelage qui grisonnait : la vieillesse de ces souris n'était donc pas gravée dans une substance qui s'use, mais reconduite d'instant en instant selon un régime que l'expérience a su déplacer. La structure de ce résultat rejoint celle de la doctrine ash'arite, formulée dès le dixième siècle, selon laquelle aucun accident ne subsiste par lui-même deux instants : une rencontre de structure, non une confirmation.

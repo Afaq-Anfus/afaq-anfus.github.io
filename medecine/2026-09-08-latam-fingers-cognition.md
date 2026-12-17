@@ -92,10 +92,6 @@ La science peut expliquer pourquoi une combinaison de facteurs agit mieux que ch
 
 Il ne permet pas de dire que l'essai a montré que le tout est plus que la somme de ses parties : son plan ne le permet pas. Il ne permet pas de présenter le gain cognitif comme un effet sans explication naturelle, ni d'y voir une intervention particulière. Il ne permet pas, enfin, d'utiliser l'analogie avec la riyada de Ghazali pour recommander une pratique religieuse comme intervention médicale, ou une intervention médicale comme pratique spirituelle : les deux ont leurs fins propres.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi l'argument de l'ensemble est-il indépendant de la question de savoir si les effets d'une combinaison sont additifs ou synergiques ? Deuxièmement : l'objection tirée de la théorie des ensembles infinis contre la preuve par l'application touche-t-elle aussi l'argument d'Iji et Jurjani ? Troisièmement : en quoi la thèse de Ghazali sur le changement du caractère par l'exercice suppose-t-elle la doctrine de l'habitude ('ada) ?
-
 ## Synthèse
 
 Quatre gestes ordinaires, réunis, produisent un gain qu'aucun d'eux ne produit seul : la science en cherche le mécanisme, sans avoir besoin d'y voir davantage qu'un phénomène immanent. Le kalam ash'arite, avec Juwayni et Baghdadi, rappelle seulement qu'une addition de causes insuffisantes reste, comme structure, elle-même contingente, et que la convergence n'est jamais son propre fondement.

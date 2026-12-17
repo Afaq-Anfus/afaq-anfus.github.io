@@ -92,10 +92,6 @@ La physique décrit la propagation par des équations qui relient l'état d'une 
 
 Il ne permet pas de dire que l'astrophysique valide la thèse du non-transfert des accidents : une propagation continue décrite par un champ s'accorde aussi bien avec l'ontologie aristotélicienne qu'avec celle des ash'arites. Il ne permet pas non plus de traiter le délai de 296 jours comme un indice de l'action divine plus que l'instantanéité d'un autre phénomène. Enfin, il faut se garder d'une confusion : quand les astronomes reconnaissent que l'association entre les deux sursauts reste une inférence, ils pratiquent la prudence méthodologique de toute science, non le doute ash'arite sur l'efficace des causes.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 de l'argument (un accident en transit serait un instant sans substrat) suppose-t-elle un temps discontinu ? Que deviendrait l'argument dans un temps continu ? Deuxièmement : en quoi la doctrine mu'tazilite de l'i'timad est-elle plus proche de la physique moderne que la doctrine ash'arite, et en quoi cette proximité ne tranche-t-elle pas le débat théologique ? Troisièmement : quelle différence y a-t-il entre l'inférence des astronomes (deux sursauts sont liés) et l'inférence que Ghazali refuse (la cause produit l'effet) ?
-
 ## Synthèse
 
 Un sursaut qui met dix mois à répondre à lui-même, à travers un trajet que seule la physique du plasma explique : la doctrine ash'arite de l'iqtiran ne réclame rien de plus, et rien de moins, que cette absence de nécessité logique entre ce qui précède et ce qui suit. Elle laisse à la physique la description entière du comment, et retient seulement qu'aucune régularité, même vieille de vingt ans d'observation, ne se convertit d'elle-même en connexion nécessaire.

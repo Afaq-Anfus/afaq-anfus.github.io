@@ -94,10 +94,6 @@ La biologie évolutive reconstitue une histoire : elle établit des liens de par
 
 Il ne permet pas de dire que la théorie de l'endosymbiose ou de la syntrophie est contraire à la foi : le kalam n'a pas de position propre sur les mécanismes par lesquels les cellules eucaryotes sont apparues, et la question de l'origine de l'homme, qui engage d'autres textes et d'autres débats, ne se règle pas par analogie avec celle des cellules. Il ne permet pas non plus de présenter le caractère improbable de l'eucaryogenèse (un événement unique, semble-t-il, dans l'histoire de la vie) comme une preuve de spécification plus forte que les autres : la prémisse 1 vaut pour chaque maillon, probable ou non. Enfin, l'argument par l'ensemble ne démontre que l'existence d'un Être nécessaire ; ses autres attributs (volonté, science, unicité) exigent d'autres preuves.
 
-### Questions pour l'étude
-
-Premièrement : dans l'argument mis en forme, pourquoi la cause de l'ensemble ne peut-elle être l'un de ses maillons ? Reconstruisez l'absurdité. Deuxièmement : qu'est-ce que les ash'arites gagnent, et qu'est-ce qu'ils risquent, à adopter un argument d'Ibn Sina qui ne présuppose pas le commencement du monde ? Troisièmement : la réponse à Hume (l'ensemble n'est pas une simple somme) vous paraît-elle décisive ? Sur quel principe repose-t-elle ?
-
 ## Synthèse
 
 Un microbe minuscule, relié à son partenaire par un tube plus fin qu'un cheveu, pourrait tenir le rôle du premier maillon d'une chaîne qui mène jusqu'à toute vie complexe : la biologie en retrace le mécanisme sans avoir besoin d'y voir davantage. Sanusi et Ibn Furak rappellent seulement qu'aucune chaîne de causes contingentes, fût-elle longue de milliards d'années, ne devient nécessaire par sa seule longueur.

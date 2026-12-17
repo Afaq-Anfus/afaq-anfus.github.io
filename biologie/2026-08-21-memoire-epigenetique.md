@@ -92,10 +92,6 @@ La biologie critique le déterminisme génétique de l'intérieur : elle montre 
 
 Il ne permet pas de dire que la biologie moderne a découvert ce que disait le hadith des chameaux : le hadith parle d'un trait qui réapparaît par l'ascendance, ce qui relève plutôt de la génétique classique (caractères récessifs) que de l'épigénétique. Il ne permet pas non plus d'utiliser l'instabilité des effets épigénétiques comme un argument contre la régularité de la nature : ces effets ont leurs propres régularités, que la science commence à décrire. Enfin, il serait abusif de tirer de ce résultat sur les rotifères des conclusions sur la responsabilité des mères humaines ; la science elle-même s'en garde.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la thèse ash'arite sur les causes est-elle une conclusion théologique et non une hypothèse empirique, et qu'est-ce que cela implique pour son rapport à la science ? Deuxièmement : la règle « l'enfant appartient au lit conjugal » serait-elle affectée par les tests génétiques modernes de paternité ? Quelle est la position de l'école malikite, et sur quels principes repose-t-elle ? Troisièmement : en quoi la distinction entre constance de la coutume et uniformité des phénomènes protège-t-elle contre l'argument du « Dieu des lacunes » ?
-
 ## Synthèse
 
 La science décrit ici une régularité (al 'ada) instable et non nécessaire là où on attendait un déterminisme rigide. Le kalam ash'arite n'a pas besoin de ce résultat pour tenir sa position sur la causalité, mais le résultat illustre concrètement pourquoi le matérialisme scientiste, qui confond la constance observée avec une nécessité logique, va plus loin que ce que l'expérience elle même autorise à conclure.

@@ -88,10 +88,6 @@ Le mot « détermination » a un sens technique en biologie du développement : 
 
 Il ne permet pas de lire les cartes de lignage comme une confirmation du hadith des étapes, ni de chercher dans l'embryon de souris de 13,5 jours l'équivalent d'une 'alaqa ou d'une mudgha : les deux discours n'ont ni le même objet ni la même visée. Il ne permet pas non plus de déduire de l'équivalence des deux premières cellules une thèse sur le moment où l'embryon humain reçoit l'esprit, question qui relève des textes et du fiqh. Enfin, il serait faux de présenter le caractère progressif de la détermination cellulaire comme une « liberté » de la cellule : l'indétermination initiale est une ouverture des possibles, non un choix.
 
-### Questions pour l'étude
-
-Premièrement : en quoi l'écriture du destin par l'ange, dans le hadith d'Ibn Mas'ud, se distingue-t-elle du décret éternel, et pourquoi les ash'arites tiennent-ils à cette distinction ? Deuxièmement : la position malikite sur l'embryon avant quarante jours repose-t-elle sur le hadith des étapes, ou sur un autre principe ? Que dit-elle de la valeur de ce qui n'est pas encore formé ? Troisièmement : la distinction entre détermination biologique et spécification permet-elle de répondre à quelqu'un qui dirait que la science a « remplacé » la volonté divine par les signaux de position ?
-
 ## Synthèse
 
 Il aura fallu enregistrer un million de divisions pour voir que les deux premières cellules d'une souris ne se partagent pas l'organisme d'avance. Le kalam tenait déjà que ce qui est en soi équivalent ne se départage pas tout seul. La science décrit de mieux en mieux les instruments du départage, sans jamais rencontrer en eux le point où le choix cesserait d'être requis.

@@ -88,10 +88,6 @@ La relativité générale fournit une loi : la manière dont le spin d'un trou n
 
 Il ne permet pas de dire que la relativité générale confirme le kalam : la mécanique céleste de Ptolémée, qui faisait tourner les sphères d'Ibn Rushd, s'y prêtait autant que celle d'Einstein. Il ne permet pas non plus de dire que l'entraînement des référentiels est plus « théologique » que la chute d'une pierre : toute trajectoire est empruntée, celle de S301 le rend seulement plus visible. Enfin, il serait faux d'imaginer qu'une mesure future du spin, quelle qu'en soit la valeur, puisse confirmer ou infirmer quoi que ce soit dans la doctrine.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 1 de l'argument (un corps a le même rapport à toutes les directions) est-elle compatible avec la notion moderne d'inertie, selon laquelle un corps garde de lui-même sa vitesse et sa direction ? Que répondrait un ash'arite, à l'aide de la doctrine de l'accident qui ne dure pas ? Deuxièmement : la réponse d'Ibn Rushd (une sagesse que nous ignorons) est-elle une objection à l'argument, ou une autre manière d'en accepter la conclusion ? Troisièmement : pourquoi la négation de la direction pour Dieu découle-t-elle logiquement de l'argument de la spécification ?
-
 ## Synthèse
 
 Une étoile qui trahit, dans chaque détail de sa course, le spin d'un trou noir qu'elle ne touche pas : c'est un cas d'école pour l'ikhtisas que Baghdadi et Taftazani plaçaient au fondement de leur lecture des corps et des astres. La relativité générale décrit fidèlement le mécanisme par lequel cette trace se transmet, elle ne dispense de rien demander sur ce qui spécifie, en dernier ressort, le spin lui même.

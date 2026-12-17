@@ -96,10 +96,6 @@ La physique décrit ici une suite d'états et les lois qui les relient : une imp
 
 Il ne permet pas de dire que l'état caché prouve la volonté divine plus qu'un état ordinaire : un glaçon qui fond n'est pas moins spécifié qu'un MOF qui bascule. Le caractère « caché » de l'état, c'est-à-dire son inaccessibilité par voie thermique, n'ajoute rien à l'argument ; il le rend seulement plus visible. Il ne faut pas non plus faire de la lumière l'image de l'action divine, comme si Dieu intervenait au moment de l'impulsion et non au moment de la fonte : la spécification est la même partout. Enfin, l'expression « appeler par son nom » du titre est une image ; elle ne prétend pas que le langage ou l'observation crée l'état.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 de l'argument (une cause par nature ne peut produire une détermination plutôt que sa semblable) suppose que les déterminations sont réellement équivalentes. Comment un ash'arite répond-il à un physicien qui dirait que chaque détermination du monde a sa raison dans une loi ? Deuxièmement : la critique d'Ibn Rushd sur les deux dattes porte-t-elle contre la volonté divine, ou seulement contre l'exemple humain ? Troisièmement : pourquoi les ash'arites tiennent-ils tant à ce que le non-existant ne soit rien, et que perdraient-ils à accepter la thèse mu'tazilite ?
-
 ## Synthèse
 
 Un matériau n'accède à son état caché que si quelque chose d'extérieur vient trancher entre les configurations qui lui sont également possibles, et ce quelque chose emprunte lui-même un chemin qui ne se justifie pas de l'intérieur. C'est un cas d'école, à l'échelle femtoseconde, de ce que Baqillani posait par la raison seule il y a plus de mille ans : le possible ne se spécifie jamais lui-même. La physique décrit fidèlement le mécanisme horizontal, elle ne dispense de rien demander à la question verticale.

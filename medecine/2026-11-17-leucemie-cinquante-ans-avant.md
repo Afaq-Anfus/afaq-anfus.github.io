@@ -92,10 +92,6 @@ La médecine moderne est de plus en plus capable de mesurer des risques bien ava
 
 Il ne permet pas de dire que la biologie a réfuté la thèse de la latence : elle la rend seulement inutile. Il ne permet pas de dire que les mutations surviennent sans cause : la biologie leur connaît des causes (erreurs de réplication, vieillissement, expositions), que le kalam range parmi les antécédents habituels. Il ne permet pas, enfin, d'en tirer une conclusion pratique sur le dépistage, qui exige une évaluation médicale propre.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi la biologie ne réfute-t-elle pas la thèse de Nazzam, et quel argument faut-il pour la rejeter ? Deuxièmement : la distinction de Taftazani entre détermination éternelle et mise à l'existence permet-elle de comprendre en quoi un pronostic médical n'est pas une connaissance du décret ? Troisièmement : pourquoi la définition malikite de la maladie redoutée s'appuie-t-elle sur le jugement des médecins, et que dit-elle du rapport entre le droit et la science de son temps ?
-
 ## Synthèse
 
 Une mutation acquise dans l'adolescence peut ouvrir, un demi-siècle plus tard, la voie à une leucémie, sans jamais l'avoir contenue. La science décrit une suite d'événements nouveaux là où l'on imaginait une maladie cachée. Nazzam voyait dans le monde un dévoilement, Baghdadi y voyait une création continuée, et la description que donne cette étude s'accorde mieux avec celle du second, sans rien démontrer à son sujet.

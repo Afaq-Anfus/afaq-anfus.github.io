@@ -90,10 +90,6 @@ La thermodynamique de l'information est une théorie de la connaissance des syst
 
 Il ne permet pas de dire que la physique prouve l'existence d'une science divine. La conclusion du kalam, si toute science matérielle est bornée, alors la science qui embrasse tout n'est pas matérielle, est conditionnelle : elle ne prouve pas qu'une telle science existe, ce que le kalam établit par l'argument de l'ouvrage. Il ne permet pas non plus d'assimiler l'âme humaine à un agent thermodynamique ; la question du lien entre la science-accident et le corps qui la porte reste, dans le kalam lui-même, plus complexe que le modèle de l'agent d'Innsbruck. Enfin, il ne faut pas tirer du résultat une morale facile sur les vertus de l'oubli : le résultat porte sur une efficacité énergétique, non sur la valeur d'une connaissance.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi les ash'arites refusent-ils de dire que la science divine est une science « infinie » au sens d'une quantité très grande, et quel risque une telle formulation ferait-elle courir ? Deuxièmement : la réponse par le rattachement à la treizième question du Tahafut suffit-elle à répondre à Ibn Sina, ou déplace-t-elle seulement la difficulté ? Troisièmement : dans la division de Baqillani, où ranger la connaissance qu'un agent tire de ses propres actions ?
-
 ## Synthèse
 
 Un agent physique optimal n'est pas celui qui retient tout, mais celui qui sait quoi laisser tomber. Cette limite, démontrée par les lois de la thermodynamique, rejoint une borne que Baghdadi et Ibn Furak permettent de poser par la seule raison pour toute connaissance créée. Elle ne prouve pas l'attribut divin, mais elle dessine avec plus de netteté ce qu'il n'est pas.

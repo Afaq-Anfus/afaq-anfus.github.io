@@ -90,10 +90,6 @@ La science et le kalam ont chacun une théorie de la confirmation, et elles se r
 
 Il ne permet pas d'assimiler une analyse statistique à un témoignage : les données d'un radiotélescope ne mentent ni ne se trompent au sens où un témoin le fait, elles sont bruitées. Il ne permet pas non plus de transposer à la science la certitude « nécessaire » du tawatur : la science garde toujours ses résultats ouverts à la révision. Enfin, il ne faudrait pas inverser le rapport et juger la transmission religieuse selon les critères de la reproductibilité expérimentale : les savants du hadith ont élaboré pour elle une critique des chaînes et des transmetteurs d'une rigueur propre, adaptée à son objet.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 fait appel à l'habitude. En quoi cela rapproche-t-il la certitude du tawatur de celle des prémisses d'expérience, et pourquoi les ash'arites la tiennent-ils malgré tout pour nécessaire ? Deuxièmement : l'image de M87 relève-t-elle, selon les catégories du kalam, d'un tawatur verbal, d'un tawatur de sens, ou d'aucun des deux ? Justifiez par la condition du premier maillon. Troisièmement : la position de Ghazali (le nombre n'est pas fixé) est-elle une faiblesse ou une force de la doctrine ?
-
 ## Synthèse
 
 Une image célèbre a été refaite par une autre route, et elle est revenue la même. Le kalam savait déjà que la certitude naît de voies indépendantes qui convergent, et il savait aussi compter les sources plutôt que les voix. La confirmation de M87 est solide pour la première raison, et encore incomplète pour la seconde.

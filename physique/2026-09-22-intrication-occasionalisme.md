@@ -100,10 +100,6 @@ La physique et le kalam ne disent pas la même chose du même objet, et c'est ce
 
 Il ne permet pas de dire que la mécanique quantique confirme l'ash'arisme : la mécanique classique, déterministe, était tout aussi compatible avec lui, puisque la thèse ne porte pas sur le contenu des lois mais sur leur statut. Il ne permet pas non plus de dire que les autres processus physiques, ceux où l'on parle d'interaction locale, réfutent la doctrine : l'efficace de la force électromagnétique n'est pas plus observée que celle du feu. Enfin, il serait erroné de tirer du caractère aléatoire de chaque mesure un argument pour ou contre la volonté divine : pour le kalam, un événement « aléatoire » au sens physique est un événement dont la spécification n'est pas prévisible par nous, non un événement sans spécificateur.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 de l'argument (l'efficace n'est pas perçue) est-elle affaiblie ou renforcée lorsque la physique décrit une interaction par un champ ? Deuxièmement : comment la seconde voie de Ghazali se distingue-t-elle de la position maturidite, et sur quel point Bajuri les séparerait-il ? Troisièmement : en quoi la distinction entre corrélation et transmission, dans l'expérience BESIII, recoupe-t-elle la distinction entre l'habitude ('ada) et la nécessité rationnelle (wujub 'aqli) ?
-
 ## Synthèse
 
 Deux particules jumelles, corrélées sans rien se transmettre, servent aujourd'hui d'instrument de précision pour tester le Modèle standard ; la légende qui les fait converser à distance ne résiste pas à la physique qui les mesure. Ce qui reste, une régularité sans efficace des choses entre elles, n'a pas attendu les laboratoires : Ghazali et Baqillani l'avaient établi par la raison, et l'avaient mené là où l'hypothèse de la simulation s'arrête en chemin.

@@ -92,10 +92,6 @@ La physique distingue soigneusement deux sortes de stabilité. Une pierre posée
 
 Il ne permet pas de dire que la décohérence quantique « prouve » la création continue : un état d'équilibre classique, parfaitement stable, illustre la contingence tout aussi bien, sans rien rendre visible. Il ne permet pas non plus d'assimiler l'action divine à un mécanisme de correction d'erreurs, qui interviendrait pour rétablir un ordre menacé : le kalam ne conçoit pas un monde qui tendrait de lui-même vers le néant et que Dieu rattraperait, mais un monde qui, à chaque instant, n'a d'existence que celle qu'il reçoit. Enfin, l'expression « le monde n'est pas une horloge remontée une fois » ne doit pas être lue comme une critique de la régularité : l'habitude divine est précisément la constance de ce don renouvelé.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi Razi juge-t-il que faire du commencement la raison du besoin revient à placer à l'origine ce qui vient en dernier ? Reconstruisez l'ordre de priorité qu'il suppose. Deuxièmement : la thèse du besoin continu exige-t-elle la doctrine de l'accident qui ne dure pas deux instants, ou peut-elle s'en passer ? Troisièmement : en quoi l'usage que Razi fait de l'argument d'Ibn Sina diffère-t-il de celui du philosophe, et pourquoi n'en tire-t-il pas l'éternité du monde ?
-
 ## Synthèse
 
 Un qubit laissé à lui-même s'efface, et l'on n'allonge sa vie qu'en l'entretenant à chaque instant. La physique quantique en fait une prouesse technique. Razi en avait fait une thèse sur le monde entier : ce qui n'a pas en soi de quoi exister n'a pas non plus de quoi durer.

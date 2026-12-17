@@ -86,10 +86,6 @@ Les physiciens résument leurs résultats par un diagramme : en abscisse la mass
 
 Il ne permet pas de faire de la règle d'Iji un argument apologétique facile (« vous ne pouvez pas prouver que Dieu n'existe pas, donc il existe ») : ce serait commettre, à l'envers, l'erreur que la règle condamne. Il ne permet pas non plus d'assimiler la certitude statistique d'une exclusion (95 %) à la certitude démonstrative que visaient les théologiens. Enfin, l'axion n'a rien de théologique : c'est une hypothèse physique, bien motivée, dont l'existence ou l'absence ne changera rien à la doctrine.
 
-### Questions pour l'étude
-
-Premièrement : dans le raisonnement accepté, que se passe-t-il si la prémisse 1 n'est vraie qu'avec une certaine probabilité ? Le kalam a-t-il les outils pour traiter ce cas ? Deuxièmement : pourquoi la règle « ce dont il n'existe aucune preuve doit être nié » a-t-elle séduit les premiers mutakallimun, et quel usage légitime en conservaient-ils ? Troisièmement : en quoi le raisonnement de l'invisible à partir du visible, corrigé par l'exigence de la même cause, ressemble-t-il à l'extrapolation des lois physiques aux étoiles ?
-
 ## Synthèse
 
 Une expérience d'une sensibilité inédite cherche une particule et ne la trouve pas. Elle n'en conclut pas que la particule n'existe pas, mais seulement qu'elle n'est pas là où l'on a regardé. Iji et Jurjani avaient écarté la règle inverse il y a plus de six siècles, et la physique des particules la refuse avec la même rigueur.

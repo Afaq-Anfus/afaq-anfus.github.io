@@ -92,10 +92,6 @@ La science des ondes gravitationnelles procède par division inductive : elle é
 
 Il ne permet pas de dire que les astrophysiciens « appliquent le kalam » : la méthode d'élimination est un bien commun de la raison, que la logique grecque, la jurisprudence islamique et la science moderne ont chacune formalisée à leur manière. Il ne permet pas non plus d'imaginer que la question de la source du fond gravitationnel ait une portée théologique : quelle que soit la réponse, elle restera une cause seconde. Enfin, le débat autour de Taftazani ne doit pas être lu comme un doute sur l'unicité divine, que personne dans l'école ne contestait, mais comme une discussion sur la forme logique d'un argument.
 
-### Questions pour l'étude
-
-Premièrement : la division de la preuve par l'empêchement mutuel est-elle vraiment close à chaque niveau ? Repérez l'endroit où un adversaire pourrait chercher une quatrième branche. Deuxièmement : pourquoi Taftazani distingue-t-il la possibilité du désaccord de son occurrence, et en quoi cette distinction rend-elle l'argument démonstratif ? Troisièmement : quelles conditions faudrait-il réunir pour que l'enquête sur la source du fond gravitationnel devienne une division close ?
-
 ## Synthèse
 
 Un bourdonnement dont la source reste incertaine, et une méthode pour la trouver qui consiste à énumérer puis éliminer plutôt qu'à contempler le seul effet : c'est un cas d'école pour le sabr wa-l-taqsim que Razi et Amidi plaçaient au cœur de leur théologie rationnelle. Le champ dans lequel les astrophysiciens l'appliquent reste tout entier physique, et c'est précisément ce qui distingue leur élimination, ouverte, de celle des mutakallimun, qui se voulait terminale.

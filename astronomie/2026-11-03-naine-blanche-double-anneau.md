@@ -94,10 +94,6 @@ L'astronomie raconte des histoires : une étoile naît, vit, meurt, et ses plan�
 
 Il ne permet pas de faire de la mort des étoiles une preuve de l'origination du monde : une série éternelle de naissances et de morts d'étoiles est exactement ce que les philosophes défendaient. Il ne permet pas non plus d'utiliser le Big Bang comme une confirmation scientifique de la preuve de Juwayni, ni de suspendre la doctrine aux prochains résultats de la cosmologie ; une foi adossée à un modèle physique se trouverait fragilisée au premier changement de modèle. Enfin, la permanence relative des anneaux sur deux ans d'observation n'a pas de portée théologique : stable ou variable, un état reste un accident.
 
-### Questions pour l'étude
-
-Premièrement : lequel des quatre lemmes de Juwayni un philosophe avicennien accepte-t-il, lequel rejette-t-il, et pourquoi ? Deuxièmement : la distinction d'Ibn Sina entre infini actuel et infini successif répond-elle à l'argument des révolutions de Saturne et du Soleil ? Que vaut la réplique de Ghazali par les âmes immortelles ? Troisièmement : pourquoi Razi et Iji ont-ils jugé utile d'adjoindre la preuve par la contingence à celle de l'origination, et que perdrait l'école à abandonner la seconde ?
-
 ## Synthèse
 
 Une étoile éteinte garde encore autour d'elle les traces broyées de ses planètes, en deux anneaux que leurs différences de composition rendent lisibles. Le kalam n'avait pas besoin de ce spectacle pour conclure à l'origination du monde, il lui suffisait d'un corps qui bouge. Mais ce spectacle montre à grande échelle la prémisse que les théologiens tiraient du plus petit changement.

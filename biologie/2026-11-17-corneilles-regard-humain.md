@@ -90,10 +90,6 @@ L'éthologie décrit l'apprentissage des corneilles en termes d'association : un
 
 Il ne permet pas d'attribuer aux corneilles un savoir nécessaire au sens où Juwayni l'entend : la notion suppose une âme qui ne peut repousser ce qu'elle sait, et l'on ignore tout de ce que vit la corneille. Il ne permet pas d'utiliser l'étude comme argument contre les mu'tazilites : la variation des conduites selon l'expérience est compatible avec leur thèse de l'engendrement si l'on compte l'expérience parmi les causes. Il ne permet pas non plus de transposer les catégories juridiques de l'animal dressé à un oiseau sauvage, dont l'apprentissage n'a été voulu par personne.
 
-### Questions pour l'étude
-
-Premièrement : la distinction entre savoir nécessaire et savoir acquis s'applique-t-elle aux animaux, ou suppose-t-elle une capacité d'examen (nazar) qu'ils n'ont pas ? Deuxièmement : comment la réponse ash'arite à l'objection mu'tazilite (remonter de l'expérience aux savoirs qui la composent) évite-t-elle la régression à l'infini ? Troisièmement : en quoi la condition malikite du dressage (partir quand on est lancé, s'arrêter quand on est rappelé) suppose-t-elle une lecture des signes humains comparable à celle des corneilles ?
-
 ## Synthèse
 
 Une corneille de ville sait qu'un homme qui ne la regarde pas ne vient pas pour elle ; une corneille des champs ne fait pas la différence. Le même regard ne dit pas la même chose à deux oiseaux d'expérience différente. Juwayni et Ghazali avaient décrit ce savoir par indices, créé par l'habitude et proportionné à l'expérience de celui qui lit.

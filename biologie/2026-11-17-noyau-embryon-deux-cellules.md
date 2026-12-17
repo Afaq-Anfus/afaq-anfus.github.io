@@ -90,10 +90,6 @@ La biologie emploie volontiers le langage de la cause : la dégradation de la la
 
 Il ne permet pas de lire l'assouplissement du noyau comme une « ouverture » par laquelle la vie entrerait dans l'embryon : l'embryon est vivant avant l'activation de son génome, et l'image serait une confusion entre la mécanique et l'âme. Il ne permet pas non plus de soutenir que la biologie confirme l'occasionalisme ash'arite, puisque l'expérience serait décrite de la même manière par un philosophe qui accorde aux causes une efficace réelle. Il ne permet pas, enfin, de transposer le résultat à l'embryon humain ni d'en tirer une conclusion pratique pour l'assistance médicale à la procréation.
 
-### Questions pour l'étude
-
-Premièrement : la dépendance contrefactuelle établie par l'expérience (sans assouplissement, pas d'activation) est-elle compatible avec la prémisse 2, qui ne reconnaît à l'observation que la concomitance ? Deuxièmement : la seconde réponse de Ghazali dans la dix-septième question, qui concède des natures aux choses, rend-elle la position ash'arite plus proche de celle des maturidites ? Troisièmement : en quoi l'avertissement d'Ibn 'Ata'illah sur le dépouillement des causes s'applique-t-il à celui qui étudie les causes, et non seulement à celui qui les utilise ?
-
 ## Synthèse
 
 Au stade de deux cellules, le noyau de l'embryon s'assouplit pour quelques heures, et sans cet assouplissement le génome peine à s'éveiller. La biologie montre une préparation exacte, à l'heure exacte. Ghazali et Razi lui reconnaissaient ce rang de condition, en lui refusant seulement celui de cause qui oblige.

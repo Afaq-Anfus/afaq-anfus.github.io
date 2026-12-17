@@ -90,10 +90,6 @@ La biologie dit qu'une structure a une fonction : la torsion du tryptophane sert
 
 Il ne permet pas de présenter l'étude comme une preuve de la science divine : l'argument d'Ash'ari se suffit d'exemples beaucoup plus simples, et sa force ne croît pas avec la sophistication des exemples. Il ne permet pas de faire de la chiralité du vivant un « réglage » qui aurait pu être autre et qui exige un dessein particulier : la chiralité est une propriété générale des molécules biologiques, et l'étude porte sur son effet, non sur son origine. Il ne permet pas, enfin, de tenir l'hypothèse pour démontrée : si le test de l'inversion du signal échoue, l'exemple tombe, mais l'argument reste intact.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi Ash'ari tient-il la prémisse 2 pour connue par nécessité, et que perd l'argument si on la tient seulement pour probable ? Deuxièmement : la réponse ash'arite à l'objection de l'abeille suppose la création des actes ; peut-on répondre à l'objection darwinienne sans elle ? Troisièmement : en quoi la thèse de Ghazali sur la science des particuliers est-elle liée à la possibilité même de la prière et de la providence ?
-
 ## Synthèse
 
 Un sens de torsion dans une seule molécule pourrait multiplier par cinq la finesse d'une boussole vivante. La physique le mesure, la biologie le décrit comme une fonction, et le kalam y voit un acte maîtrisé. Ash'ari et Ibn Furak n'en concluaient pas plus que ceci : un tel ordre ne vient pas d'un agent qui ignore.

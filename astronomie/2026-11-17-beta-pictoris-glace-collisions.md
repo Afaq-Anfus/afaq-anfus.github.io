@@ -90,10 +90,6 @@ La physique moderne est atomiste, mais en un sens qui n'a presque rien de commun
 
 Il ne permet pas de dire que la physique moderne a « vérifié » l'atomisme du kalam, ni qu'elle l'a « réfuté » en divisant l'atome : ces deux affirmations, souvent lues, confondent l'atome chimique avec la partie indivisible. Il ne permet pas non plus de transformer les collisions de Beta Pictoris en argument pour l'origination du monde : un disque qui se forme par collisions est compatible avec un monde éternel où de tels disques se forment sans fin. Enfin, il faut retenir la leçon de Taftazani : la doctrine de l'assemblage n'a pas besoin d'une thèse physique déterminée sur l'endroit où s'arrête la division.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 3 de l'argument (la grandeur tient au nombre des parties) est-elle indispensable à l'atomisme du kalam ? Un mutakallim pourrait-il s'en passer ? Deuxièmement : en quoi la doctrine de la création renouvelée change-t-elle la portée de l'argument de la meule ? Troisièmement : si l'espace physique s'avérait continu à toutes les échelles, la preuve de l'origination de Juwayni en serait-elle affectée ? Quel lemme serait touché ?
-
 ## Synthèse
 
 Autour d'une jeune étoile, des corps de glace jamais chauffée se heurtent lentement et sans relâche, et c'est de ces chocs que se font les planètes. La physique décrit une formation par union et séparation. Juwayni décrivait déjà le corps comme un assemblage, et Taftazani en tirait l'essentiel : un assemblage aurait pu ne pas être celui-ci.

@@ -92,10 +92,6 @@ L'astrophysique dresse ici l'inventaire des conditions : densité et températur
 
 Il ne permet pas de dire que la rétroaction positive confirme l'ash'arisme contre les maturidites, ni l'inverse : les deux lectures rendent compte du résultat, comme le montre l'argument mis en forme. Il ne permet pas non plus d'attribuer au trou noir une « intention » de détruire ici et de féconder là ; l'image du souffle qui étouffe et embrase est une métaphore. Enfin, il faut se garder d'opposer ce résultat à l'ancienne image de la rétroaction négative comme si la science s'était trompée : elle avait identifié un effet réel, et en découvre un autre, ce qui est le cours ordinaire de la recherche.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 2 (une cause identique produit un effet identique) est-elle acceptée par les ash'arites, ou seulement concédée pour la discussion ? Deuxièmement : en quoi la doctrine du donateur des formes est-elle à la fois une concession aux mutakallimun et un obstacle à leur position ? Troisièmement : la définition ash'arite de la condition (shart) permet-elle de distinguer, dans le résultat de Zhu, ce qui relève de la cause et ce qui relève de la condition, ou cette distinction disparaît-elle dans la doctrine de l'habitude ?
-
 ## Synthèse
 
 Le trou noir qui éteint une région et embrase une autre, par le même souffle, met en scène à l'échelle d'une galaxie ce que Dawwani et Nasafi discutaient à l'échelle d'un grain de coton et d'une flamme. La physique décrit désormais avec précision la mécanique de cette bifurcation ; le kalam, dans ses deux variantes, rappelle qu'aucune des deux branches n'était inscrite d'avance dans la seule nature du trou noir.

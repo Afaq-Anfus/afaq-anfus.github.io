@@ -88,10 +88,6 @@ La biologie pose une question précise : pourquoi le code de la vie terrestre ut
 
 Il ne permet pas de dire que l'existence d'alphabets alternatifs prouve une intervention divine au moment de l'origine de la vie, par opposition à un processus naturel : le kalam affirme la spécification de tout, y compris des processus naturels qui ont fixé le code. Il ne permet pas non plus de transformer la question « pourquoi quatre ? » en mystère réservé à la théologie ; c'est une question scientifique légitime qui recevra peut-être une réponse complète. Enfin, il ne faut pas confondre le hasard comme outil de modélisation (les mutations aléatoires, la dérive) avec le hasard comme prétendue cause ultime : le premier est une description de notre connaissance, le second est ce que la doctrine nie.
 
-### Questions pour l'étude
-
-Premièrement : la prémisse 3 de l'argument est-elle une division close ? Montrez que la branche du hasard s'y réduit à l'une des autres ou à une impossibilité. Deuxièmement : pourquoi la distinction entre possible rationnel et possible d'habitude fait-elle du résultat de Wang une illustration et non une prémisse ? Troisièmement : la réponse ash'arite à l'objection de l'optimalité risque-t-elle une régression à l'infini ? Comment Razi l'arrête-t-il ?
-
 ## Synthèse
 
 Huit lettres étaient chimiquement viables, quatre seulement ont écrit toute l'histoire du vivant terrestre : la biologie explique le mécanisme de cette fixation sans avoir besoin d'en interroger la nécessité logique. Le tarjih bila murajjih que Ghazali et Amidi plaçaient au fondement de leur théologie rationnelle nomme précisément ce que ce résultat rend visible : un possible parmi d'autres également viables, retenu sans que sa seule nature l'exigeât.

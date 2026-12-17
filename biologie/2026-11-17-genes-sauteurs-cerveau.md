@@ -90,10 +90,6 @@ Trois notions doivent être distinguées. La fonction biologique est un rôle ca
 
 Il ne permet pas de dire que la biologie a réfuté la notion d'ADN égoïste : beaucoup de transposons restent sans fonction connue, et l'étude porte sur une mouche. Il ne permet pas de faire de chaque découverte de fonction un argument théologique, car le jour où une séquence se révélerait sans fonction, l'argument se retournerait contre celui qui l'aurait employé. Il ne permet pas, enfin, d'assimiler la thèse ash'arite à une téléologie biologique : un ash'arite peut accepter que les transposons se propagent par hasard statistique et soient parfois recrutés, sans rien retirer à l'universalité de la volonté.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi Iji juge-t-il qu'agir en vue d'une fin implique un besoin chez l'agent, et la réponse maturidite échappe-t-elle à cette objection ? Deuxièmement : le mot hasard a-t-il le même sens chez Taftazani, lorsqu'il discute la rencontre fortuite des éléments, et chez le biologiste qui dit qu'une insertion est aléatoire ? Troisièmement : comment concilier la négation des fins dans les actes divins avec la pratique juridique de chercher la raison ('illa) des règles ?
-
 ## Synthèse
 
 Des gènes réputés parasites se retrouvent dans une part notable des messages du cerveau de la mouche. La biologie révise son jugement sur ce qu'elle tenait pour du bruit. Le kalam n'avait jamais accordé au bruit le statut d'une exception à la volonté, et il n'attendait pas d'y trouver une fonction pour le dire voulu.

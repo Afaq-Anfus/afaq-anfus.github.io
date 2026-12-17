@@ -96,10 +96,6 @@ La physique et le kalam ne disent pas la même chose sur le rouge-gorge, mais il
 
 Il ne permet pas de dire que l'expérience d'Oldenburg a observé une suspension de l'habitude divine : le bruit est une cause empirique identifiée, et son retrait rétablit l'effet de façon reproductible, ce qui est la définition même d'une habitude stable. Il ne permet pas non plus d'invoquer la physique quantique comme une « porte » par où Dieu agirait, comme si l'action divine avait besoin de l'indéterminisme quantique pour s'exercer : pour les ash'arites, la chute d'une pierre est tout autant l'acte de Dieu que le saut d'un spin. Il ne permet pas, enfin, de tenir pour acquis le mécanisme lui-même, qui reste en partie hypothétique chez l'oiseau vivant.
 
-### Questions pour l'étude
-
-Premièrement : pourquoi l'objection mu'tazilite de la montagne derrière nous n'est-elle pas réfutée par l'expérience, mais seulement par l'argument, et qu'est-ce que cela dit du rôle de la raison dans le kalam ? Deuxièmement : la prémisse 4 (ce qui ne contient pas un effet ne le produit pas par soi) peut-elle être défendue sans présupposer la conclusion ? Comparez avec l'argument de Ghazali sur le coton et le feu. Troisièmement : si l'on montrait un jour que le cryptochrome est bien le capteur, la distinction entre condition et cause en serait-elle changée ?
-
 ## Synthèse
 
 Un rouge-gorge peut avoir l'œil, la protéine et le champ terrestre, et ne rien percevoir tant qu'une ville bourdonne autour de lui. La physique en donne la raison, la fragilité d'un spin électronique. Le kalam y lit la même leçon que dans l'œil ouvert de Ghazali : l'organe accueille la perception, il ne la fabrique pas.
