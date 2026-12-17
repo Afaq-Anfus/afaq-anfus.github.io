@@ -59,6 +59,22 @@ L.setAttribute("y",49-h);L.setAttribute("height",h);P.textContent=Math.round((1-
 var t=false;addEventListener("scroll",function(){if(!t){requestAnimationFrame(function(){u();t=false;});t=true;}},{passive:true});u();})();
 </script>"""
 
+MOON_HTML = """<div class="progressbar" id="progressbar"></div>
+<div class="cupwrap moon" id="cupwrap">
+  <svg viewBox="0 0 60 60" aria-hidden="true">
+    <defs><filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <circle cx="30" cy="30" r="20" fill="var(--moon-dark)" stroke="var(--ink)" stroke-width="1.2" opacity=".9"/>
+    <path id="moonLit" d="M30 10 A20 20 0 0 1 30 50 A19 20 0 0 0 30 10 Z" fill="#f6e7bd" filter="url(#moonGlow)"/>
+  </svg>
+  <span class="cup-pct" id="cupPct">0%</span>
+</div>
+<script>
+(function(){var M=document.getElementById("moonLit"),P=document.getElementById("cupPct"),B=document.getElementById("progressbar");
+function u(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight,p=m>0?Math.min(1,Math.max(0,scrollY/m)):0,f=Math.max(.04,p),rx=(20*Math.abs(1-2*f)).toFixed(2);
+M.setAttribute("d","M30 10 A20 20 0 0 1 30 50 A"+rx+" 20 0 0 "+(f<.5?0:1)+" 30 10 Z");P.textContent=Math.round(p*100)+"%";B.style.width=(p*100)+"%";}
+var t=false;addEventListener("scroll",function(){if(!t){requestAnimationFrame(function(){u();t=false;});t=true;}},{passive:true});u();})();
+</script>"""
+
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -296,7 +312,7 @@ def build_article(r):
          else '<main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>'),
         cover,
         '<article class="article"><h1>%s</h1>%s%s</article></main>' % (inline(title), meta, render_article(md)),
-        foot(prefix), CUP_HTML, THEME_JS, "</body></html>", "",
+        foot(prefix), MOON_HTML if is_kh(r) else CUP_HTML, THEME_JS, "</body></html>", "",
     ])
     write(page, doc)
     return page, title, has_cover

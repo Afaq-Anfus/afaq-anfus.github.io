@@ -411,6 +411,14 @@
     font-family:"Manrope",sans-serif;
   }
   .cupwrap[hidden]{ display:none; }
+
+  /* ---------- LUNE (Khawâtir) : du croissant à la pleine lune au fil de la lecture ---------- */
+  :root{ --moon-dark:#d9e0ee; }
+  [data-theme="dark"]{ --moon-dark:#101b30; }
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --moon-dark:#101b30; } }
+  .cupwrap .moon-svg{ display:none; }
+  .cupwrap.moon .moon-svg{ display:block; }
+  .cupwrap.moon .cup-svg{ display:none; }
   .cupwrap svg{ width:46px; height:52px; overflow:visible; }
   .cup-pct{
     font-size:10px; color:var(--ink-dim); font-weight:600;

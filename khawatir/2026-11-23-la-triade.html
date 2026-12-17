@@ -412,6 +412,14 @@
     font-family:"Manrope",sans-serif;
   }
   .cupwrap[hidden]{ display:none; }
+
+  /* ---------- LUNE (Khawâtir) : du croissant à la pleine lune au fil de la lecture ---------- */
+  :root{ --moon-dark:#d9e0ee; }
+  [data-theme="dark"]{ --moon-dark:#101b30; }
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --moon-dark:#101b30; } }
+  .cupwrap .moon-svg{ display:none; }
+  .cupwrap.moon .moon-svg{ display:block; }
+  .cupwrap.moon .cup-svg{ display:none; }
   .cupwrap svg{ width:46px; height:52px; overflow:visible; }
   .cup-pct{
     font-size:10px; color:var(--ink-dim); font-weight:600;
@@ -641,21 +649,18 @@
 <p class="sources">Sources. Coran et Sunna : versets cités en traduction libre avec leur numéro ; hadiths d&#x27;après Bukhari, Muslim, Abu Dawud (n° 5225, hadith d&#x27;al‑Ashajj), Tirmidhi (n° 3479, jugé gharib) et Ibn Majah (n° 4252, « Le regret est repentir », jugé hasan) ; al‑&#x27;Iraqi, al‑Mughni &#x27;an haml al‑asfar, sur « Améliorez vos caractères ». Soufisme orthodoxe et doctrine : Ghazali, Ihya&#x27; &#x27;ulum al‑din (Livre de la discipline de l&#x27;âme, Livre des merveilles du cœur, Livre du repentir, Livre de la patience et de la gratitude, Livre de la crainte et de l&#x27;espoir, Livre de l&#x27;unicité et de la remise confiante, Livre de la vigilance et du compte de soi, Livre du blâme de l&#x27;orgueil et de l&#x27;infatuation, Livre du blâme de la renommée et de l&#x27;ostentation), al‑Munqidh min al‑dalal et al‑Maqsad al‑asna ; Ibn &#x27;Ata&#x27;illah, al‑Hikam ; al‑Qushayri, al‑Risala (chapitres du repentir et de la tristesse) ; Ibn Abi al‑Dunya, Kitab al‑hamm wa al‑huzn (n° 131) ; al‑Sha&#x27;rani, Tanbih al‑mughtarrin (t. 1, p. 61, récit de Wuhayb ibn al‑Ward) ; al‑Harith al‑Muhasibi ; Ibn Abi Zayd al‑Qayrawani, al‑Risala. Recherche en psychologie : Credé, Tynan et Harms, « Much ado about grit », 2016 ; Breines et Chen, « Self‑compassion increases self‑improvement motivation », 2012 ; Pargament, Smith, Koenig et Perez, « Patterns of positive and negative religious coping », 1998 ; Ano et Vasconcelles, « Religious coping and psychological adjustment to stress », 2005 ; Gollwitzer et Sheeran, « Implementation intentions and goal achievement », 2006 ; Lally, van Jaarsveld, Potts et Wardle, « How are habits formed », 2010 ; Gross et John, « Individual differences in two emotion regulation processes », 2003. Note de l&#x27;auteur : les passages arabes de Ghazali, Qushayri et Sha&#x27;rani ont été retrouvés sur des numérisations, sans pagination d&#x27;une édition imprimée ; le traité reste soumis à la relecture d&#x27;un savant.</p></article></main>
 <footer class="static-foot">Veille Kalam &amp; Science · <a href="../index.html">Tous les numéros</a> · <a href="../lecteur.html">Lecteur interactif</a></footer>
 <div class="progressbar" id="progressbar"></div>
-<div class="cupwrap" id="cupwrap">
+<div class="cupwrap moon" id="cupwrap">
   <svg viewBox="0 0 60 60" aria-hidden="true">
-    <g class="steam"><path d="M22 14 C 20 10, 24 8, 22 4"/><path d="M30 14 C 28 10, 32 8, 30 4"/></g>
-    <defs><clipPath id="cupInner"><path d="M16 20 L44 20 L40 49 C40 52 20 52 20 49 Z"/></clipPath></defs>
-    <rect id="liquid" x="14" y="20" width="32" height="29" fill="var(--accent)" clip-path="url(#cupInner)"/>
-    <path d="M16 20 L44 20 L40 49 C40 52 20 52 20 49 Z" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M44 24 C 52 24, 52 38, 44 37" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-    <ellipse cx="30" cy="54" rx="17" ry="3" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity=".6"/>
+    <defs><filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <circle cx="30" cy="30" r="20" fill="var(--moon-dark)" stroke="var(--ink)" stroke-width="1.2" opacity=".9"/>
+    <path id="moonLit" d="M30 10 A20 20 0 0 1 30 50 A19 20 0 0 0 30 10 Z" fill="#f6e7bd" filter="url(#moonGlow)"/>
   </svg>
-  <span class="cup-pct" id="cupPct">100%</span>
+  <span class="cup-pct" id="cupPct">0%</span>
 </div>
 <script>
-(function(){var L=document.getElementById("liquid"),P=document.getElementById("cupPct"),B=document.getElementById("progressbar");
-function u(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight,p=m>0?Math.min(1,Math.max(0,scrollY/m)):0,h=29*(1-p);
-L.setAttribute("y",49-h);L.setAttribute("height",h);P.textContent=Math.round((1-p)*100)+"%";B.style.width=(p*100)+"%";}
+(function(){var M=document.getElementById("moonLit"),P=document.getElementById("cupPct"),B=document.getElementById("progressbar");
+function u(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight,p=m>0?Math.min(1,Math.max(0,scrollY/m)):0,f=Math.max(.04,p),rx=(20*Math.abs(1-2*f)).toFixed(2);
+M.setAttribute("d","M30 10 A20 20 0 0 1 30 50 A"+rx+" 20 0 0 "+(f<.5?0:1)+" 30 10 Z");P.textContent=Math.round(p*100)+"%";B.style.width=(p*100)+"%";}
 var t=false;addEventListener("scroll",function(){if(!t){requestAnimationFrame(function(){u();t=false;});t=true;}},{passive:true});u();})();
 </script>
 <script>

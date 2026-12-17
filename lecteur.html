@@ -402,6 +402,14 @@
     font-family:"Manrope",sans-serif;
   }
   .cupwrap[hidden]{ display:none; }
+
+  /* ---------- LUNE (Khawâtir) : du croissant à la pleine lune au fil de la lecture ---------- */
+  :root{ --moon-dark:#d9e0ee; }
+  [data-theme="dark"]{ --moon-dark:#101b30; }
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --moon-dark:#101b30; } }
+  .cupwrap .moon-svg{ display:none; }
+  .cupwrap.moon .moon-svg{ display:block; }
+  .cupwrap.moon .cup-svg{ display:none; }
   .cupwrap svg{ width:46px; height:52px; overflow:visible; }
   .cup-pct{
     font-size:10px; color:var(--ink-dim); font-weight:600;
@@ -451,7 +459,12 @@
 <div id="app"></div>
 
 <div class="cupwrap" id="cupwrap" hidden>
-  <svg viewBox="0 0 60 60" aria-hidden="true">
+  <svg class="moon-svg" viewBox="0 0 60 60" aria-hidden="true">
+    <defs><filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <circle cx="30" cy="30" r="20" fill="var(--moon-dark)" stroke="var(--ink)" stroke-width="1.2" opacity=".9"/>
+    <path id="moonLit" d="M30 10 A20 20 0 0 1 30 50 A19 20 0 0 0 30 10 Z" fill="#f6e7bd" filter="url(#moonGlow)"/>
+  </svg>
+  <svg class="cup-svg" viewBox="0 0 60 60" aria-hidden="true">
     <g class="steam">
       <path d="M22 14 C 20 10, 24 8, 22 4"/>
       <path d="M30 14 C 28 10, 32 8, 30 4"/>
@@ -629,6 +642,11 @@
   var progressbar = document.getElementById("progressbar");
   var CUP_TOP = 20, CUP_BOTTOM = 49, CUP_H = CUP_BOTTOM - CUP_TOP;
 
+  function moonPath(f){
+    f = Math.min(1, Math.max(0.04, f));
+    var rx = (20 * Math.abs(1 - 2 * f)).toFixed(2);
+    return "M30 10 A20 20 0 0 1 30 50 A" + rx + " 20 0 0 " + (f < 0.5 ? 0 : 1) + " 30 10 Z";
+  }
   function updateCup(){
     var doc = document.documentElement;
     var max = doc.scrollHeight - doc.clientHeight;
@@ -637,7 +655,10 @@
     var h = CUP_H * remaining;
     liquid.setAttribute("y", CUP_BOTTOM - h);
     liquid.setAttribute("height", h);
-    cupPct.textContent = Math.round(remaining * 100) + "%";
+    if (cupwrap.classList.contains("moon")){
+      document.getElementById("moonLit").setAttribute("d", moonPath(progress));
+      cupPct.textContent = Math.round(progress * 100) + "%";
+    } else cupPct.textContent = Math.round(remaining * 100) + "%";
     progressbar.style.width = (progress * 100) + "%";
   }
   var ticking = false;
@@ -783,6 +804,7 @@
     app.innerHTML = '<div class="reader fade-in"><a class="backlink" href="' + (khp ? '#/khawatir">&larr; Tous les textes' : '#/">&larr; Tous les numéros') + '</a>' +
       '<img class="cover-hero" src="' + escapeHtml(coverPath(path)) + '" alt="" onerror="this.style.display=\'none\'">' +
       '<div class="article" id="article"><p>Chargement…</p></div></div>';
+    cupwrap.classList.toggle("moon", khp);
     cupwrap.hidden = false;
     progressbar.hidden = false;
     updateCup();
