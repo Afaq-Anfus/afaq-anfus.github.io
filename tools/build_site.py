@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://afaq-anfus.github.io/"
 PATH = "/" + BASE.split("://", 1)[1].split("/", 1)[1]
 SITE = "Âfâq & Anfus"
+KALAM_ABOUT = ["Chaque semaine, ce site retient un seul fait scientifique récent (en physique, en médecine, en biologie ou en astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique de l'islam sunnite. Ce n'est ni un site de vulgarisation scientifique ni un site de prédication : c'est un exercice de lecture, qui prend au sérieux à la fois l'exigence de la science et celle de la théologie, sans réduire l'une à l'autre.", "Chaque numéro suit le même format en quatre temps. D'abord le fait lui-même, sourcé avec précision (institution, date, revue, DOI quand il existe), choisi de préférence dans des sources primaires (communiqués d'universités, revues à comité de lecture) plutôt que dans la presse généraliste. Ensuite une doctrine ash'arite classique, exposée pour elle-même, sans être encore pliée au fait scientifique (l'école est large : Ghazali et Razi bien sûr, mais aussi Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Baghdadi, Sanusi, Iji, Juwayni, et d'autres). Puis le pont entre les deux, qui distingue toujours un lien direct (le fait confirme concrètement la thèse) d'un lien indirect (le fait fait seulement écho à la thèse, sans la démontrer), et qui refuse d'en forcer un là où il ne tient pas. Enfin une synthèse brève.", "Le kalam ash'arite n'est pas une lecture pieuse plaquée sur la science depuis l'extérieur : c'est, depuis l'origine, une théologie rationnelle, qui prétend établir l'existence et les attributs de Dieu par la seule raison (al-'aql), sans faire reposer sa preuve sur la révélation. C'est précisément ce qui rend légitime de le faire dialoguer avec la science dite mondaine, elle aussi fille de la raison : il ne s'agit pas de forcer l'un dans l'autre deux domaines étrangers, mais de faire travailler ensemble deux usages de la même raison. Chaque numéro reste honnête sur la portée exacte du lien qu'il établit (direct quand le fait confirme concrètement une thèse, indirect quand il n'en est qu'un écho), mais l'entreprise elle-même, penser la science à la lumière du kalam, n'a rien d'une confusion de genres : c'est le projet.", "Le choix du fait scientifique privilégie ce qui touche vraiment à la causalité, à la contingence, à la finalité, à l'origine ou à la conscience, plutôt que l'anecdote. Le kalam ash'arite (et, sur certains points, maturidite) n'est pas ici une école parmi d'autres : pendant plus d'un millénaire, il a constitué l'orthodoxie sunnite dominante, du Maghreb à l'Asie du Sud-Est, bien avant les courants qui le rejettent aujourd'hui. Ce site est un projet personnel, pensé pour une lecture du mardi matin, café en main."]
 NAME_ABOUT = ["Pourquoi « Âfâq &amp; Anfus » ? Le nom vient de la sourate Fussilat : « Nous leur montrerons Nos signes dans les horizons et en eux‑mêmes, jusqu'à ce qu'il leur devienne évident que c'est la Vérité » (41:53).<span class='ayah' dir='rtl' lang='ar'>سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</span>Âfâq, ce sont les horizons ; anfus, les âmes.", "Les deux onglets du site suivent ce verset. Kalam &amp; Science lit les signes dans les horizons : le cosmos, le vivant et la matière, relus à la lumière du kalam ash'arite. Khawâtir lit les signes dans les âmes : la purification du cœur et le chemin vers Allah. Le but est le même des deux côtés, celui que donne le verset : que la Vérité devienne évidente."]
 TAGLINE = ("Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. "
            "À lire avec le premier café.")
@@ -262,13 +263,13 @@ def chrome(prefix, kh=False):
             '<div class="chrome-right"><nav class="tabs" aria-label="Sections">'
             '<a class="aboutlink tab%s" href="%sindex.html">Kalam &amp; Science</a>'
             '<a class="aboutlink tab%s" href="%skhawatir/index.html">Khawâtir</a></nav>'
-            '<a class="aboutlink" href="%s#apropos">À propos</a>'
+            '<a class="aboutlink" href="%s">À propos</a>'
             '<button class="themebtn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">'
             '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" '
             'fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" '
             'fill="currentColor"/></svg></button></div></div>'
             % (home, "Âfâq &amp; Anfus", "" if kh else " active", prefix,
-               " active" if kh else "", prefix, home))
+               " active" if kh else "", prefix, prefix + ("khawatir/apropos.html" if kh else "apropos.html")))
 
 
 def foot(prefix):
@@ -354,7 +355,7 @@ def build_listing(rows, built, kh):
         hero = ('<header class="hero"><div class="inner"><div class="eyebrow">Textes de l\'auteur</div>'
                 "<h1>Khawâtir</h1><p>Les traités de tazkiya de l'auteur : purifier le cœur sur le chemin vers Allah.</p>"
                 '<a class="hero-link" href="../lecteur.html#/khawatir">Ouvrir le lecteur interactif &rarr;</a></div></header>')
-        about = "".join("<p>%s</p>" % p for p in NAME_ABOUT + KHAWATIR_ABOUT)
+        about = "".join("<p>%s</p>" % p for p in KHAWATIR_ABOUT)
         out = "khawatir/index.html"
     else:
         url, title = BASE, "%s : kalam, science et tazkiya" % SITE
@@ -365,7 +366,7 @@ def build_listing(rows, built, kh):
         hero = ('<header class="hero"><div class="inner"><div class="eyebrow">Lecture du matin</div>'
                 "<h1>Veille Kalam &amp; Science</h1><p>%s</p>"
                 '<a class="hero-link" href="lecteur.html">Ouvrir le lecteur interactif &rarr;</a></div></header>' % esc(TAGLINE))
-        about = "".join("<p>%s</p>" % p for p in NAME_ABOUT) + (
+        about = (
             "<p>Chaque semaine, Veille Kalam &amp; Science retient un fait scientifique récent (physique, médecine, "
             "biologie ou astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique "
             "de l'islam sunnite. Chaque numéro expose d'abord le fait, sourcé avec précision, puis la doctrine "
@@ -390,6 +391,30 @@ def sync_lecteur_canonical():
     new = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', r"\g<1>%s\g<2>" % BASE, src, count=1)
     if new != src:
         write("lecteur.html", new)
+
+
+def build_about(kh):
+    prefix = "../" if kh else ""
+    out = "khawatir/apropos.html" if kh else "apropos.html"
+    if kh:
+        eyebrow, h1, sub = ("Pourquoi Khawâtir", "Khawâtir, les pensées du cœur",
+                            "Des traités de tazkiya écrits par l'auteur, sourcés, à côté de la revue Kalam &amp; Science.")
+        paras, back = KHAWATIR_ABOUT, '<a class="backlink" href="index.html">&larr; Tous les textes</a>'
+    else:
+        eyebrow, h1, sub = ("Pourquoi ce site", "Kalam &amp; Science, chaque mardi",
+                            "Un fait scientifique, une doctrine ash'arite classique, et le pont (direct ou indirect) entre les deux.")
+        paras, back = KALAM_ABOUT, '<a class="backlink" href="index.html">&larr; Tous les numéros</a>'
+    title = "À propos%s | %s" % (" de Khawâtir" if kh else "", SITE)
+    desc = "Pourquoi Âfâq & Anfus : le nom vient de Fussilat 41:53, les signes dans les horizons et dans les âmes."
+    doc = "\n".join([
+        head(title, desc, BASE + out, "website", None, None, prefix),
+        "<body>", chrome(prefix, kh),
+        '<header class="hero"><div class="inner"><div class="eyebrow">%s</div><h1>%s</h1><p>%s</p></div></header>' % (eyebrow, h1, sub),
+        '<main class="wrap"><div class="about-body">%s%s</div></main>' % ("".join("<p>%s</p>" % p for p in NAME_ABOUT + paras), back),
+        foot(prefix), THEME_JS, "</body></html>", "",
+    ])
+    write(out, doc)
+    return out
 
 
 def build_extras(built):
@@ -425,6 +450,8 @@ if __name__ == "__main__":
             break
     built = [build_article(r) for r in rows]
     build_listing(rows, built, False)
+    for kh_about in (False, True):
+        built.append((build_about(kh_about), "À propos", False))
     kh = build_listing(rows, built, True)
     if kh:
         built.append((kh, "Khawâtir", False))
