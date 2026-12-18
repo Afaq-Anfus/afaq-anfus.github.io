@@ -186,6 +186,7 @@
 
   .notion-link{ display:inline-block; margin-top:30px; }
   .viewswitch{ display:flex; gap:8px; justify-content:center; margin:8px 0 22px; }
+  .wrap > .viewswitch:first-child{ margin-top:30px; }
   .viewswitch .chip{ cursor:pointer; font-family:"Manrope",sans-serif; font-size:13px; font-weight:600; }
   .viewswitch .chip.active{ background:var(--ink); color:var(--bg); border-color:var(--ink); }
   .notion-grid{ margin-bottom:10px; }
@@ -196,6 +197,7 @@
   .filters.notion-others .chip{ white-space:normal; flex:0 1 auto; }
   .notion-card{ border:1px solid var(--border); border-radius:14px; background:var(--surface); padding:4px 16px 16px; }
   .notion-card:hover{ border-color:var(--accent, #e07a2e); }
+  .filters[hidden]{ display:none; }
   .filters{
     display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
     -webkit-overflow-scrolling:touch;

@@ -474,6 +474,19 @@ def build_notions(rows, built):
     return out
 
 
+def sync_notions_js():
+    """Recopie la liste des notions dans le lecteur interactif et le gabarit de l'appli."""
+    data = json.dumps([{"slug": n["slug"], "h1": n["h1"], "items": n["items"]} for n in NOTIONS],
+                      ensure_ascii=False).replace("</", "<\\/")
+    for path, href in (("lecteur.html", ""), ("tools/app-tel.template.html", BASE)):
+        src = read(path)
+        new = re.sub(r"/\*NOTIONS_START\*/.*?/\*NOTIONS_END\*/",
+                     lambda m: "/*NOTIONS_START*/var NOTIONS = %s, NOTION_HREF = %s;/*NOTIONS_END*/" % (data, json.dumps(href)),
+                     src, count=1, flags=re.S)
+        if new != src:
+            write(path, new)
+
+
 def sync_lecteur_canonical():
     src = read("lecteur.html")
     new = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', r"\g<1>%s\g<2>" % BASE, src, count=1)
@@ -550,4 +563,5 @@ if __name__ == "__main__":
         built.append((kh, "Khawâtir", False))
     build_extras(built + notion_pages)
     sync_lecteur_canonical()
+    sync_notions_js()
     print("OK : %d pages d'article, index.html, sitemap.xml, robots.txt, 404.html" % len(built))

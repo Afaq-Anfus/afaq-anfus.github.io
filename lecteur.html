@@ -176,6 +176,7 @@
 
   .notion-link{ display:inline-block; margin-top:30px; }
   .viewswitch{ display:flex; gap:8px; justify-content:center; margin:8px 0 22px; }
+  .wrap > .viewswitch:first-child{ margin-top:30px; }
   .viewswitch .chip{ cursor:pointer; font-family:"Manrope",sans-serif; font-size:13px; font-weight:600; }
   .viewswitch .chip.active{ background:var(--ink); color:var(--bg); border-color:var(--ink); }
   .notion-grid{ margin-bottom:10px; }
@@ -186,6 +187,7 @@
   .filters.notion-others .chip{ white-space:normal; flex:0 1 auto; }
   .notion-card{ border:1px solid var(--border); border-radius:14px; background:var(--surface); padding:4px 16px 16px; }
   .notion-card:hover{ border-color:var(--accent, #e07a2e); }
+  .filters[hidden]{ display:none; }
   .filters{
     display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
     -webkit-overflow-scrolling:touch;
@@ -680,7 +682,15 @@
   }
 
   /* ---------- views ---------- */
-  function viewIndex(initialCat, kh){
+  /*NOTIONS_START*/var NOTIONS = [{"slug": "causalite-ash-arite", "h1": "La causalité et l'habitude divine", "items": ["intrication-occasionalisme", "ngc1275-delai-jets-radio", "naine-blanche-pulsations-huit-minutes", "sprint-proteome-sanguin", "memoire-epigenetique", "fibronectine-apoe4-alzheimer", "agn-feedback-formation-etoiles", "noyau-embryon-deux-cellules", "effet-hall-inattendu", "boussole-oiseaux-partie-2", "froid-vieillissement-graisse-brune", "bacterie-magnetique-longevite-ajal"]}, {"slug": "contingence-specification", "h1": "La contingence et la spécification", "items": ["alphabet-genetique-huit-lettres", "lignage-embryon-souris", "arn-horloge-genes", "3i-atlas-methane-deuterium", "gravite-chat-schrodinger-gran-sasso", "etat-cache-photoinduit", "etoile-s301-spin-trou-noir", "genes-sauteurs-cerveau", "archee-asgard-vie-complexe", "latam-fingers-cognition"]}, {"slug": "nouveaute-du-monde", "h1": "La nouveauté du monde, les atomes et les accidents", "items": ["naine-blanche-double-anneau", "beta-pictoris-glace-collisions", "qubit-correction-autonome", "plasmalogenes-vieillissement-reversible", "memoire-peur-partie-2", "leucemie-cinquante-ans-avant", "agent-qui-doit-oublier"]}, {"slug": "sagesse-et-science-divines", "h1": "La sagesse divine et la maîtrise de l'ouvrage", "items": ["reglage-fin-viscosite-vivant", "cryptochrome-boussole-chiralite", "hippocampe-danger-securite-ptsd", "gout-appris-par-l-estomac"]}, {"slug": "connaissance-et-preuve", "h1": "La connaissance, la preuve et la certitude", "items": ["m87-image-confirmee", "axion-alps-ii-absence", "bourdonnement-cosmique-source-inconnue", "corneilles-regard-humain"]}], NOTION_HREF = "";/*NOTIONS_END*/
+
+  function notionKey(path){ return path.split("/").pop().replace(/\.md$/, "").replace(/^\d{4}-\d{2}-\d{2}-/, ""); }
+  function notionOf(path){
+    var k = notionKey(path);
+    for (var i = 0; i < NOTIONS.length; i++){ if (NOTIONS[i].items.indexOf(k) !== -1) return NOTIONS[i]; }
+    return null;
+  }
+  function viewIndex(initialCat, kh, initialNotion, forceCat){
     cupwrap.hidden = true;
     progressbar.hidden = true;
     app.innerHTML =
@@ -693,7 +703,10 @@
       "<h1>Veille Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique par numéro, relu à la lumière du kalam ash'arite. À lire avec le premier café.</p>" +
       '<a class="hero-link" href="#/apropos">Pourquoi ce site &rarr;</a></div></div>' +
-      '<div class="wrap"><div class="filters" id="filters"></div><div id="list"></div></div>');
+      '<div class="wrap"><div class="viewswitch" id="viewswitch" role="tablist" aria-label="Ranger les numéros">' +
+      '<button class="chip" data-view="notion" role="tab">Par notion</button>' +
+      '<button class="chip" data-view="cat" role="tab">Par discipline</button></div>' +
+      '<div class="filters" id="filters"></div><div id="list"></div></div>');
 
     fetch("INDEX.md", {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(md){
       var rows = parseIndex(md);
@@ -708,6 +721,13 @@
       rows.forEach(function(r){ if (cats.indexOf(r.categoryLabel) === -1) cats.push(r.categoryLabel); });
 
       var activeCat = (initialCat && cats.indexOf(initialCat) !== -1) ? initialCat : null;
+      var mode = (kh || initialCat || forceCat || !NOTIONS.length) ? "cat" : "notion";
+      var vs = document.getElementById("viewswitch");
+      function syncMode(){
+        filters.hidden = mode === "notion";
+        if (vs) [].forEach.call(vs.children, function(b){ b.classList.toggle("active", b.getAttribute("data-view") === mode); });
+      }
+      syncMode();
       filters.innerHTML = '<button class="chip" data-cat="" aria-pressed="' + (activeCat ? "false" : "true") + '">Tout</button>' +
         cats.map(function(c){ return '<button class="chip" data-cat="'+escapeHtml(c)+'" aria-pressed="'+(c === activeCat ? "true" : "false")+'">'+escapeHtml(c)+"</button>"; }).join("");
 
@@ -717,10 +737,25 @@
           if (activeCat && r.categoryLabel !== activeCat) return;
           (byCat[r.categoryLabel] = byCat[r.categoryLabel] || []).push(r);
         });
-        var out = "";
+        if (mode === "notion"){
+          byCat = {};
+          NOTIONS.forEach(function(n){
+            var g = rows.filter(function(r){ return n.items.indexOf(notionKey(r.path)) !== -1; });
+            g.sort(function(a, b){ return n.items.indexOf(notionKey(a.path)) - n.items.indexOf(notionKey(b.path)); });
+            if (g.length) byCat[n.h1] = g;
+          });
+        }
+        var out = mode === "notion" ? '<div class="grid notion-grid">' + NOTIONS.map(function(n){
+          return '<a class="card notion-card" href="#/notion/' + n.slug + '" data-notion="' + n.slug + '"><div class="body"><div class="meta">' +
+            n.items.length + " numéros</div><h3>" + escapeHtml(n.h1) + "</h3></div></a>";
+        }).join("") + "</div>" : "";
         var idx = 0;
         Object.keys(byCat).forEach(function(cat){
-          out += '<div class="group-label">' + escapeHtml(cat) + "</div>";
+          var nn = null;
+          if (mode === "notion") NOTIONS.forEach(function(n){ if (n.h1 === cat) nn = n; });
+          out += nn ? '<div class="group-label notion-head" id="n-' + nn.slug + '"><span>' + escapeHtml(cat) + '</span>' +
+            '<a class="notion-more" href="' + NOTION_HREF + "notions/" + nn.slug + '.html">Introduction &rarr;</a></div>'
+            : '<div class="group-label">' + escapeHtml(cat) + "</div>";
           out += '<div class="grid">';
           byCat[cat].forEach(function(r){
             var delay = (idx++ * 45);
@@ -736,13 +771,35 @@
       draw();
       onIndex = !kh;
       if (!kh) restoreIndexScroll();
+      function goNotion(slug, instant){
+        var el = document.getElementById("n-" + slug);
+        if (el) window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: instant ? "instant" : "smooth"});
+      }
+      if (initialNotion){ goNotion(initialNotion, true); setTimeout(function(){ goNotion(initialNotion, true); }, 300); }
+      list.addEventListener("click", function(e){
+        var a = e.target.closest("[data-notion]");
+        if (!a) return;
+        e.preventDefault();
+        try{ history.replaceState(null, "", "#/notion/" + a.getAttribute("data-notion")); }catch(err){}
+        goNotion(a.getAttribute("data-notion"));
+      });
+      if (vs) vs.addEventListener("click", function(e){
+        var b = e.target.closest("[data-view]");
+        if (!b) return;
+        mode = b.getAttribute("data-view");
+        activeCat = null;
+        [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed", c.getAttribute("data-cat") ? "false" : "true"); });
+        syncMode();
+        try{ history.replaceState(null, "", mode === "cat" ? "#/disciplines" : "#/"); }catch(err){}
+        draw();
+      });
       filters.addEventListener("click", function(e){
         var btn = e.target.closest(".chip");
         if (!btn) return;
         [].forEach.call(filters.children, function(c){ c.setAttribute("aria-pressed","false"); });
         btn.setAttribute("aria-pressed","true");
         activeCat = btn.getAttribute("data-cat") || null;
-        try{ history.replaceState(null, "", (kh ? "#/khawatir" : "#") + (activeCat ? "/cat/" + encodeURIComponent(activeCat) : (kh ? "" : "/"))); }catch(e){}
+        try{ history.replaceState(null, "", (kh ? "#/khawatir" : "#") + (activeCat ? "/cat/" + encodeURIComponent(activeCat) : (kh ? "" : "/disciplines"))); }catch(e){}
         draw();
       });
     }).catch(function(){
@@ -831,7 +888,7 @@
   function route(){
     var hash = location.hash || "#/";
     setSection(/^#\/khawatir/.test(hash) || /^#\/read\/khawatir/.test(hash));
-    var isIndex = hash === "#/" || /^#\/cat\//.test(hash);
+    var isIndex = hash === "#/" || /^#\/(cat\/|notion\/|disciplines$)/.test(hash);
     onIndex = false;
     var mRead = hash.match(/^#\/read\/(.+)$/);
     var mCat = hash.match(/^#\/cat\/(.+)$/);
@@ -844,6 +901,8 @@
     else if (hash === "#/khawatir/apropos"){ viewAboutKh(); }
     else if (/^#\/khawatir\/cat\//.test(hash)){ viewIndex(decodeURIComponent(hash.slice(15)), true); }
     else if (hash === "#/khawatir"){ viewIndex(null, true); }
+    else if (/^#\/notion\//.test(hash)){ viewIndex(null, false, decodeURIComponent(hash.slice(9))); }
+    else if (hash === "#/disciplines"){ viewIndex(null, false, null, true); }
     else if (mCat){ viewIndex(decodeURIComponent(mCat[1])); }
     else { viewIndex(); }
     if (!isIndex) window.scrollTo({top:0, behavior:"instant"});
