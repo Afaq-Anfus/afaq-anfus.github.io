@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Le gène s&#x27;allume quand même, mais pas à son heure | Âfâq &amp; Anfus</title>
-<meta name="description" content="Chez l&#x27;embryon de drosophile, l&#x27;équipe de Philippe Batut (Columbia University, Science, novembre 2026) filme en temps réel la transcription des ARN non…">
+<title>ARN d&#x27;activateur et gènes HOX : le temps et la spécification (kalam)</title>
+<meta name="description" content="Sans son ARN d&#x27;activateur, un gène HOX s&#x27;allume au bon endroit mais pas à son heure. Lecture ash&#x27;arite : le moment de chaque chose relève de la spécification.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.html">
 <meta property="og:site_name" content="Âfâq &amp; Anfus">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Le gène s&#x27;allume quand même, mais pas à son heure | Âfâq &amp; Anfus">
-<meta property="og:description" content="Chez l&#x27;embryon de drosophile, l&#x27;équipe de Philippe Batut (Columbia University, Science, novembre 2026) filme en temps réel la transcription des ARN non…">
+<meta property="og:title" content="ARN d&#x27;activateur et gènes HOX : le temps et la spécification (kalam)">
+<meta property="og:description" content="Sans son ARN d&#x27;activateur, un gène HOX s&#x27;allume au bon endroit mais pas à son heure. Lecture ash&#x27;arite : le moment de chaque chose relève de la spécification.">
 <meta property="og:url" content="https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.html">
 <meta property="og:image" content="https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Literata:ital,wght@0,400;0,500;1,400&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le gène s'allume quand même, mais pas à son heure", "description": "Chez l'embryon de drosophile, l'équipe de Philippe Batut (Columbia University, Science, novembre 2026) filme en temps réel la transcription des ARN non…", "datePublished": "2026-11-17", "dateModified": "2026-12-18", "inLanguage": "fr", "articleSection": "Biologie", "wordCount": 3005, "mainEntityOfPage": "https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.html", "author": {"@type": "Organization", "name": "Âfâq & Anfus", "url": "https://afaq-anfus.github.io/"}, "publisher": {"@type": "Organization", "name": "Âfâq & Anfus", "url": "https://afaq-anfus.github.io/"}, "keywords": ["kalam", "ash'arisme", "théologie islamique", "biologie", "science et foi"], "image": ["https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.jpg"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le gène s'allume quand même, mais pas à son heure", "description": "Sans son ARN d'activateur, un gène HOX s'allume au bon endroit mais pas à son heure. Lecture ash'arite : le moment de chaque chose relève de la spécification.", "datePublished": "2026-11-17", "dateModified": "2026-12-18", "inLanguage": "fr", "articleSection": "Biologie", "wordCount": 3005, "mainEntityOfPage": "https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.html", "author": {"@type": "Organization", "name": "Âfâq & Anfus", "url": "https://afaq-anfus.github.io/"}, "publisher": {"@type": "Organization", "name": "Âfâq & Anfus", "url": "https://afaq-anfus.github.io/"}, "keywords": ["kalam", "ash'arisme", "théologie islamique", "biologie", "science et foi"], "image": ["https://afaq-anfus.github.io/biologie/2026-11-17-arn-horloge-genes.jpg"]}</script>
 <style>
   :root{
     --bg:#eef2f9;
@@ -184,6 +184,11 @@
   }
   .about-body .backlink{ margin-top:8px; }
 
+  .notion-link{ display:inline-block; margin-top:30px; }
+  .filters.notion-others{ flex-wrap:wrap; overflow:visible; }
+  .filters.notion-others .chip{ white-space:normal; flex:0 1 auto; }
+  .notion-card{ border:1px solid var(--border); border-radius:14px; background:var(--surface); padding:4px 16px 16px; }
+  .notion-card:hover{ border-color:var(--accent, #e07a2e); }
   .filters{
     display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
     -webkit-overflow-scrolling:touch;
@@ -493,7 +498,7 @@
 <p>Privé d&#x27;un ARN que l&#x27;on croyait accessoire, un gène s&#x27;allume encore, mais à contretemps, et le corps de l&#x27;embryon s&#x27;en ressent. La biologie découvre que l&#x27;heure d&#x27;un événement relève d&#x27;une commande à part. Le kalam faisait du temps une relation entre événements et de l&#x27;heure de chaque chose une spécification de plus.</p>
 <h2 class="solo" id="sec4">Pour aller plus loin</h2>
 <p>Sur la science : Edward B. Lewis, « A gene complex controlling segmentation in Drosophila », Nature, vol. 276, 1978 ; Tae-Kyung Kim et al., « Widespread transcription at neuronal activity-regulated enhancers », Nature, vol. 465, 2010 ; Hernan G. Garcia et al., « Quantitative imaging of transcription in living Drosophila embryos links polymerase activity to patterning », Current Biology, vol. 23, 2013. Sur le kalam : Baqillani, Kitab al-Tamhid, chapitres sur les substances et les accidents ; Juwayni, al-Irshad, chapitres sur les accidents et sur la volonté ; Taftazani, Sharh al-&#x27;Aqa&#x27;id al-Nasafiyya, passage sur le qadar.</p>
-<p class="sources">Sources citées : Batut, P. J. et al., « Noncoding transcription controls the developmental dynamics of long-range gene regulation », Science, 2026, DOI 10.1126/science.aek5696 ; communiqué du Columbia University Irving Medical Center relayé par Phys.org, 12 novembre 2026. Pour le kalam : Sharh al-Maqasid de Sa&#x27;d al-Din al-Taftazani (section sur le temps, définition des mutakallimun) ; al-Irshad ila Qawati&#x27; al-Adilla fi Usul al-I&#x27;tiqad d&#x27;Imam al-Haramayn al-Juwayni (chapitre sur la volonté, spécification du moment) ; Tahafut al-Falasifa d&#x27;Abu Hamid al-Ghazali (première question, sur l&#x27;éternité du monde) ; Sharh al-&#x27;Aqa&#x27;id al-Nasafiyya de Sa&#x27;d al-Din al-Taftazani (volonté et takwin) ; E. B. Lewis, Nature, vol. 276, 1978 ; T.-K. Kim et al., Nature, vol. 465, 2010 ; H. G. Garcia et al., Current Biology, vol. 23, 2013 ; Coran, 13:8 et 13:38 ; Baqillani, Kitab al-Tamhid (substances et accidents) ; Juwayni, al-Irshad (accidents) ; Taftazani, Sharh al-&#x27;Aqa&#x27;id al-Nasafiyya (définition du taqdir, sur la formule « bi-qada&#x27;ihi wa taqdirihi », texte consulté sur archive.org).</p></article></main>
+<p class="sources">Sources citées : Batut, P. J. et al., « Noncoding transcription controls the developmental dynamics of long-range gene regulation », Science, 2026, DOI 10.1126/science.aek5696 ; communiqué du Columbia University Irving Medical Center relayé par Phys.org, 12 novembre 2026. Pour le kalam : Sharh al-Maqasid de Sa&#x27;d al-Din al-Taftazani (section sur le temps, définition des mutakallimun) ; al-Irshad ila Qawati&#x27; al-Adilla fi Usul al-I&#x27;tiqad d&#x27;Imam al-Haramayn al-Juwayni (chapitre sur la volonté, spécification du moment) ; Tahafut al-Falasifa d&#x27;Abu Hamid al-Ghazali (première question, sur l&#x27;éternité du monde) ; Sharh al-&#x27;Aqa&#x27;id al-Nasafiyya de Sa&#x27;d al-Din al-Taftazani (volonté et takwin) ; E. B. Lewis, Nature, vol. 276, 1978 ; T.-K. Kim et al., Nature, vol. 465, 2010 ; H. G. Garcia et al., Current Biology, vol. 23, 2013 ; Coran, 13:8 et 13:38 ; Baqillani, Kitab al-Tamhid (substances et accidents) ; Juwayni, al-Irshad (accidents) ; Taftazani, Sharh al-&#x27;Aqa&#x27;id al-Nasafiyya (définition du taqdir, sur la formule « bi-qada&#x27;ihi wa taqdirihi », texte consulté sur archive.org).</p></article><a class="backlink notion-link" href="../notions/contingence-specification.html">Notion : La contingence et la spécification &rarr;</a></main>
 <footer class="static-foot">Âfâq &amp; Anfus · <a href="../index.html">Tous les numéros</a> · <a href="../lecteur.html">Lecteur interactif</a></footer>
 <div class="progressbar" id="progressbar"></div>
 <div class="cupwrap" id="cupwrap">

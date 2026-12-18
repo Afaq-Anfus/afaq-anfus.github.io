@@ -15,6 +15,8 @@ import os
 import re
 from datetime import date
 
+from seo import SEO, NOTIONS
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Adresse publique du site : seule ligne à changer si le site déménage (organisation, nom de domaine).
 BASE = "https://afaq-anfus.github.io/"
@@ -280,13 +282,31 @@ def foot(prefix):
 PUBLISHER = {"@type": "Organization", "name": SITE, "url": BASE}
 
 
+def seo_key(md_path):
+    return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", os.path.basename(md_path)[:-3])
+
+
+def page_title(t):
+    full = "%s | %s" % (t, SITE)
+    return full if len(full) <= 72 else t
+
+
+def notion_of(key):
+    for n in NOTIONS:
+        if key in n["items"]:
+            return n
+    return None
+
+
 def build_article(r):
     md = read(r["md"])
     page = r["md"][:-3] + ".html"
     jpg = r["md"][:-3] + ".jpg"
     has_cover = os.path.exists(os.path.join(ROOT, jpg))
     title = re.search(r"^##\s+(.+)$", md, re.M).group(1).strip()
-    desc = description(md)
+    key = seo_key(r["md"])
+    seo_title, desc = SEO.get(key, (title, description(md)))
+    notion = notion_of(key)
     url = BASE + page
     words = len(plain(md).split())
     minutes = max(1, -(-words // 200))
@@ -310,12 +330,15 @@ def build_article(r):
             '<span class="cat-badge">%s</span><span class="dot-sep">&middot;</span><span>%d min de lecture</span></div>'
             % (r["date"], date_fr(r["date"]), esc(r["cat"]), minutes))
     doc = "\n".join([
-        head("%s | %s" % (title, SITE), desc, url, "article", img_url, ld, prefix),
+        head(page_title(seo_title), desc, url, "article", img_url, ld, prefix),
         "<body>", chrome(prefix, is_kh(r)),
         ('<main class="reader"><a class="backlink" href="index.html">&larr; Tous les textes</a>' if is_kh(r)
          else '<main class="reader"><a class="backlink" href="../index.html">&larr; Tous les numéros</a>'),
         cover,
-        '<article class="article"><h1>%s</h1>%s%s</article></main>' % (inline(title), meta, render_article(md)),
+        '<article class="article"><h1>%s</h1>%s%s</article>%s</main>' % (
+            inline(title), meta, render_article(md),
+            ('<a class="backlink notion-link" href="../notions/%s.html">Notion : %s &rarr;</a>'
+             % (n["slug"], esc(n["h1"]))) if (n := notion) else ""),
         foot(prefix), MOON_HTML if is_kh(r) else CUP_HTML, THEME_JS, "</body></html>", "",
     ])
     write(page, doc)
@@ -379,10 +402,50 @@ def build_listing(rows, built, kh):
         head(title, desc, url, "website", None, ld, prefix),
         "<body>", chrome(prefix, kh), hero,
         '<section class="about-static" id="apropos">%s</section>' % about,
-        '<main class="wrap"><nav class="filters" aria-label="Catégories">%s</nav>%s</main>' % (chips, groups),
+        '<main class="wrap"><nav class="filters" aria-label="Catégories">%s</nav>%s%s</main>' % (
+            chips, groups, "" if kh else notions_block("")),
         foot(prefix), THEME_JS, "</body></html>", "",
     ])
     write(out, doc)
+    return out
+
+
+def notions_block(prefix):
+    cards = "".join(
+        '<a class="card notion-card" href="%snotions/%s.html"><div class="body"><div class="meta">%d numéros</div>'
+        '<h3>%s</h3></div></a>' % (prefix, n["slug"], len(n["items"]), esc(n["h1"])) for n in NOTIONS)
+    return '<h2 class="group-label" id="notions">Par notion</h2><div class="grid">%s</div>' % cards
+
+
+def build_notions(rows, built):
+    by_key = {seo_key(r["md"]): (r, b) for r, b in zip(rows, built)}
+    out = []
+    for n in NOTIONS:
+        path = "notions/%s.html" % n["slug"]
+        url = BASE + path
+        cards, parts = [], []
+        for k in n["items"]:
+            r, (page, title, has_cover) = by_key[k]
+            cards.append(card(r, page, title, has_cover, "../"))
+            parts.append({"@type": "ListItem", "position": len(parts) + 1, "url": BASE + page, "name": title})
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": n["h1"], "url": url,
+              "inLanguage": "fr", "description": n["desc"], "publisher": PUBLISHER,
+              "mainEntity": {"@type": "ItemList", "itemListElement": parts}}
+        others = "".join('<a class="chip" href="%s.html">%s</a>' % (o["slug"], esc(o["h1"]))
+                         for o in NOTIONS if o is not n)
+        doc = "\n".join([
+            head(page_title(n["title"]), n["desc"], url, "website", None, ld, "../"),
+            "<body>", chrome("../"),
+            '<header class="hero"><div class="inner"><div class="eyebrow">Notion de kalam</div><h1>%s</h1>'
+            '<p>%d numéros de Kalam &amp; Science, du fait scientifique à la doctrine ash\'arite.</p></div></header>'
+            % (esc(n["h1"]), len(n["items"])),
+            '<section class="about-static">%s</section>' % "".join("<p>%s</p>" % p for p in n["intro"]),
+            '<main class="wrap"><h2 class="group-label">Les numéros</h2><div class="grid">%s</div>'
+            '<h2 class="group-label">Autres notions</h2><nav class="filters notion-others" aria-label="Autres notions">%s</nav>'
+            '<a class="backlink" href="../index.html">&larr; Tous les numéros</a></main>' % ("".join(cards), others),
+            foot("../"), THEME_JS, "</body></html>", ""])
+        write(path, doc)
+        out.append((path, n["h1"], False))
     return out
 
 
@@ -418,7 +481,9 @@ def build_about(kh):
 
 
 def build_extras(built):
-    urls = [(BASE, TODAY, "weekly", "1.0")] + [(BASE + p, TODAY, "monthly", "0.8") for p, _, _ in built]
+    urls = [(BASE, TODAY, "weekly", "1.0")] + [
+        (BASE + p, PAGE_DATES.get(p, TODAY), "monthly", "0.9" if p.startswith("notions/") else "0.8")
+        for p, _, _ in built]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, lm, cf, pr in urls:
@@ -439,6 +504,7 @@ def build_extras(built):
 
 
 TODAY = date.today().isoformat()
+PAGE_DATES = {}
 DEFAULT_IMAGE = BASE + "biologie/2026-11-17-corneilles-regard-humain.jpg"
 CSS = site_css()
 
@@ -449,12 +515,14 @@ if __name__ == "__main__":
             DEFAULT_IMAGE = BASE + r["md"][:-3] + ".jpg"
             break
     built = [build_article(r) for r in rows]
+    PAGE_DATES = {b[0]: r["date"] for r, b in zip(rows, built)}
+    notion_pages = build_notions(rows, built)
     build_listing(rows, built, False)
     for kh_about in (False, True):
         built.append((build_about(kh_about), "À propos", False))
     kh = build_listing(rows, built, True)
     if kh:
         built.append((kh, "Khawâtir", False))
-    build_extras(built)
+    build_extras(built + notion_pages)
     sync_lecteur_canonical()
     print("OK : %d pages d'article, index.html, sitemap.xml, robots.txt, 404.html" % len(built))
