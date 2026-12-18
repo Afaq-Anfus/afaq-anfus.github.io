@@ -17,7 +17,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Adresse publique du site : seule ligne à changer si le site déménage (organisation, nom de domaine).
-BASE = "https://mehdi320.github.io/veille-kalam-science/"
+BASE = "https://afaq-anfus.github.io/"
 PATH = "/" + BASE.split("://", 1)[1].split("/", 1)[1]
 SITE = "Âfâq & Anfus"
 NAME_ABOUT = ["Pourquoi « Âfâq &amp; Anfus » ? Le nom vient de la sourate Fussilat : « Nous leur montrerons Nos signes dans les horizons et en eux‑mêmes, jusqu'à ce qu'il leur devienne évident que c'est la Vérité » (41:53).<span class='ayah' dir='rtl' lang='ar'>سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</span>Âfâq, ce sont les horizons ; anfus, les âmes.", "Les deux onglets du site suivent ce verset. Kalam &amp; Science lit les signes dans les horizons : le cosmos, le vivant et la matière, relus à la lumière du kalam ash'arite. Khawâtir lit les signes dans les âmes : la purification du cœur et le chemin vers Allah. Le but est le même des deux côtés, celui que donne le verset : que la Vérité devienne évidente."]

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /tools/
 
-Sitemap: https://mehdi320.github.io/veille-kalam-science/sitemap.xml
+Sitemap: https://afaq-anfus.github.io/sitemap.xml
