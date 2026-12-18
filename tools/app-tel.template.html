@@ -687,7 +687,7 @@
     var list = document.getElementById("list");
     var filters = document.getElementById("filters");
     if (!rows.length){
-      list.innerHTML = '<div class="empty">Aucun numéro pour le moment. Le premier arrive au prochain lundi soir.</div>';
+      list.innerHTML = '<div class="empty">Aucun numéro pour le moment. Le premier arrive bientôt.</div>';
       return;
     }
     var cats = [];
@@ -756,15 +756,15 @@
     }).join("");
     app.innerHTML =
       '<div class="hero"><div class="inner"><div class="eyebrow">Pourquoi ce site</div>' +
-      "<h1>Kalam &amp; Science, chaque mardi</h1>" +
+      "<h1>Kalam &amp; Science</h1>" +
       "<p>Un fait scientifique, une doctrine ash'arite classique, et le pont (direct ou indirect) entre les deux.</p></div></div>" +
       '<div class="wrap"><div class="filters">' + chipsHtml + '</div>' +
       '<div class="about-body">' +
       "<p>Pourquoi « Âfâq &amp; Anfus » ? Le nom vient de la sourate Fussilat : « Nous leur montrerons Nos signes dans les horizons et en eux‑mêmes, jusqu'à ce qu'il leur devienne évident que c'est la Vérité » (41:53).<span class='ayah' dir='rtl' lang='ar'>سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</span>Âfâq, ce sont les horizons ; anfus, les âmes.</p>" + "<p>Les deux onglets du site suivent ce verset. Kalam &amp; Science lit les signes dans les horizons : le cosmos, le vivant et la matière, relus à la lumière du kalam ash'arite. Khawâtir lit les signes dans les âmes : la purification du cœur et le chemin vers Allah. Le but est le même des deux côtés, celui que donne le verset : que la Vérité devienne évidente.</p>" +
-      "<p>Chaque semaine, ce site retient un seul fait scientifique récent (en physique, en médecine, en biologie ou en astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique de l'islam sunnite. Ce n'est ni un site de vulgarisation scientifique ni un site de prédication : c'est un exercice de lecture, qui prend au sérieux à la fois l'exigence de la science et celle de la théologie, sans réduire l'une à l'autre.</p>" +
+      "<p>À chaque numéro, ce site retient un seul fait scientifique récent (en physique, en médecine, en biologie ou en astronomie) et le relit à la lumière du kalam ash'arite, la théologie rationnelle classique de l'islam sunnite. Ce n'est ni un site de vulgarisation scientifique ni un site de prédication : c'est un exercice de lecture, qui prend au sérieux à la fois l'exigence de la science et celle de la théologie, sans réduire l'une à l'autre.</p>" +
       "<p>Chaque numéro suit le même format en quatre temps. D'abord le fait lui-même, sourcé avec précision (institution, date, revue, DOI quand il existe), choisi de préférence dans des sources primaires (communiqués d'universités, revues à comité de lecture) plutôt que dans la presse généraliste. Ensuite une doctrine ash'arite classique, exposée pour elle-même, sans être encore pliée au fait scientifique (l'école est large : Ghazali et Razi bien sûr, mais aussi Baqillani, Ibn Furak, Amidi, Taftazani, Bajuri, Baghdadi, Sanusi, Iji, Juwayni, et d'autres). Puis le pont entre les deux, qui distingue toujours un lien direct (le fait confirme concrètement la thèse) d'un lien indirect (le fait fait seulement écho à la thèse, sans la démontrer), et qui refuse d'en forcer un là où il ne tient pas. Enfin une synthèse brève.</p>" +
       "<p>Le kalam ash'arite n'est pas une lecture pieuse plaquée sur la science depuis l'extérieur : c'est, depuis l'origine, une théologie rationnelle, qui prétend établir l'existence et les attributs de Dieu par la seule raison (al-'aql), sans faire reposer sa preuve sur la révélation. C'est précisément ce qui rend légitime de le faire dialoguer avec la science dite mondaine, elle aussi fille de la raison : il ne s'agit pas de forcer l'un dans l'autre deux domaines étrangers, mais de faire travailler ensemble deux usages de la même raison. Chaque numéro reste honnête sur la portée exacte du lien qu'il établit (direct quand le fait confirme concrètement une thèse, indirect quand il n'en est qu'un écho), mais l'entreprise elle-même, penser la science à la lumière du kalam, n'a rien d'une confusion de genres : c'est le projet.</p>" +
-      "<p>Le choix du fait scientifique privilégie ce qui touche vraiment à la causalité, à la contingence, à la finalité, à l'origine ou à la conscience, plutôt que l'anecdote. Le kalam ash'arite (et, sur certains points, maturidite) n'est pas ici une école parmi d'autres : pendant plus d'un millénaire, il a constitué l'orthodoxie sunnite dominante, du Maghreb à l'Asie du Sud-Est, bien avant les courants qui le rejettent aujourd'hui. Ce site est un projet personnel, pensé pour une lecture du mardi matin, café en main.</p>" +
+      "<p>Le choix du fait scientifique privilégie ce qui touche vraiment à la causalité, à la contingence, à la finalité, à l'origine ou à la conscience, plutôt que l'anecdote. Le kalam ash'arite (et, sur certains points, maturidite) n'est pas ici une école parmi d'autres : pendant plus d'un millénaire, il a constitué l'orthodoxie sunnite dominante, du Maghreb à l'Asie du Sud-Est, bien avant les courants qui le rejettent aujourd'hui. Ce site est un projet personnel, pensé pour une lecture du matin, café en main.</p>" +
       '<a class="backlink" href="#/">&larr; Tous les numéros</a>' +
       '</div></div>';
     setupReveal(document.querySelector(".about-body"));
