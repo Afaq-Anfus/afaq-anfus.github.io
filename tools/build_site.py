@@ -402,19 +402,44 @@ def build_listing(rows, built, kh):
         head(title, desc, url, "website", None, ld, prefix),
         "<body>", chrome(prefix, kh), hero,
         '<section class="about-static" id="apropos">%s</section>' % about,
-        '<main class="wrap"><nav class="filters" aria-label="Catégories">%s</nav>%s%s</main>' % (
-            chips, groups, "" if kh else notions_block("")),
+        ('<main class="wrap"><nav class="filters" aria-label="Catégories">%s</nav>%s</main>' % (chips, groups)) if kh
+        else home_main(rows, built, chips, groups),
         foot(prefix), THEME_JS, "</body></html>", "",
     ])
     write(out, doc)
     return out
 
 
+def home_main(rows, built, chips, groups):
+    """Accueil rangé par notion (vue par défaut), avec une bascule vers la vue par discipline."""
+    by_key = {seo_key(r["md"]): (r, b) for r, b in zip(rows, built)}
+    sections = []
+    for n in NOTIONS:
+        cards = "".join(card(by_key[k][0], *by_key[k][1]) for k in n["items"])
+        sections.append(
+            '<h2 class="group-label notion-head" id="notion-%s"><span>%s</span>'
+            '<a class="notion-more" href="notions/%s.html">Introduction &rarr;</a></h2><div class="grid">%s</div>'
+            % (n["slug"], esc(n["h1"]), n["slug"], cards))
+    switch = ('<div class="viewswitch" role="tablist" aria-label="Ranger les numéros">'
+              '<button class="chip active" data-view="notion" role="tab">Par notion</button>'
+              '<button class="chip" data-view="cat" role="tab">Par discipline</button></div>')
+    js = ("<script>(function(){var b=document.querySelectorAll('.viewswitch .chip');"
+          "function show(v){document.getElementById('view-notion').hidden=v!=='notion';"
+          "document.getElementById('view-cat').hidden=v!=='cat';"
+          "b.forEach(function(x){x.classList.toggle('active',x.dataset.view===v);});}"
+          "b.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.view);"
+          "history.replaceState(null,'',x.dataset.view==='cat'?'#disciplines':'#notions');});});"
+          "var h=location.hash;if(h.indexOf('#cat-')===0||h==='#disciplines')show('cat');})();</script>")
+    return ('<main class="wrap">%s<div id="view-notion">%s%s</div>'
+            '<div id="view-cat" hidden><nav class="filters" aria-label="Disciplines">%s</nav>%s</div></main>%s'
+            % (switch, notions_block(""), "".join(sections), chips, groups, js))
+
+
 def notions_block(prefix):
     cards = "".join(
-        '<a class="card notion-card" href="%snotions/%s.html"><div class="body"><div class="meta">%d numéros</div>'
-        '<h3>%s</h3></div></a>' % (prefix, n["slug"], len(n["items"]), esc(n["h1"])) for n in NOTIONS)
-    return '<h2 class="group-label" id="notions">Par notion</h2><div class="grid">%s</div>' % cards
+        '<a class="card notion-card" href="#notion-%s"><div class="body"><div class="meta">%d numéros</div>'
+        '<h3>%s</h3></div></a>' % (n["slug"], len(n["items"]), esc(n["h1"])) for n in NOTIONS)
+    return '<div class="grid notion-grid" id="notions">%s</div>' % cards
 
 
 def build_notions(rows, built):
