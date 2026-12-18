@@ -75,29 +75,6 @@
   }
   a{ color:inherit; }
 
-  /* ---------- CIEL DE FOND : le dégradé nuit vers aube du bandeau, sur tout le site en mode sombre ---------- */
-  :root{ --sky-op:0; }
-  [data-theme="dark"]{ --sky-op:.9; }
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --sky-op:.9; } }
-  body::before{
-    content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-    background:linear-gradient(160deg, var(--dawn-1), var(--dawn-2) 55%, var(--dawn-3));
-    background-size:220% 220%; opacity:var(--sky-op);
-    animation:hero-drift 22s ease-in-out infinite; transition:opacity .25s ease;
-  }
-  @media (prefers-reduced-motion: reduce){ body::before{ animation:none; } }
-  /* lisibilité quand le fond passe à l'orange */
-  [data-theme="dark"] .article p, [data-theme="dark"] .article li, [data-theme="dark"] .card h3,
-  [data-theme="dark"] .about-body p, [data-theme="dark"] .about-static p{ text-shadow:0 1px 8px rgba(2,6,17,.55); }
-  [data-theme="dark"] .article h2, [data-theme="dark"] .article h3, [data-theme="dark"] .group-label,
-  [data-theme="dark"] .section-eyebrow{ text-shadow:0 1px 12px rgba(2,6,17,.8); }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]) .article p, :root:not([data-theme="light"]) .article li,
-    :root:not([data-theme="light"]) .card h3, :root:not([data-theme="light"]) .about-body p,
-    :root:not([data-theme="light"]) .about-static p{ text-shadow:0 1px 8px rgba(2,6,17,.55); }
-    :root:not([data-theme="light"]) .article h2, :root:not([data-theme="light"]) .article h3,
-    :root:not([data-theme="light"]) .group-label, :root:not([data-theme="light"]) .section-eyebrow{ text-shadow:0 1px 12px rgba(2,6,17,.8); }
-  }
 
   .chrome{
     position:sticky; top:0; z-index:20;
