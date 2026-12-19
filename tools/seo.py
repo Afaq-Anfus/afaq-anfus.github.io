@@ -118,6 +118,12 @@ SEO = {
     "memoire-epigenetique": (
         "Mémoire épigénétique et effet Lansing : l'occasionnalisme ash'arite",
         "Chez le rotifère, l'âge de la mère marque sa descendance sans passer par l'ADN. Lecture ash'arite : l'habitude divine ('ada) et la causalité."),
+    "cogitate-conscience-ame": (
+        "Conscience : l'expérience Cogitate et l'âme selon Ghazali (kalam)",
+        "Le consortium Cogitate met à l'épreuve les deux grandes théories de la conscience : aucune ne passe. Lecture ash'arite : ce que la raison peut dire de l'âme."),
+    "energie-noire-commencement-monde": (
+        "Énergie noire évolutive (DESI) et commencement du monde en kalam",
+        "DESI suggère que l'énergie noire n'est pas constante. Lecture ash'arite : Ghazali et la première question du Tahâfut, contre l'éternité du monde."),
     "la-triade": (
         "La Triade : se connaître devant Allah, traité de tazkiya",
         "Traité de tazkiya : ce que l'homme reçoit, construit et choisit, les trois états de la nafs, et le retour vers Allah, sourcé dans la tradition classique."),
@@ -165,7 +171,7 @@ NOTIONS = [
             "De là vient la preuve classique de la nouveauté du monde (<em>hudûth al-'âlam</em>) : ce qui ne se détache pas de ce qui commence a lui-même commencé, puisqu'une série de changements passés sans premier terme est impossible. Ghazali la développe dans <em>al-Iqtisâd fî al-i'tiqâd</em>.",
             "Les ash'arites tiennent aussi que l'accident ne dure pas deux instants : il est recréé à chaque moment (<em>tajdîd al-khalq</em>). Le monde n'a donc pas besoin de Dieu seulement pour commencer, mais pour durer. Les numéros ci-dessous en donnent des illustrations, directes ou indirectes. Les références précises sont données dans chaque numéro.",
         ],
-        "items": ["naine-blanche-double-anneau", "beta-pictoris-glace-collisions", "qubit-correction-autonome",
+        "items": ["energie-noire-commencement-monde", "naine-blanche-double-anneau", "beta-pictoris-glace-collisions", "qubit-correction-autonome",
                   "plasmalogenes-vieillissement-reversible", "memoire-peur-partie-2", "leucemie-cinquante-ans-avant",
                   "agent-qui-doit-oublier"],
     },
@@ -192,7 +198,7 @@ NOTIONS = [
             "Plusieurs de ces outils parlent directement à la méthode scientifique : le rapport concordant d'un grand nombre (<em>tawâtur</em>), qui donne une certitude que nul témoin isolé ne donne ; le sondage et la division (<em>sabr wa taqsîm</em>), qui élimine les hypothèses jusqu'à celle qui reste ; et la question de savoir quand l'absence de preuve prouve l'absence.",
             "Les numéros ci-dessous les mettent à l'épreuve d'une image de trou noir, d'une particule introuvable ou d'un signal cosmique sans source connue. Les références précises sont données dans chaque numéro.",
         ],
-        "items": ["m87-image-confirmee", "axion-alps-ii-absence", "bourdonnement-cosmique-source-inconnue",
+        "items": ["cogitate-conscience-ame", "m87-image-confirmee", "axion-alps-ii-absence", "bourdonnement-cosmique-source-inconnue",
                   "corneilles-regard-humain"],
     },
 ]

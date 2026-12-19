@@ -4,6 +4,8 @@ Un numéro par ligne, du plus récent au plus ancien.
 
 | Date | Catégorie | Titre | Lien |
 |------|-----------|-------|------|
+| 2026-12-19 | Médecine | Deux théories de la conscience mises à l'épreuve, et aucune ne passe | [lien](medecine/2026-12-19-cogitate-conscience-ame.md) |
+| 2026-12-19 | Astronomie | Une constante de l'univers qui pourrait ne pas être constante | [lien](astronomie/2026-12-19-energie-noire-commencement-monde.md) |
 | 2026-11-17 | Biologie | Les corneilles qui lisent dans le regard des hommes | [lien](biologie/2026-11-17-corneilles-regard-humain.md) |
 | 2026-11-17 | Médecine | Le goût que l'on apprend par l'estomac | [lien](medecine/2026-11-17-gout-appris-par-l-estomac.md) |
 | 2026-11-17 | Médecine | Pourquoi l'on a plus froid en vieillissant | [lien](medecine/2026-11-17-froid-vieillissement-graisse-brune.md) |
